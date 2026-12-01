@@ -1,0 +1,2832 @@
+{
+ "fps": 30,
+ "total": 630.216,
+ "chapters": [
+  {
+   "id": "intro",
+   "num": "",
+   "title": "開場"
+  },
+  {
+   "id": "history",
+   "num": "01",
+   "title": "五百年前就在擔心",
+   "color": "blue",
+   "icon": "Clock"
+  },
+  {
+   "id": "accuracy",
+   "num": "02",
+   "title": "支持者的理由：比民調準？",
+   "color": "green",
+   "icon": "Target"
+  },
+  {
+   "id": "risks",
+   "num": "03",
+   "title": "錢怎麼跑進投票裡",
+   "color": "coral",
+   "icon": "Warning"
+  },
+  {
+   "id": "world",
+   "num": "04",
+   "title": "各國怎麼選擇",
+   "color": "purple",
+   "icon": "GlobeHemisphereWest"
+  },
+  {
+   "id": "taiwan",
+   "num": "05",
+   "title": "回到台灣",
+   "color": "blue",
+   "icon": "MapPin"
+  },
+  {
+   "id": "end",
+   "num": "",
+   "title": "結論"
+  }
+ ],
+ "segments": [
+  {
+   "id": "h1",
+   "ch": "intro",
+   "start": 0.3,
+   "audioDur": 9.768,
+   "audio": "audio/h1.mp3",
+   "cues": [
+    {
+     "text": "2024 年美國總統大選",
+     "start": 0.4,
+     "end": 2.825
+    },
+    {
+     "text": "光是 Polymarket 這一個預測市場",
+     "start": 2.825,
+     "end": 5.4
+    },
+    {
+     "text": "押在「誰會當選」上的錢",
+     "start": 5.4,
+     "end": 7.462
+    },
+    {
+     "text": "就超過 36 億美元",
+     "start": 7.462,
+     "end": 10.068
+    }
+   ],
+   "keys": {
+    "36": 7.662
+   },
+   "scene": {
+    "type": "bignum",
+    "kicker": "2024 美國總統大選",
+    "kickerIcon": "Flag",
+    "value": 36,
+    "unit": "億+",
+    "suffix": "美元",
+    "label": "Polymarket「誰會當選」單一市場交易量",
+    "color": "blue",
+    "at": "36",
+    "phone": true,
+    "src": "The Block、Business Insider（2024/11）"
+   },
+   "card": null,
+   "end": 10.518
+  },
+  {
+   "id": "h2",
+   "ch": "intro",
+   "start": 10.518,
+   "audioDur": 8.904,
+   "audio": "audio/h2.mp3",
+   "cues": [
+    {
+     "text": "其中一位自稱 Theo 的法國交易員",
+     "start": 10.618,
+     "end": 13.568
+    },
+    {
+     "text": "用 11 個帳號押川普勝選",
+     "start": 13.568,
+     "end": 16.056
+    },
+    {
+     "text": "最後大約賺了 8500 萬美元",
+     "start": 16.056,
+     "end": 19.422
+    }
+   ],
+   "keys": {
+    "11": 3.237
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "tablet",
+    "card": {
+     "title": "法國「鯨魚」Theo",
+     "lines": [
+      "11 個帳號押川普",
+      "估計獲利 ≈ 8,500 萬美元"
+     ],
+     "at": "11",
+     "color": "green",
+     "icon": "UserCircle"
+    },
+    "src": "Chainalysis、Bloomberg、CBS 60 Minutes"
+   },
+   "card": null,
+   "end": 19.872
+  },
+  {
+   "id": "h3",
+   "ch": "intro",
+   "start": 19.872,
+   "audioDur": 9.6,
+   "audio": "audio/h3.mp3",
+   "cues": [
+    {
+     "text": "但就在今年的台灣",
+     "start": 19.972,
+     "end": 21.747
+    },
+    {
+     "text": "有人只在同一個平台押了 20 顆 USDC",
+     "start": 21.747,
+     "end": 25.197
+    },
+    {
+     "text": "大約台幣六百多塊",
+     "start": 25.197,
+     "end": 27.022
+    },
+    {
+     "text": "就被警方帶回偵辦",
+     "start": 27.022,
+     "end": 29.472
+    }
+   ],
+   "keys": {
+    "20": 3.65
+   },
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "36 億美元",
+     "sub": "2024 美國・合法交易",
+     "color": "blue",
+     "icon": "TrendUp"
+    },
+    "right": {
+     "title": "20 USDC",
+     "sub": "2026 台灣・被帶回偵辦",
+     "color": "coral",
+     "icon": "Siren"
+    },
+    "rightAt": "20"
+   },
+   "card": null,
+   "end": 29.922
+  },
+  {
+   "id": "h4",
+   "ch": "intro",
+   "start": 29.922,
+   "audioDur": 8.16,
+   "audio": "audio/h4.mp3",
+   "cues": [
+    {
+     "text": "同樣是猜誰會當選",
+     "start": 30.022,
+     "end": 32.022
+    },
+    {
+     "text": "為什麼有的國家把它當成金融商品",
+     "start": 32.022,
+     "end": 35.01
+    },
+    {
+     "text": "大多數國家卻把它當犯罪？",
+     "start": 35.01,
+     "end": 38.082
+    }
+   ],
+   "keys": {},
+   "scene": {
+    "type": "title",
+    "kicker": "今天的問題",
+    "title": "同樣是猜誰會當選",
+    "title2": "為什麼大多數國家當它是犯罪？",
+    "highlight": "犯罪",
+    "icon": "Question"
+   },
+   "card": null,
+   "end": 38.532
+  },
+  {
+   "id": "h5",
+   "ch": "intro",
+   "start": 38.532,
+   "audioDur": 10.848,
+   "audio": "audio/h5.mp3",
+   "cues": [
+    {
+     "text": "答案藏在一個很簡單的差別裡：",
+     "start": 38.632,
+     "end": 41.282
+    },
+    {
+     "text": "賭球賽的人",
+     "start": 41.282,
+     "end": 42.607
+    },
+    {
+     "text": "通常下不了場踢球",
+     "start": 42.607,
+     "end": 44.457
+    },
+    {
+     "text": "但賭選舉的人",
+     "start": 44.457,
+     "end": 45.97
+    },
+    {
+     "text": "有可能自己就是能影響選舉的人",
+     "start": 45.97,
+     "end": 49.38
+    }
+   ],
+   "keys": {
+    "賭球賽": 2.75,
+    "但賭選舉": 5.925
+   },
+   "scene": {
+    "type": "thesis",
+    "leftAt": "賭球賽",
+    "rightAt": "但賭選舉"
+   },
+   "card": null,
+   "end": 49.83
+  },
+  {
+   "id": "h6",
+   "ch": "intro",
+   "start": 49.83,
+   "audioDur": 11.832,
+   "audio": "audio/h6.mp3",
+   "cues": [
+    {
+     "text": "這支影片就沿著這條線",
+     "start": 49.93,
+     "end": 52.305
+    },
+    {
+     "text": "依序看四件事：",
+     "start": 52.305,
+     "end": 53.868
+    },
+    {
+     "text": "歷史上大家在怕什麼",
+     "start": 53.868,
+     "end": 55.88
+    },
+    {
+     "text": "支持者的理由",
+     "start": 55.88,
+     "end": 57.33
+    },
+    {
+     "text": "錢跑進投票的三種方式",
+     "start": 57.33,
+     "end": 59.63
+    },
+    {
+     "text": "最後回到台灣",
+     "start": 59.63,
+     "end": 61.662
+    }
+   ],
+   "keys": {
+    "歷史": 4.037,
+    "支持者": 6.05,
+    "錢跑進": 7.5,
+    "最後": 9.8
+   },
+   "scene": {
+    "type": "roadmap",
+    "items": [
+     {
+      "text": "歷史上大家在怕什麼",
+      "icon": "Clock",
+      "at": "歷史"
+     },
+     {
+      "text": "支持者的理由",
+      "icon": "Target",
+      "at": "支持者"
+     },
+     {
+      "text": "錢跑進投票的三種方式",
+      "icon": "Warning",
+      "at": "錢跑進"
+     },
+     {
+      "text": "回到台灣",
+      "icon": "MapPin",
+      "at": "最後"
+     }
+    ]
+   },
+   "card": null,
+   "end": 62.262
+  },
+  {
+   "id": "c1a",
+   "ch": "history",
+   "start": 64.062,
+   "audioDur": 11.88,
+   "audio": "audio/c1a.mp3",
+   "cues": [
+    {
+     "text": "先從歷史說起",
+     "start": 64.162,
+     "end": 66.425
+    },
+    {
+     "text": "賭選舉一點都不新",
+     "start": 66.425,
+     "end": 68.125
+    },
+    {
+     "text": "十六世紀的羅馬",
+     "start": 68.125,
+     "end": 69.725
+    },
+    {
+     "text": "每次樞機主教關起門來選教宗",
+     "start": 69.725,
+     "end": 72.5
+    },
+    {
+     "text": "城裡的銀行家就開盤讓人下注",
+     "start": 72.5,
+     "end": 75.942
+    }
+   ],
+   "keys": {
+    "十六世紀": 4.062,
+    "銀行家": 8.875
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "vatican",
+    "chips": [
+     {
+      "text": "16 世紀・羅馬",
+      "at": "十六世紀",
+      "icon": "Church"
+     },
+     {
+      "text": "銀行家開盤賭教宗選舉",
+      "at": "銀行家",
+      "icon": "Coins"
+     }
+    ]
+   },
+   "card": {
+    "start": 62.262,
+    "end": 64.062,
+    "chapter": "history"
+   },
+   "end": 76.392
+  },
+  {
+   "id": "c1b",
+   "ch": "history",
+   "start": 76.392,
+   "audioDur": 10.056,
+   "audio": "audio/c1b.mp3",
+   "cues": [
+    {
+     "text": "後來賭到教會都受不了",
+     "start": 76.492,
+     "end": 78.742
+    },
+    {
+     "text": "1591 年",
+     "start": 78.742,
+     "end": 80.017
+    },
+    {
+     "text": "教宗額我略十四世直接下令：",
+     "start": 80.017,
+     "end": 82.555
+    },
+    {
+     "text": "誰敢賭教宗選舉",
+     "start": 82.555,
+     "end": 84.267
+    },
+    {
+     "text": "一律開除教籍",
+     "start": 84.267,
+     "end": 86.448
+    }
+   ],
+   "keys": {
+    "後來": 0.1,
+    "1591 年": 2.35
+   },
+   "scene": {
+    "type": "timeline",
+    "events": [
+     {
+      "date": "1503",
+      "text": "羅馬已有人賭教宗選舉",
+      "at": "後來"
+     },
+     {
+      "date": "1591",
+      "text": "教宗下令：賭教宗選舉，開除教籍",
+      "at": "1591 年",
+      "hot": true
+     }
+    ],
+    "icon": "Prohibit"
+   },
+   "card": null,
+   "end": 86.898
+  },
+  {
+   "id": "c1c",
+   "ch": "history",
+   "start": 86.898,
+   "audioDur": 14.352,
+   "audio": "audio/c1c.mp3",
+   "cues": [
+    {
+     "text": "美國也有一段瘋狂的歷史",
+     "start": 86.998,
+     "end": 89.948
+    },
+    {
+     "text": "兩位經濟學家發現",
+     "start": 89.948,
+     "end": 91.973
+    },
+    {
+     "text": "1868 到 1940 年間",
+     "start": 91.973,
+     "end": 94.273
+    },
+    {
+     "text": "紐約有規模很大的總統選舉賭盤",
+     "start": 94.273,
+     "end": 97.198
+    },
+    {
+     "text": "有時候交易熱度甚至超過股票和債券",
+     "start": 97.198,
+     "end": 101.25
+    }
+   ],
+   "keys": {
+    "1868 到": 5.075,
+    "股票": 12.262
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "station",
+    "chips": [
+     {
+      "text": "1868–1940・紐約",
+      "at": "1868 到",
+      "icon": "Buildings"
+     },
+     {
+      "text": "熱度有時超過股票和債券",
+      "at": "股票",
+      "icon": "ChartLineUp"
+     }
+    ]
+   },
+   "card": null,
+   "end": 101.7
+  },
+  {
+   "id": "c1d",
+   "ch": "history",
+   "start": 101.7,
+   "audioDur": 6.168,
+   "audio": "audio/c1d.mp3",
+   "cues": [
+    {
+     "text": "而且在還沒有科學民調的年代",
+     "start": 101.8,
+     "end": 104.475
+    },
+    {
+     "text": "這些賭盤預測選舉其實相當準",
+     "start": 104.475,
+     "end": 107.868
+    }
+   ],
+   "keys": {
+    "科學民調": 1.163,
+    "相當準": 4.55
+   },
+   "scene": {
+    "type": "paper",
+    "journal": "Journal of Economic Perspectives",
+    "year": "2004",
+    "title": "Historical Presidential Betting Markets",
+    "authors": "Paul W. Rhode & Koleman S. Strumpf",
+    "hlAt": "科學民調",
+    "sticker": "預測相當準",
+    "stickerAt": "相當準",
+    "stickerColor": "green"
+   },
+   "card": null,
+   "end": 108.318
+  },
+  {
+   "id": "c1e",
+   "ch": "history",
+   "start": 108.318,
+   "audioDur": 13.464,
+   "audio": "audio/c1e.mp3",
+   "cues": [
+    {
+     "text": "那為什麼後來消失了？",
+     "start": 108.418,
+     "end": 110.981
+    },
+    {
+     "text": "一部分是因為科學民調出現",
+     "start": 110.981,
+     "end": 113.593
+    },
+    {
+     "text": "其他賭博管道變多",
+     "start": 113.593,
+     "end": 115.368
+    },
+    {
+     "text": "但美國很多州更早就立法禁止",
+     "start": 115.368,
+     "end": 118.156
+    },
+    {
+     "text": "原因就是擔心有人為了賭金動手腳",
+     "start": 118.156,
+     "end": 121.782
+    }
+   ],
+   "keys": {
+    "科學民調": 3.712,
+    "其他賭博": 5.275,
+    "擔心": 10.463
+   },
+   "scene": {
+    "type": "flow",
+    "title": "美國選舉賭盤為什麼消失？",
+    "steps": [
+     {
+      "text": "科學民調出現",
+      "icon": "ChartBar",
+      "at": "科學民調"
+     },
+     {
+      "text": "其他賭博管道變多",
+      "icon": "DiceFive",
+      "at": "其他賭博"
+     },
+     {
+      "text": "擔心有人為賭金動手腳",
+      "icon": "HandCoins",
+      "at": "擔心",
+      "hot": true
+     }
+    ],
+    "src": "Rhode & Strumpf (2004)；NCSL"
+   },
+   "card": null,
+   "end": 122.232
+  },
+  {
+   "id": "c1f",
+   "ch": "history",
+   "start": 122.232,
+   "audioDur": 8.184,
+   "audio": "audio/c1f.mp3",
+   "cues": [
+    {
+     "text": "像威斯康辛州的憲法甚至規定",
+     "start": 122.332,
+     "end": 125.132
+    },
+    {
+     "text": "下注某場選舉的人",
+     "start": 125.132,
+     "end": 127.082
+    },
+    {
+     "text": "可以被剝奪那場選舉的投票權",
+     "start": 127.082,
+     "end": 130.416
+    }
+   ],
+   "keys": {},
+   "scene": {
+    "type": "quote",
+    "kicker": "威斯康辛州憲法（大意）",
+    "text": "下注某場選舉的人，可以被剝奪那場選舉的投票權",
+    "highlight": "剝奪",
+    "icon": "Scroll"
+   },
+   "card": null,
+   "end": 130.866
+  },
+  {
+   "id": "c1g",
+   "ch": "history",
+   "start": 130.866,
+   "audioDur": 7.368,
+   "audio": "audio/c1g.mp3",
+   "cues": [
+    {
+     "text": "所以一百多年前大家擔心的",
+     "start": 130.966,
+     "end": 133.579
+    },
+    {
+     "text": "跟今天一模一樣：",
+     "start": 133.579,
+     "end": 135.154
+    },
+    {
+     "text": "錢，會不會跑進投票裡",
+     "start": 135.154,
+     "end": 138.234
+    }
+   ],
+   "keys": {},
+   "scene": {
+    "type": "takeaway",
+    "text": "一百多年前就在擔心：",
+    "big": "錢會不會跑進投票裡",
+    "icon": "Coins",
+    "color": "blue"
+   },
+   "card": null,
+   "end": 138.834
+  },
+  {
+   "id": "c2a",
+   "ch": "accuracy",
+   "start": 140.634,
+   "audioDur": 7.152,
+   "audio": "audio/c2a.mp3",
+   "cues": [
+    {
+     "text": "那支持開放的人怎麼說？",
+     "start": 140.734,
+     "end": 143.597
+    },
+    {
+     "text": "他們最強的論點是：",
+     "start": 143.597,
+     "end": 145.547
+    },
+    {
+     "text": "賭盤比民調還準",
+     "start": 145.547,
+     "end": 147.786
+    }
+   ],
+   "keys": {
+    "還準": 5.787
+   },
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "賭盤",
+     "sub": "用錢投票的預測",
+     "color": "blue",
+     "icon": "Target"
+    },
+    "right": {
+     "title": "民調",
+     "sub": "問卷調查",
+     "color": "ink",
+     "icon": "ChartBar"
+    },
+    "winner": "left",
+    "winAt": "還準",
+    "mid": "比"
+   },
+   "card": {
+    "start": 138.834,
+    "end": 140.634,
+    "chapter": "accuracy"
+   },
+   "end": 148.236
+  },
+  {
+   "id": "c2b",
+   "ch": "accuracy",
+   "start": 148.236,
+   "audioDur": 14.592,
+   "audio": "audio/c2b.mp3",
+   "cues": [
+    {
+     "text": "愛荷華大學從 1988 年開始經營一個學術用的選舉市場",
+     "start": 148.336,
+     "end": 154.136
+    },
+    {
+     "text": "研究者拿它跟 964 份全國民調比",
+     "start": 154.136,
+     "end": 157.748
+    },
+    {
+     "text": "結果市場有 74% 的時候比較接近最後結果",
+     "start": 157.748,
+     "end": 162.828
+    }
+   ],
+   "keys": {
+    "74": 10.425
+   },
+   "scene": {
+    "type": "bars",
+    "title": "愛荷華電子市場 vs 964 份全國民調：誰比較接近結果？",
+    "items": [
+     {
+      "label": "市場比較準",
+      "value": 74,
+      "display": "74%",
+      "color": "green"
+     },
+     {
+      "label": "民調比較準",
+      "value": 26,
+      "display": "26%",
+      "color": "muted"
+     }
+    ],
+    "max": 100,
+    "at": "74",
+    "src": "Berg, Nelson & Rietz (2008), International Journal of Forecasting 24(2)"
+   },
+   "card": null,
+   "end": 163.278
+  },
+  {
+   "id": "c2c",
+   "ch": "accuracy",
+   "start": 163.278,
+   "audioDur": 6.168,
+   "audio": "audio/c2c.mp3",
+   "cues": [
+    {
+     "text": "而且在選前 100 天以上",
+     "start": 163.378,
+     "end": 165.603
+    },
+    {
+     "text": "市場在每一屆選舉都明顯贏過民調",
+     "start": 165.603,
+     "end": 169.446
+    }
+   ],
+   "keys": {
+    "100": 1.038
+   },
+   "scene": {
+    "type": "bignum",
+    "kicker": "1988–2004・五屆總統大選",
+    "kickerIcon": "CalendarBlank",
+    "value": 100,
+    "unit": "天+",
+    "suffix": "",
+    "label": "選前超過 100 天，市場每一屆都贏過民調",
+    "color": "green",
+    "at": "100"
+   },
+   "card": null,
+   "end": 169.896
+  },
+  {
+   "id": "c2d",
+   "ch": "accuracy",
+   "start": 169.896,
+   "audioDur": 11.208,
+   "audio": "audio/c2d.mp3",
+   "cues": [
+    {
+     "text": "但兩位政治學家不服氣",
+     "start": 169.996,
+     "end": 172.946
+    },
+    {
+     "text": "他們認為這樣比不公平",
+     "start": 172.946,
+     "end": 175.083
+    },
+    {
+     "text": "民調只是當下的快照",
+     "start": 175.083,
+     "end": 177.108
+    },
+    {
+     "text": "只要合理修正",
+     "start": 177.108,
+     "end": 178.546
+    },
+    {
+     "text": "民調反而比市場準",
+     "start": 178.546,
+     "end": 181.104
+    }
+   ],
+   "keys": {
+    "快照": 6.412,
+    "反而": 9.037
+   },
+   "scene": {
+    "type": "paper",
+    "journal": "Public Opinion Quarterly",
+    "year": "2008",
+    "title": "Are Political Markets Really Superior to Polls as Election Predictors?",
+    "authors": "Robert S. Erikson & Christopher Wlezien",
+    "hlAt": "快照",
+    "sticker": "修正後民調更準",
+    "stickerAt": "反而",
+    "stickerColor": "coral"
+   },
+   "card": null,
+   "end": 181.554
+  },
+  {
+   "id": "c2e",
+   "ch": "accuracy",
+   "start": 181.554,
+   "audioDur": 11.376,
+   "audio": "audio/c2e.mp3",
+   "cues": [
+    {
+     "text": "他們 2012 年的另一篇研究也發現：",
+     "start": 181.654,
+     "end": 184.941
+    },
+    {
+     "text": "在沒有民調的年代",
+     "start": 184.941,
+     "end": 186.604
+    },
+    {
+     "text": "賭盤很有用",
+     "start": 186.604,
+     "end": 187.879
+    },
+    {
+     "text": "但有了民調之後",
+     "start": 187.879,
+     "end": 189.416
+    },
+    {
+     "text": "賭盤的價格大致就是跟著民調走",
+     "start": 189.416,
+     "end": 192.93
+    }
+   ],
+   "keys": {
+    "有了民調": 6.525
+   },
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "沒有民調的年代",
+     "sub": "賭盤是很好的預測",
+     "color": "green",
+     "icon": "CheckCircle"
+    },
+    "right": {
+     "title": "有了民調之後",
+     "sub": "價格大致跟著民調走",
+     "color": "muted",
+     "icon": "ArrowsClockwise"
+    },
+    "rightAt": "有了民調",
+    "mid": "→",
+    "src": "Erikson & Wlezien (2012), Electoral Studies 31(3)"
+   },
+   "card": null,
+   "end": 193.38
+  },
+  {
+   "id": "c2f",
+   "ch": "accuracy",
+   "start": 193.38,
+   "audioDur": 16.344,
+   "audio": "audio/c2f.mp3",
+   "cues": [
+    {
+     "text": "實戰裡也常翻車",
+     "start": 193.48,
+     "end": 195.967
+    },
+    {
+     "text": "2019 年澳洲大選",
+     "start": 195.967,
+     "end": 198.03
+    },
+    {
+     "text": "博彩公司 Sportsbet 對工黨太有信心",
+     "start": 198.03,
+     "end": 201.08
+    },
+    {
+     "text": "選前兩天就先把押工黨的錢賠出去",
+     "start": 201.08,
+     "end": 204.455
+    },
+    {
+     "text": "結果工黨輸了",
+     "start": 204.455,
+     "end": 205.905
+    },
+    {
+     "text": "公司估計至少損失 520 萬澳幣",
+     "start": 205.905,
+     "end": 209.724
+    }
+   ],
+   "keys": {
+    "結果": 11.075
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "horses",
+    "card": {
+     "title": "2019 澳洲大選",
+     "lines": [
+      "Sportsbet 提前派彩給工黨",
+      "工黨落敗，損失 ≥ 520 萬澳幣"
+     ],
+     "at": "結果",
+     "color": "coral",
+     "icon": "WarningCircle"
+    },
+    "src": "媒體報導（2019/5）"
+   },
+   "card": null,
+   "end": 210.174
+  },
+  {
+   "id": "c2g",
+   "ch": "accuracy",
+   "start": 210.174,
+   "audioDur": 10.968,
+   "audio": "audio/c2g.mp3",
+   "cues": [
+    {
+     "text": "所以比較公平的說法是：",
+     "start": 210.274,
+     "end": 212.611
+    },
+    {
+     "text": "賭盤是有用的資訊",
+     "start": 212.611,
+     "end": 214.374
+    },
+    {
+     "text": "但不是神諭",
+     "start": 214.374,
+     "end": 216.286
+    },
+    {
+     "text": "而且準不準",
+     "start": 216.286,
+     "end": 217.561
+    },
+    {
+     "text": "其實也不是各國禁止它的主要原因",
+     "start": 217.561,
+     "end": 221.142
+    }
+   ],
+   "keys": {
+    "而且": 6.112
+   },
+   "scene": {
+    "type": "takeaway",
+    "text": "賭盤是有用的資訊，",
+    "big": "但不是神諭",
+    "sub": "而且「準不準」不是各國禁止的主因",
+    "subAt": "而且",
+    "icon": "Info",
+    "color": "green"
+   },
+   "card": null,
+   "end": 221.742
+  },
+  {
+   "id": "c3a",
+   "ch": "risks",
+   "start": 223.542,
+   "audioDur": 11.616,
+   "audio": "audio/c3a.mp3",
+   "cues": [
+    {
+     "text": "真正讓各國緊張的",
+     "start": 223.642,
+     "end": 225.454
+    },
+    {
+     "text": "是錢可以從三個方向影響選舉：",
+     "start": 225.454,
+     "end": 228.254
+    },
+    {
+     "text": "操縱賠率、用賠率影響選民",
+     "start": 228.254,
+     "end": 231.104
+    },
+    {
+     "text": "還有內線交易",
+     "start": 231.104,
+     "end": 233.167
+    },
+    {
+     "text": "我們一個一個看",
+     "start": 233.167,
+     "end": 235.158
+    }
+   ],
+   "keys": {
+    "操縱賠率": 4.713,
+    "用賠率": 5.875,
+    "內線": 7.875
+   },
+   "scene": {
+    "type": "roadmap",
+    "title": "錢影響選舉的三種方式",
+    "items": [
+     {
+      "text": "操縱賠率",
+      "icon": "HandCoins",
+      "at": "操縱賠率"
+     },
+     {
+      "text": "用賠率影響選民",
+      "icon": "Megaphone",
+      "at": "用賠率"
+     },
+     {
+      "text": "內線交易",
+      "icon": "Eye",
+      "at": "內線"
+     }
+    ],
+    "color": "coral"
+   },
+   "card": {
+    "start": 221.742,
+    "end": 223.542,
+    "chapter": "risks"
+   },
+   "end": 235.608
+  },
+  {
+   "id": "c3b",
+   "ch": "risks",
+   "start": 235.608,
+   "audioDur": 15.624,
+   "audio": "audio/c3b.mp3",
+   "cues": [
+    {
+     "text": "第一，操縱賠率",
+     "start": 235.708,
+     "end": 238.208
+    },
+    {
+     "text": "2012 年美國大選",
+     "start": 238.208,
+     "end": 240.308
+    },
+    {
+     "text": "有研究拿到 Intrade 平台的完整交易紀錄",
+     "start": 240.308,
+     "end": 243.32
+    },
+    {
+     "text": "發現有一個大戶",
+     "start": 243.32,
+     "end": 244.945
+    },
+    {
+     "text": "在最後兩週包下了押羅姆尼部位的三分之一",
+     "start": 244.945,
+     "end": 248.633
+    },
+    {
+     "text": "虧了大約 400 萬美元",
+     "start": 248.633,
+     "end": 251.232
+    }
+   ],
+   "keys": {
+    "400": 13.65
+   },
+   "scene": {
+    "type": "bignum",
+    "kicker": "風險一・操縱賠率",
+    "kickerIcon": "HandCoins",
+    "kickerColor": "coral",
+    "value": 400,
+    "unit": "萬",
+    "suffix": "美元",
+    "label": "2012 Intrade：一個大戶包下押羅姆尼部位的 1/3，虧損約 400 萬美元",
+    "color": "coral",
+    "at": "400",
+    "src": "Rothschild & Sethi (2016), Journal of Prediction Markets 10(1)"
+   },
+   "card": null,
+   "end": 251.682
+  },
+  {
+   "id": "c3c",
+   "ch": "risks",
+   "start": 251.682,
+   "audioDur": 10.248,
+   "audio": "audio/c3c.mp3",
+   "cues": [
+    {
+     "text": "明知會虧還一直買",
+     "start": 251.782,
+     "end": 253.644
+    },
+    {
+     "text": "研究者推測",
+     "start": 253.644,
+     "end": 254.944
+    },
+    {
+     "text": "目的可能是讓羅姆尼看起來比較有希望",
+     "start": 254.944,
+     "end": 258.207
+    },
+    {
+     "text": "藉此拉抬募款",
+     "start": 258.207,
+     "end": 259.682
+    },
+    {
+     "text": "士氣和投票率",
+     "start": 259.682,
+     "end": 261.93
+    }
+   ],
+   "keys": {
+    "明知": 0.1,
+    "看起來": 4.713,
+    "拉抬": 6.888
+   },
+   "scene": {
+    "type": "flow",
+    "title": "明知會虧，為什麼還買？（研究者推測）",
+    "steps": [
+     {
+      "text": "大戶砸錢買進",
+      "icon": "Coins",
+      "at": "明知"
+     },
+     {
+      "text": "賠率看起來更有希望",
+      "icon": "TrendUp",
+      "at": "看起來"
+     },
+     {
+      "text": "拉抬募款、士氣、投票率",
+      "icon": "Megaphone",
+      "at": "拉抬",
+      "hot": true
+     }
+    ]
+   },
+   "card": null,
+   "end": 262.38
+  },
+  {
+   "id": "c3d",
+   "ch": "risks",
+   "start": 262.38,
+   "audioDur": 12.672,
+   "audio": "audio/c3d.mp3",
+   "cues": [
+    {
+     "text": "當然也有經濟學家持相反看法：",
+     "start": 262.48,
+     "end": 265.305
+    },
+    {
+     "text": "操縱者反而會吸引更多懂行情的人進場賺他的錢",
+     "start": 265.305,
+     "end": 269.655
+    },
+    {
+     "text": "讓價格更準",
+     "start": 269.655,
+     "end": 271.617
+    },
+    {
+     "text": "但這有個前提",
+     "start": 271.617,
+     "end": 273.08
+    },
+    {
+     "text": "市場要夠大",
+     "start": 273.08,
+     "end": 275.052
+    }
+   ],
+   "keys": {
+    "相反看法": 1.712,
+    "前提": 9.875
+   },
+   "scene": {
+    "type": "paper",
+    "journal": "Economica 76(302)",
+    "year": "2009",
+    "title": "A Manipulator Can Aid Prediction Market Accuracy",
+    "authors": "Robin Hanson & Ryan Oprea",
+    "hlAt": "相反看法",
+    "sticker": "前提：市場夠大",
+    "stickerAt": "前提",
+    "stickerColor": "yellow"
+   },
+   "card": null,
+   "end": 275.502
+  },
+  {
+   "id": "c3e",
+   "ch": "risks",
+   "start": 275.502,
+   "audioDur": 13.224,
+   "audio": "audio/c3e.mp3",
+   "cues": [
+    {
+     "text": "可是 2025 年哥倫比亞大學的研究估計",
+     "start": 275.602,
+     "end": 279.202
+    },
+    {
+     "text": "Polymarket 過去三年平均約有 25% 的交易量是洗量交易",
+     "start": 279.202,
+     "end": 284.427
+    },
+    {
+     "text": "某一週的選舉市場甚至高達 95%",
+     "start": 284.427,
+     "end": 288.726
+    }
+   ],
+   "keys": {
+    "95": 11.2,
+    "25": 5.825
+   },
+   "scene": {
+    "type": "bars",
+    "title": "Polymarket 疑似「洗量交易」占比（估計）",
+    "items": [
+     {
+      "label": "三年平均",
+      "value": 25,
+      "display": "25%",
+      "color": "yellow"
+     },
+     {
+      "label": "某週選舉市場",
+      "value": 95,
+      "display": "95%",
+      "color": "coral",
+      "at": "95"
+     }
+    ],
+    "max": 100,
+    "at": "25",
+    "src": "Columbia University 研究（2025）"
+   },
+   "card": null,
+   "end": 289.176
+  },
+  {
+   "id": "c3f",
+   "ch": "risks",
+   "start": 289.176,
+   "audioDur": 13.128,
+   "audio": "audio/c3f.mp3",
+   "cues": [
+    {
+     "text": "再想想規模：",
+     "start": 289.276,
+     "end": 290.713
+    },
+    {
+     "text": "總統大選的市場有幾十億美元",
+     "start": 290.713,
+     "end": 293.538
+    },
+    {
+     "text": "大戶都不容易推動",
+     "start": 293.538,
+     "end": 295.276
+    },
+    {
+     "text": "但一場縣市長選舉的盤",
+     "start": 295.276,
+     "end": 297.488
+    },
+    {
+     "text": "可能只有幾百萬台幣",
+     "start": 297.488,
+     "end": 299.351
+    },
+    {
+     "text": "要推動賠率就容易太多了",
+     "start": 299.351,
+     "end": 302.304
+    }
+   ],
+   "keys": {
+    "縣市長": 6.537
+   },
+   "scene": {
+    "type": "scale",
+    "big": {
+     "title": "總統大選",
+     "sub": "數十億美元",
+     "color": "blue"
+    },
+    "small": {
+     "title": "縣市長選舉",
+     "sub": "數百萬台幣",
+     "color": "coral"
+    },
+    "smallAt": "縣市長"
+   },
+   "card": null,
+   "end": 302.754
+  },
+  {
+   "id": "c3g",
+   "ch": "risks",
+   "start": 302.754,
+   "audioDur": 10.68,
+   "audio": "audio/c3g.mp3",
+   "cues": [
+    {
+     "text": "第二，賠率會不會反過來影響選民？",
+     "start": 302.854,
+     "end": 306.716
+    },
+    {
+     "text": "今年九月，美國布倫南司法中心找了 1994 位選民做實驗",
+     "start": 306.716,
+     "end": 313.434
+    }
+   ],
+   "keys": {
+    "第二": 0.1,
+    "布倫南": 5.487
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "podium",
+    "chips": [
+     {
+      "text": "風險二・用賠率影響選民",
+      "at": "第二",
+      "icon": "Megaphone",
+      "color": "coral"
+     },
+     {
+      "text": "布倫南司法中心・1,994 位選民實驗",
+      "at": "布倫南",
+      "icon": "UsersThree"
+     }
+    ]
+   },
+   "card": null,
+   "end": 313.884
+  },
+  {
+   "id": "c3h",
+   "ch": "risks",
+   "start": 313.884,
+   "audioDur": 18.984,
+   "audio": "audio/c3h.mp3",
+   "cues": [
+    {
+     "text": "同一個候選人",
+     "start": 313.984,
+     "end": 315.559
+    },
+    {
+     "text": "在 Kalshi 上的勝率如果是 67% 而不是 50%",
+     "start": 315.559,
+     "end": 320.296
+    },
+    {
+     "text": "選民認為他會贏的比例就高了 10 個百分點",
+     "start": 320.296,
+     "end": 324.696
+    },
+    {
+     "text": "同一份調查裡",
+     "start": 324.696,
+     "end": 326.209
+    },
+    {
+     "text": "超過八成的選民認為",
+     "start": 326.209,
+     "end": 328.221
+    },
+    {
+     "text": "預測市場應該更嚴格管制",
+     "start": 328.221,
+     "end": 330.671
+    },
+    {
+     "text": "甚至直接禁止",
+     "start": 330.671,
+     "end": 332.868
+    }
+   ],
+   "keys": {
+    "同一個": 0.1,
+    "10": 8.838,
+    "八成": 12.662
+   },
+   "scene": {
+    "type": "stats",
+    "items": [
+     {
+      "big": "50% → 67%",
+      "label": "同一候選人在 Kalshi 的勝率",
+      "color": "blue",
+      "at": "同一個"
+     },
+     {
+      "big": "+10",
+      "unit": "個百分點",
+      "label": "選民認為他會贏的比例",
+      "color": "coral",
+      "at": "10"
+     },
+     {
+      "big": "80%+",
+      "label": "選民認為應更嚴管或禁止",
+      "color": "purple",
+      "at": "八成"
+     }
+    ],
+    "src": "Brennan Center for Justice 調查（2026/9）"
+   },
+   "card": null,
+   "end": 333.318
+  },
+  {
+   "id": "c3i",
+   "ch": "risks",
+   "start": 333.318,
+   "audioDur": 14.496,
+   "audio": "audio/c3i.mp3",
+   "cues": [
+    {
+     "text": "不過證據不是一面倒",
+     "start": 333.418,
+     "end": 336.005
+    },
+    {
+     "text": "史丹佛的一項實驗發現",
+     "start": 336.005,
+     "end": 338.205
+    },
+    {
+     "text": "民調數字會影響人對政策的支持",
+     "start": 338.205,
+     "end": 341.28
+    },
+    {
+     "text": "但機率數字幾乎沒有效果",
+     "start": 341.28,
+     "end": 344.255
+    },
+    {
+     "text": "所以影響有多大",
+     "start": 344.255,
+     "end": 345.893
+    },
+    {
+     "text": "學界還在吵",
+     "start": 345.893,
+     "end": 347.814
+    }
+   ],
+   "keys": {
+    "機率": 8.125
+   },
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "民調數字",
+     "sub": "會影響支持度",
+     "color": "coral",
+     "icon": "ChartBar"
+    },
+    "right": {
+     "title": "機率數字",
+     "sub": "幾乎沒有效果",
+     "color": "muted",
+     "icon": "Percent"
+    },
+    "rightAt": "機率",
+    "mid": "vs",
+    "src": "Stanford GSB 工作論文"
+   },
+   "card": null,
+   "end": 348.264
+  },
+  {
+   "id": "c3j",
+   "ch": "risks",
+   "start": 348.264,
+   "audioDur": 11.568,
+   "audio": "audio/c3j.mp3",
+   "cues": [
+    {
+     "text": "台灣檢方擔心的則是更直接的狀況：",
+     "start": 348.364,
+     "end": 351.564
+    },
+    {
+     "text": "有人操控賠率",
+     "start": 351.564,
+     "end": 353.089
+    },
+    {
+     "text": "讓下了注的選民為了贏錢",
+     "start": 353.089,
+     "end": 355.376
+    },
+    {
+     "text": "改變自己的投票",
+     "start": 355.376,
+     "end": 356.889
+    },
+    {
+     "text": "甚至幫押注的一方去拉票",
+     "start": 356.889,
+     "end": 359.832
+    }
+   ],
+   "keys": {
+    "台灣": 0.1,
+    "改變": 7.112,
+    "拉票": 10.15
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "thumbs",
+    "chips": [
+     {
+      "text": "台灣檢方的擔心",
+      "at": "台灣",
+      "icon": "Gavel",
+      "color": "coral"
+     },
+     {
+      "text": "為了贏錢改變投票",
+      "at": "改變",
+      "icon": "Swap"
+     },
+     {
+      "text": "幫押注的一方拉票",
+      "at": "拉票",
+      "icon": "Megaphone"
+     }
+    ]
+   },
+   "card": null,
+   "end": 360.282
+  },
+  {
+   "id": "c3k",
+   "ch": "risks",
+   "start": 360.282,
+   "audioDur": 14.184,
+   "audio": "audio/c3k.mp3",
+   "cues": [
+    {
+     "text": "第三，可能也是最難防的：",
+     "start": 360.382,
+     "end": 362.944
+    },
+    {
+     "text": "內線交易",
+     "start": 362.944,
+     "end": 364.732
+    },
+    {
+     "text": "2024 年英國大選",
+     "start": 364.732,
+     "end": 366.769
+    },
+    {
+     "text": "首相蘇納克的國會私人秘書",
+     "start": 366.769,
+     "end": 369.382
+    },
+    {
+     "text": "在日期公布前下注 100 英鎊",
+     "start": 369.382,
+     "end": 371.794
+    },
+    {
+     "text": "賭大選會在七月舉行",
+     "start": 371.794,
+     "end": 374.466
+    }
+   ],
+   "keys": {
+    "第三": 0.1,
+    "日期": 9.262
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "parliament",
+    "chips": [
+     {
+      "text": "風險三・內線交易",
+      "at": "第三",
+      "icon": "Eye",
+      "color": "coral"
+     },
+     {
+      "text": "首相秘書在日期公布前下注 £100",
+      "at": "日期",
+      "icon": "CalendarX"
+     }
+    ]
+   },
+   "card": null,
+   "end": 374.916
+  },
+  {
+   "id": "c3l",
+   "ch": "risks",
+   "start": 374.916,
+   "audioDur": 13.824,
+   "audio": "audio/c3l.mp3",
+   "cues": [
+    {
+     "text": "事件一路延燒",
+     "start": 375.016,
+     "end": 376.566
+    },
+    {
+     "text": "2025 年 4 月",
+     "start": 376.566,
+     "end": 378.278
+    },
+    {
+     "text": "英國博彩委員會起訴了 15 個人",
+     "start": 378.278,
+     "end": 381.191
+    },
+    {
+     "text": "多數跟保守黨有關",
+     "start": 381.191,
+     "end": 383.678
+    },
+    {
+     "text": "民調也顯示",
+     "start": 383.678,
+     "end": 385.141
+    },
+    {
+     "text": "三分之二的選民不認同這種行為",
+     "start": 385.141,
+     "end": 388.74
+    }
+   ],
+   "keys": {
+    "三分之二": 10.225,
+    "15": 5.1
+   },
+   "scene": {
+    "type": "iconarray",
+    "kicker": "英國・2025",
+    "big": "2/3",
+    "caption": "選民不認同這種行為",
+    "total": 12,
+    "on": 8,
+    "at": "三分之二",
+    "stat": {
+     "big": "15 人",
+     "label": "被英國博彩委員會起訴",
+     "at": "15"
+    },
+    "src": "UK Gambling Commission（2025/4）；Savanta 民調"
+   },
+   "card": null,
+   "end": 389.19
+  },
+  {
+   "id": "c3m",
+   "ch": "risks",
+   "start": 389.19,
+   "audioDur": 17.736,
+   "audio": "audio/c3m.mp3",
+   "cues": [
+    {
+     "text": "注意，這發生在選舉博彩最成熟",
+     "start": 389.29,
+     "end": 392.64
+    },
+    {
+     "text": "監管最完整的英國",
+     "start": 392.64,
+     "end": 395.102
+    },
+    {
+     "text": "美國今年也一樣：",
+     "start": 395.102,
+     "end": 396.727
+    },
+    {
+     "text": "Kalshi 在四月處罰了三位押注自己選情的候選人",
+     "start": 396.727,
+     "end": 400.79
+    },
+    {
+     "text": "同一個月，美國參議院通過禁止參議員和幕僚使用預測市場",
+     "start": 400.79,
+     "end": 406.926
+    }
+   ],
+   "keys": {
+    "注意": 0.1,
+    "Kalshi": 7.537,
+    "參議院": 12.988
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "politicians",
+    "chips": [
+     {
+      "text": "連監管最完整的英國也防不住",
+      "at": "注意",
+      "icon": "ShieldWarning",
+      "color": "coral"
+     },
+     {
+      "text": "Kalshi 處罰 3 位押自己選情的候選人",
+      "at": "Kalshi",
+      "icon": "Gavel"
+     },
+     {
+      "text": "參議院禁止議員和幕僚使用預測市場",
+      "at": "參議院",
+      "icon": "Bank"
+     }
+    ]
+   },
+   "card": null,
+   "end": 407.376
+  },
+  {
+   "id": "c3n",
+   "ch": "risks",
+   "start": 407.376,
+   "audioDur": 13.032,
+   "audio": "audio/c3n.mp3",
+   "cues": [
+    {
+     "text": "說到底，候選人",
+     "start": 407.476,
+     "end": 409.526
+    },
+    {
+     "text": "幕僚和選務人員",
+     "start": 409.526,
+     "end": 411.263
+    },
+    {
+     "text": "本來就是最早知道內情",
+     "start": 411.263,
+     "end": 413.376
+    },
+    {
+     "text": "也最能影響結果的人",
+     "start": 413.376,
+     "end": 416.001
+    },
+    {
+     "text": "讓他們能下注",
+     "start": 416.001,
+     "end": 417.476
+    },
+    {
+     "text": "就像讓球員賭自己的比賽",
+     "start": 417.476,
+     "end": 420.408
+    }
+   ],
+   "keys": {
+    "說到底": 0.1,
+    "讓他們": 8.625
+   },
+   "scene": {
+    "type": "thesis",
+    "leftAt": "說到底",
+    "rightAt": "讓他們",
+    "variant": "callback"
+   },
+   "card": null,
+   "end": 421.008
+  },
+  {
+   "id": "c4a",
+   "ch": "world",
+   "start": 422.808,
+   "audioDur": 5.928,
+   "audio": "audio/c4a.mp3",
+   "cues": [
+    {
+     "text": "了解這三種風險",
+     "start": 422.908,
+     "end": 424.758
+    },
+    {
+     "text": "再來看今天的世界地圖",
+     "start": 424.758,
+     "end": 426.82
+    },
+    {
+     "text": "就很清楚了",
+     "start": 426.82,
+     "end": 428.736
+    }
+   ],
+   "keys": {
+    "世界": 2.913
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "globe",
+    "chips": [
+     {
+      "text": "各國怎麼選擇？",
+      "at": "世界",
+      "icon": "GlobeHemisphereWest",
+      "color": "purple"
+     }
+    ]
+   },
+   "card": {
+    "start": 421.008,
+    "end": 422.808,
+    "chapter": "world"
+   },
+   "end": 429.186
+  },
+  {
+   "id": "c4b",
+   "ch": "world",
+   "start": 429.186,
+   "audioDur": 9.672,
+   "audio": "audio/c4b.mp3",
+   "cues": [
+    {
+     "text": "選擇發牌照",
+     "start": 429.286,
+     "end": 430.773
+    },
+    {
+     "text": "嚴格監管的",
+     "start": 430.773,
+     "end": 432.036
+    },
+    {
+     "text": "主要是英國",
+     "start": 432.036,
+     "end": 433.298
+    },
+    {
+     "text": "愛爾蘭、義大利",
+     "start": 433.298,
+     "end": 435.061
+    },
+    {
+     "text": "澳洲的博彩公司也長期開政治盤",
+     "start": 435.061,
+     "end": 438.858
+    }
+   ],
+   "keys": {
+    "英國": 3.275,
+    "愛爾蘭": 4.112,
+    "義大利": 4.975,
+    "澳洲": 5.875
+   },
+   "scene": {
+    "type": "map",
+    "stage": "green",
+    "green": [
+     {
+      "id": "826",
+      "label": "英國",
+      "at": "英國"
+     },
+     {
+      "id": "372",
+      "label": "愛爾蘭",
+      "at": "愛爾蘭"
+     },
+     {
+      "id": "380",
+      "label": "義大利",
+      "at": "義大利"
+     },
+     {
+      "id": "036",
+      "label": "澳洲",
+      "at": "澳洲"
+     }
+    ],
+    "legend": "發牌照・監管"
+   },
+   "card": null,
+   "end": 439.308
+  },
+  {
+   "id": "c4c",
+   "ch": "world",
+   "start": 439.308,
+   "audioDur": 14.952,
+   "audio": "audio/c4c.mp3",
+   "cues": [
+    {
+     "text": "明確禁止、或根本不發牌照的就多了",
+     "start": 439.408,
+     "end": 442.858
+    },
+    {
+     "text": "像荷蘭、葡萄牙",
+     "start": 442.858,
+     "end": 445.445
+    },
+    {
+     "text": "Polymarket 自己的地區限制清單上",
+     "start": 445.445,
+     "end": 448.22
+    },
+    {
+     "text": "被擋或只能平倉的國家超過 30 個",
+     "start": 448.22,
+     "end": 451.358
+    },
+    {
+     "text": "台灣、泰國都在裡面",
+     "start": 451.358,
+     "end": 454.26
+    }
+   ],
+   "keys": {
+    "荷蘭": 3.775,
+    "葡萄牙": 4.537,
+    "台灣": 12.05,
+    "泰國": 12.812,
+    "30": 11.012
+   },
+   "scene": {
+    "type": "map",
+    "stage": "red",
+    "keepGreen": [
+     "826",
+     "372",
+     "380",
+     "036"
+    ],
+    "red": [
+     {
+      "id": "528",
+      "label": "荷蘭",
+      "at": "荷蘭"
+     },
+     {
+      "id": "620",
+      "label": "葡萄牙",
+      "at": "葡萄牙"
+     },
+     {
+      "id": "158",
+      "label": "台灣",
+      "at": "台灣"
+     },
+     {
+      "id": "764",
+      "label": "泰國",
+      "at": "泰國"
+     }
+    ],
+    "legend": "禁止或不發牌照",
+    "badge": {
+     "text": "Polymarket 限制 30+ 國",
+     "at": "30"
+    },
+    "src": "Polymarket Geographic Restrictions 說明頁"
+   },
+   "card": null,
+   "end": 454.71
+  },
+  {
+   "id": "c4d",
+   "ch": "world",
+   "start": 454.71,
+   "audioDur": 12.84,
+   "audio": "audio/c4d.mp3",
+   "cues": [
+    {
+     "text": "最特別的是美國",
+     "start": 454.81,
+     "end": 457.047
+    },
+    {
+     "text": "2024 年聯邦法院判 Kalshi 勝訴",
+     "start": 457.047,
+     "end": 460.16
+    },
+    {
+     "text": "2025 年監管機關 CFTC 撤回上訴",
+     "start": 460.16,
+     "end": 463.76
+    },
+    {
+     "text": "選舉合約在聯邦層級等於開了綠燈",
+     "start": 463.76,
+     "end": 467.55
+    }
+   ],
+   "keys": {
+    "最特別": 0.1,
+    "聯邦法院": 3.238,
+    "撤回": 7.838
+   },
+   "scene": {
+    "type": "timeline",
+    "title": "美國：Kalshi 選舉合約之路",
+    "events": [
+     {
+      "date": "2023/9",
+      "text": "CFTC 否決 Kalshi 的選舉合約",
+      "at": "最特別"
+     },
+     {
+      "date": "2024/9",
+      "text": "聯邦法院判 Kalshi 勝訴",
+      "at": "聯邦法院"
+     },
+     {
+      "date": "2025/5",
+      "text": "CFTC 撤回上訴，聯邦層級開綠燈",
+      "at": "撤回",
+      "hot": true
+     }
+    ],
+    "icon": "Bank",
+    "src": "CFTC v. KalshiEX；CDC Gaming、CoinDesk"
+   },
+   "card": null,
+   "end": 468.0
+  },
+  {
+   "id": "c4e",
+   "ch": "world",
+   "start": 468.0,
+   "audioDur": 10.392,
+   "audio": "audio/c4e.mp3",
+   "cues": [
+    {
+     "text": "但很多州政府不買單：",
+     "start": 468.1,
+     "end": 470.125
+    },
+    {
+     "text": "全美有 32 個州",
+     "start": 470.125,
+     "end": 471.975
+    },
+    {
+     "text": "在部分或全部情況下禁止賭選舉",
+     "start": 471.975,
+     "end": 474.975
+    },
+    {
+     "text": "很多州正在跟這些平台打官司",
+     "start": 474.975,
+     "end": 478.392
+    }
+   ],
+   "keys": {
+    "32": 2.625
+   },
+   "scene": {
+    "type": "bars",
+    "title": "美國 50 州 + DC 對賭選舉的規定（2026/6）",
+    "items": [
+     {
+      "label": "全面禁止",
+      "value": 23,
+      "display": "23",
+      "color": "coral"
+     },
+     {
+      "label": "部分情況禁止",
+      "value": 9,
+      "display": "9",
+      "color": "yellow"
+     },
+     {
+      "label": "沒有明文規定",
+      "value": 19,
+      "display": "19",
+      "color": "muted"
+     }
+    ],
+    "max": 25,
+    "at": "32",
+    "src": "NCSL（2026/6）"
+   },
+   "card": null,
+   "end": 478.842
+  },
+  {
+   "id": "c4f",
+   "ch": "world",
+   "start": 478.842,
+   "audioDur": 11.112,
+   "audio": "audio/c4f.mp3",
+   "cues": [
+    {
+     "text": "即使如此，錢還是一直進來",
+     "start": 478.942,
+     "end": 482.517
+    },
+    {
+     "text": "今年期中選舉",
+     "start": 482.517,
+     "end": 484.117
+    },
+    {
+     "text": "到八月為止",
+     "start": 484.117,
+     "end": 485.392
+    },
+    {
+     "text": "預測市場上押在選舉的合約就接近兩億美元",
+     "start": 485.392,
+     "end": 489.954
+    }
+   ],
+   "keys": {
+    "兩億": 9.262
+   },
+   "scene": {
+    "type": "bignum",
+    "kicker": "2026 美國期中選舉",
+    "kickerIcon": "Flag",
+    "value": 2,
+    "unit": "億",
+    "suffix": "美元",
+    "prefix": "≈",
+    "label": "截至 8 月，預測市場上的選舉合約金額",
+    "color": "purple",
+    "at": "兩億",
+    "phone": true
+   },
+   "card": null,
+   "end": 490.404
+  },
+  {
+   "id": "c4g",
+   "ch": "world",
+   "start": 490.404,
+   "audioDur": 7.944,
+   "audio": "audio/c4g.mp3",
+   "cues": [
+    {
+     "text": "所以開放的國家",
+     "start": 490.504,
+     "end": 492.129
+    },
+    {
+     "text": "不是不知道風險",
+     "start": 492.129,
+     "end": 493.679
+    },
+    {
+     "text": "而是認為可以用牌照和監管",
+     "start": 493.679,
+     "end": 496.279
+    },
+    {
+     "text": "把風險管住",
+     "start": 496.279,
+     "end": 498.348
+    }
+   ],
+   "keys": {},
+   "scene": {
+    "type": "takeaway",
+    "text": "開放的國家不是不知道風險，",
+    "big": "而是賭監管管得住",
+    "icon": "ShieldCheck",
+    "color": "purple"
+   },
+   "card": null,
+   "end": 498.948
+  },
+  {
+   "id": "c5a",
+   "ch": "taiwan",
+   "start": 500.748,
+   "audioDur": 7.656,
+   "audio": "audio/c5a.mp3",
+   "cues": [
+    {
+     "text": "最後回到台灣",
+     "start": 500.848,
+     "end": 502.973
+    },
+    {
+     "text": "台灣的選舉賭盤其實從來沒消失過",
+     "start": 502.973,
+     "end": 506.248
+    },
+    {
+     "text": "只是一直在地下",
+     "start": 506.248,
+     "end": 508.404
+    }
+   ],
+   "keys": {
+    "台灣": 0.863
+   },
+   "scene": {
+    "type": "map",
+    "stage": "taiwan",
+    "focus": "158",
+    "red": [
+     {
+      "id": "158",
+      "label": "台灣",
+      "at": "台灣"
+     }
+    ],
+    "legend": ""
+   },
+   "card": {
+    "start": 498.948,
+    "end": 500.748,
+    "chapter": "taiwan"
+   },
+   "end": 508.854
+  },
+  {
+   "id": "c5b",
+   "ch": "taiwan",
+   "start": 508.854,
+   "audioDur": 14.136,
+   "audio": "audio/c5b.mp3",
+   "cues": [
+    {
+     "text": "2018 年九合一",
+     "start": 508.954,
+     "end": 510.779
+    },
+    {
+     "text": "有媒體報導",
+     "start": 510.779,
+     "end": 512.066
+    },
+    {
+     "text": "警方調查發現有中資介入賭盤",
+     "start": 512.066,
+     "end": 515.016
+    },
+    {
+     "text": "金流可能高達 350 億台幣",
+     "start": 515.016,
+     "end": 518.291
+    },
+    {
+     "text": "不過這個數字沒辦法獨立查證",
+     "start": 518.291,
+     "end": 520.904
+    },
+    {
+     "text": "大家參考就好",
+     "start": 520.904,
+     "end": 522.99
+    }
+   ],
+   "keys": {
+    "350": 7.2,
+    "不過": 9.438
+   },
+   "scene": {
+    "type": "bignum",
+    "kicker": "2018 九合一",
+    "kickerIcon": "Newspaper",
+    "value": 350,
+    "unit": "億?",
+    "suffix": "台幣",
+    "label": "媒體報導的中資介入賭盤金流",
+    "color": "coral",
+    "at": "350",
+    "tag": "未經證實",
+    "tagAt": "不過",
+    "src": "鏡週刊（2018/10）"
+   },
+   "card": null,
+   "end": 523.44
+  },
+  {
+   "id": "c5c",
+   "ch": "taiwan",
+   "start": 523.44,
+   "audioDur": 15.192,
+   "audio": "audio/c5c.mp3",
+   "cues": [
+    {
+     "text": "2022 年地方選舉前",
+     "start": 523.54,
+     "end": 525.827
+    },
+    {
+     "text": "警方在全台查獲 41 件選舉賭盤",
+     "start": 525.827,
+     "end": 529.102
+    },
+    {
+     "text": "2023 年底",
+     "start": 529.102,
+     "end": 530.565
+    },
+    {
+     "text": "台中警方破獲總統賭盤",
+     "start": 530.565,
+     "end": 532.902
+    },
+    {
+     "text": "查扣現金超過 875 萬",
+     "start": 532.902,
+     "end": 535.54
+    },
+    {
+     "text": "組頭還要求用泰達幣下注",
+     "start": 535.54,
+     "end": 538.632
+    }
+   ],
+   "keys": {
+    "41": 3.725,
+    "875": 10.613
+   },
+   "scene": {
+    "type": "stats",
+    "items": [
+     {
+      "big": "41 件",
+      "label": "2022 地方選舉前全台查獲",
+      "color": "blue",
+      "at": "41"
+     },
+     {
+      "big": "77 人",
+      "label": "2022 涉案人數",
+      "color": "blue",
+      "at": "41"
+     },
+     {
+      "big": "875 萬+",
+      "label": "2023 台中總統賭盤查扣現金，組頭要求泰達幣下注",
+      "color": "coral",
+      "at": "875"
+     }
+    ],
+    "src": "新聞報導（2022、2023）"
+   },
+   "card": null,
+   "end": 539.082
+  },
+  {
+   "id": "c5d",
+   "ch": "taiwan",
+   "start": 539.082,
+   "audioDur": 8.664,
+   "audio": "audio/c5d.mp3",
+   "cues": [
+    {
+     "text": "到了今年，Polymarket 直接開了「哪個政黨拿下最多縣市長」的盤",
+     "start": 539.182,
+     "end": 544.357
+    },
+    {
+     "text": "檢警也開始抓在上面下注的人",
+     "start": 544.357,
+     "end": 547.746
+    }
+   ],
+   "keys": {
+    "Polymarket": 1.212,
+    "檢警": 5.275
+   },
+   "scene": {
+    "type": "broll",
+    "clip": "phone",
+    "chips": [
+     {
+      "text": "2026・Polymarket 開台灣縣市長盤",
+      "at": "Polymarket",
+      "icon": "DeviceMobile"
+     },
+     {
+      "text": "檢警開始抓下注者",
+      "at": "檢警",
+      "icon": "Siren",
+      "color": "coral"
+     }
+    ]
+   },
+   "card": null,
+   "end": 548.196
+  },
+  {
+   "id": "c5e",
+   "ch": "taiwan",
+   "start": 548.196,
+   "audioDur": 11.352,
+   "audio": "audio/c5e.mp3",
+   "cues": [
+    {
+     "text": "依照選罷法第 103 條之 1",
+     "start": 548.296,
+     "end": 551.008
+    },
+    {
+     "text": "網路賭選舉結果",
+     "start": 551.008,
+     "end": 552.733
+    },
+    {
+     "text": "最高可以判六個月徒刑",
+     "start": 552.733,
+     "end": 554.896
+    },
+    {
+     "text": "而檢舉選舉賭盤成立",
+     "start": 554.896,
+     "end": 557.008
+    },
+    {
+     "text": "最高獎金是 500 萬",
+     "start": 557.008,
+     "end": 559.548
+    }
+   ],
+   "keys": {
+    "檢舉": 6.888
+   },
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "最重 6 個月",
+     "sub": "選罷法 §103-1：網路賭選舉結果",
+     "color": "coral",
+     "icon": "Gavel"
+    },
+    "right": {
+     "title": "最高 500 萬",
+     "sub": "檢舉選舉賭盤成立的獎金",
+     "color": "yellow",
+     "icon": "Trophy"
+    },
+    "rightAt": "檢舉",
+    "mid": "",
+    "src": "公職人員選舉罷免法；台中地檢署（2026/4）"
+   },
+   "card": null,
+   "end": 559.998
+  },
+  {
+   "id": "c5f",
+   "ch": "taiwan",
+   "start": 559.998,
+   "audioDur": 15.912,
+   "audio": "audio/c5f.mp3",
+   "cues": [
+    {
+     "text": "但漏洞也很明顯：",
+     "start": 560.098,
+     "end": 561.923
+    },
+    {
+     "text": "平台在國外",
+     "start": 561.923,
+     "end": 563.298
+    },
+    {
+     "text": "用穩定幣下注",
+     "start": 563.298,
+     "end": 564.798
+    },
+    {
+     "text": "抓到的大多是小額散戶",
+     "start": 564.798,
+     "end": 566.885
+    },
+    {
+     "text": "大額資金很難追",
+     "start": 566.885,
+     "end": 569.198
+    },
+    {
+     "text": "立法院法制局已經建議修法",
+     "start": 569.198,
+     "end": 571.998
+    },
+    {
+     "text": "把網路和區塊鏈平台明確納入處罰",
+     "start": 571.998,
+     "end": 575.91
+    }
+   ],
+   "keys": {
+    "平台": 1.925,
+    "穩定幣": 3.45,
+    "小額": 5.763,
+    "法制局": 9.787
+   },
+   "scene": {
+    "type": "flow",
+    "title": "現行法的三個缺口",
+    "steps": [
+     {
+      "text": "平台在國外",
+      "icon": "GlobeHemisphereWest",
+      "at": "平台"
+     },
+     {
+      "text": "用穩定幣下注",
+      "icon": "CurrencyBtc",
+      "at": "穩定幣"
+     },
+     {
+      "text": "抓到的多是小額散戶",
+      "icon": "User",
+      "at": "小額"
+     }
+    ],
+    "after": {
+     "text": "法制局建議：把網路與區塊鏈平台明確納入處罰",
+     "at": "法制局"
+    },
+    "plain": true
+   },
+   "card": null,
+   "end": 576.51
+  },
+  {
+   "id": "e1",
+   "ch": "end",
+   "start": 576.51,
+   "audioDur": 15.216,
+   "audio": "audio/e1.mp3",
+   "cues": [
+    {
+     "text": "所以，為什麼全世界只有這麼少的國家開放賭選舉？",
+     "start": 576.61,
+     "end": 581.835
+    },
+    {
+     "text": "不是因為賭盤一定不準",
+     "start": 581.835,
+     "end": 583.923
+    },
+    {
+     "text": "而是因為選舉跟球賽有一個根本的差別：",
+     "start": 583.923,
+     "end": 587.447
+    },
+    {
+     "text": "下注的人，同時也可能是影響結果的人",
+     "start": 587.447,
+     "end": 591.726
+    }
+   ],
+   "keys": {
+    "而是因為": 7.412,
+    "下注的人": 10.938
+   },
+   "scene": {
+    "type": "thesis",
+    "leftAt": "而是因為",
+    "rightAt": "下注的人",
+    "variant": "final"
+   },
+   "card": null,
+   "end": 592.176
+  },
+  {
+   "id": "e2",
+   "ch": "end",
+   "start": 592.176,
+   "audioDur": 9.12,
+   "audio": "audio/e2.mp3",
+   "cues": [
+    {
+     "text": "球賽被操縱",
+     "start": 592.276,
+     "end": 593.626
+    },
+    {
+     "text": "毀掉的是一場比賽",
+     "start": 593.626,
+     "end": 595.401
+    },
+    {
+     "text": "選舉被操縱",
+     "start": 595.401,
+     "end": 596.726
+    },
+    {
+     "text": "毀掉的是整個社會接下來四年",
+     "start": 596.726,
+     "end": 599.364
+    },
+    {
+     "text": "由誰來治理",
+     "start": 599.364,
+     "end": 601.296
+    }
+   ],
+   "keys": {
+    "選舉被操縱": 3.225
+   },
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "一場比賽",
+     "sub": "球賽被操縱",
+     "color": "muted",
+     "icon": "SoccerBall"
+    },
+    "right": {
+     "title": "四年的治理",
+     "sub": "選舉被操縱",
+     "color": "coral",
+     "icon": "Bank"
+    },
+    "rightAt": "選舉被操縱",
+    "mid": "vs"
+   },
+   "card": null,
+   "end": 601.746
+  },
+  {
+   "id": "e3",
+   "ch": "end",
+   "start": 601.746,
+   "audioDur": 12.672,
+   "audio": "audio/e3.mp3",
+   "cues": [
+    {
+     "text": "開放的國家押的是：",
+     "start": 601.846,
+     "end": 603.671
+    },
+    {
+     "text": "資訊的價值大於風險",
+     "start": 603.671,
+     "end": 605.659
+    },
+    {
+     "text": "而且監管跟得上",
+     "start": 605.659,
+     "end": 607.996
+    },
+    {
+     "text": "禁止的國家則認為：",
+     "start": 607.996,
+     "end": 609.896
+    },
+    {
+     "text": "只要錢有一點機會滲進投票",
+     "start": 609.896,
+     "end": 612.446
+    },
+    {
+     "text": "代價就太大了",
+     "start": 612.446,
+     "end": 614.418
+    }
+   ],
+   "keys": {
+    "禁止": 6.25
+   },
+   "scene": {
+    "type": "scaleBeam",
+    "left": {
+     "title": "資訊",
+     "color": "blue",
+     "caption": "開放派：資訊 > 風險，監管跟得上"
+    },
+    "right": {
+     "title": "公正",
+     "color": "purple",
+     "caption": "禁止派：錢有一點機會滲進投票就太危險"
+    },
+    "rightAt": "禁止"
+   },
+   "card": null,
+   "end": 614.868
+  },
+  {
+   "id": "e4",
+   "ch": "end",
+   "start": 614.868,
+   "audioDur": 13.848,
+   "audio": "audio/e4.mp3",
+   "cues": [
+    {
+     "text": "你覺得呢？",
+     "start": 614.968,
+     "end": 616.593
+    },
+    {
+     "text": "台灣應該像英國一樣發牌照管理",
+     "start": 616.593,
+     "end": 619.493
+    },
+    {
+     "text": "還是維持現在的禁止？",
+     "start": 619.493,
+     "end": 622.031
+    },
+    {
+     "text": "留言告訴我",
+     "start": 622.031,
+     "end": 623.906
+    },
+    {
+     "text": "影片用到的論文和資料",
+     "start": 623.906,
+     "end": 626.081
+    },
+    {
+     "text": "我都整理在說明欄了",
+     "start": 626.081,
+     "end": 628.716
+    }
+   ],
+   "keys": {},
+   "scene": {
+    "type": "endcard",
+    "question": "你覺得呢？",
+    "options": [
+     {
+      "text": "像英國一樣發牌照管理",
+      "color": "green",
+      "icon": "Certificate"
+     },
+     {
+      "text": "維持現在的禁止",
+      "color": "coral",
+      "icon": "Prohibit"
+     }
+    ],
+    "clip": "street"
+   },
+   "card": null,
+   "end": 630.216
+  }
+ ]
+}
