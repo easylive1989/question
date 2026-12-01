@@ -1,0 +1,107 @@
+{
+ "say": "所以一百多年前大家擔心的，跟今天一模一樣：錢，會不會跑進投票裡。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3875,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5,
+   "d": 0.2875,
+   "text": "一百"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.85,
+   "d": 0.1125,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.975,
+   "d": 0.3625,
+   "text": "年前"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.375,
+   "d": 0.35,
+   "text": "大家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7375,
+   "d": 0.6625,
+   "text": "擔心的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7125,
+   "d": 0.0875,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8625,
+   "d": 0.325,
+   "text": "今天"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1875,
+   "d": 0.35,
+   "text": "一模"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5625,
+   "d": 0.4125,
+   "text": "一樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2875,
+   "d": 0.325,
+   "text": "錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9375,
+   "d": 0.1375,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0875,
+   "d": 0.2875,
+   "text": "不會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3875,
+   "d": 0.1875,
+   "text": "跑"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.625,
+   "d": 0.075,
+   "text": "進"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.775,
+   "d": 0.4125,
+   "text": "投票"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2,
+   "d": 0.2375,
+   "text": "裡"
+  }
+ ]
+}

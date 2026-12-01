@@ -1,0 +1,101 @@
+{
+ "say": "最後回到台灣。台灣的選舉賭盤其實從來沒消失過，只是一直在地下。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3875,
+   "text": "最後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.3375,
+   "text": "回到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8625,
+   "d": 0.45,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.225,
+   "d": 0.4875,
+   "text": "台灣的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.725,
+   "d": 0.3625,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.125,
+   "d": 0.1625,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.325,
+   "d": 0.1875,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5625,
+   "d": 0.3625,
+   "text": "其實"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9375,
+   "d": 0.3875,
+   "text": "從來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3375,
+   "d": 0.1375,
+   "text": "沒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4875,
+   "d": 0.3375,
+   "text": "消失"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9125,
+   "d": 0.2875,
+   "text": "過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5,
+   "d": 0.2625,
+   "text": "只是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7625,
+   "d": 0.275,
+   "text": "一直"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0625,
+   "d": 0.1625,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.25,
+   "d": 0.5,
+   "text": "地下"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "say": "依照選罷法第103條之1，網路賭選舉結果，最高可以判六個月徒刑；而檢舉選舉賭盤成立，最高獎金是500萬。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3375,
+   "text": "依照"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.45,
+   "d": 0.575,
+   "text": "選罷法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0375,
+   "d": 0.775,
+   "text": "第103"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.8625,
+   "d": 0.1625,
+   "text": "條"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.075,
+   "d": 0.0875,
+   "text": "之"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1625,
+   "d": 0.375,
+   "text": "1"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8125,
+   "d": 0.3,
+   "text": "網路"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1625,
+   "d": 0.3,
+   "text": "賭選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.525,
+   "d": 0.6875,
+   "text": "舉結果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.5375,
+   "d": 0.3125,
+   "text": "最高"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9125,
+   "d": 0.175,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.125,
+   "d": 0.225,
+   "text": "判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.35,
+   "d": 0.15,
+   "text": "六"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.55,
+   "d": 0.125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6875,
+   "d": 0.1375,
+   "text": "月"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8375,
+   "d": 0.55,
+   "text": "徒刑"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7,
+   "d": 0.15,
+   "text": "而"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8875,
+   "d": 0.3125,
+   "text": "檢舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2375,
+   "d": 0.3625,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.625,
+   "d": 0.1625,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.825,
+   "d": 0.1625,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.025,
+   "d": 0.5,
+   "text": "成立"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8125,
+   "d": 0.3125,
+   "text": "最高"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.1625,
+   "d": 0.3375,
+   "text": "獎金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.575,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7875,
+   "d": 0.6375,
+   "text": "500萬"
+  }
+ ]
+}

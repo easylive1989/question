@@ -1,0 +1,167 @@
+{
+ "say": "台灣檢方擔心的則是更直接的狀況：有人操控賠率，讓下了注的選民為了贏錢，改變自己的投票，甚至幫押注的一方去拉票。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3625,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.3375,
+   "text": "檢方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8875,
+   "d": 0.5625,
+   "text": "擔心的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4875,
+   "d": 0.1625,
+   "text": "則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6625,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.85,
+   "d": 0.125,
+   "text": "更"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0375,
+   "d": 0.4,
+   "text": "直接的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4875,
+   "d": 0.5125,
+   "text": "狀況"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3,
+   "d": 0.25,
+   "text": "有人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6,
+   "d": 0.325,
+   "text": "操控"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.975,
+   "d": 0.525,
+   "text": "賠率"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.825,
+   "d": 0.1625,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.025,
+   "d": 0.1875,
+   "text": "下"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.225,
+   "d": 0.0875,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3625,
+   "d": 0.25,
+   "text": "注的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.625,
+   "d": 0.325,
+   "text": "選民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.975,
+   "d": 0.2875,
+   "text": "為了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.275,
+   "d": 0.5125,
+   "text": "贏錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1125,
+   "d": 0.2625,
+   "text": "改變"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4375,
+   "d": 0.3875,
+   "text": "自己的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8375,
+   "d": 0.5375,
+   "text": "投票"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.625,
+   "d": 0.3625,
+   "text": "甚至"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.025,
+   "d": 0.1625,
+   "text": "幫"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2375,
+   "d": 0.4125,
+   "text": "押注的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6625,
+   "d": 0.275,
+   "text": "一方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.975,
+   "d": 0.1375,
+   "text": "去"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.15,
+   "d": 0.5125,
+   "text": "拉票"
+  }
+ ]
+}

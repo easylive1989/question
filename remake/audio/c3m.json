@@ -1,0 +1,245 @@
+{
+ "say": "注意，這發生在選舉博彩最成熟、監管最完整的英國。美國今年也一樣：Kalshi在四月處罰了三位押注自己選情的候選人；同一個月，美國參議院通過禁止參議員和幕僚使用預測市場。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.525,
+   "text": "注意"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.925,
+   "d": 0.1125,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0625,
+   "d": 0.3375,
+   "text": "發生"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4625,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6125,
+   "d": 0.3375,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0125,
+   "d": 0.1625,
+   "text": "博"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.2,
+   "d": 0.175,
+   "text": "彩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4125,
+   "d": 0.125,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.55,
+   "d": 0.5875,
+   "text": "成熟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.45,
+   "d": 0.325,
+   "text": "監管"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.825,
+   "d": 0.125,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9875,
+   "d": 0.45,
+   "text": "完整的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4375,
+   "d": 0.5625,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.9125,
+   "d": 0.3375,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3,
+   "d": 0.325,
+   "text": "今年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6625,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.825,
+   "d": 0.4125,
+   "text": "一樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5375,
+   "d": 0.2875,
+   "text": "Kalshi"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8875,
+   "d": 0.1125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0125,
+   "d": 0.35,
+   "text": "四月"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.375,
+   "d": 0.4125,
+   "text": "處罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8,
+   "d": 0.0875,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9,
+   "d": 0.3375,
+   "text": "三位"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2625,
+   "d": 0.3875,
+   "text": "押注"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7125,
+   "d": 0.275,
+   "text": "自己"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0125,
+   "d": 0.4875,
+   "text": "選情的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.5375,
+   "d": 0.6875,
+   "text": "候選人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.6,
+   "d": 0.2625,
+   "text": "同一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.925,
+   "d": 0.1375,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.075,
+   "d": 0.3125,
+   "text": "月"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.6375,
+   "d": 0.325,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.9875,
+   "d": 0.575,
+   "text": "參議院"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.6125,
+   "d": 0.3125,
+   "text": "通過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.9875,
+   "d": 0.2625,
+   "text": "禁止"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.3,
+   "d": 0.6375,
+   "text": "參議員"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.0375,
+   "d": 0.175,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.225,
+   "d": 0.35,
+   "text": "幕僚"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.5875,
+   "d": 0.3375,
+   "text": "使用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.9625,
+   "d": 0.3375,
+   "text": "預測"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.3125,
+   "d": 0.4875,
+   "text": "市場"
+  }
+ ]
+}

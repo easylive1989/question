@@ -1,0 +1,179 @@
+{
+ "say": "但很多州政府不買單：全美有32個州，在部分或全部情況下禁止賭選舉，很多州正在跟這些平台打官司。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1625,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.1125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.475,
+   "d": 0.15,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.675,
+   "d": 0.1375,
+   "text": "州"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.875,
+   "d": 0.3125,
+   "text": "政府"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.225,
+   "d": 0.0875,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3375,
+   "d": 0.45,
+   "text": "買單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.125,
+   "d": 0.2,
+   "text": "全"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.325,
+   "d": 0.15,
+   "text": "美"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5,
+   "d": 0.1,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.625,
+   "d": 0.6875,
+   "text": "32個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3625,
+   "d": 0.2875,
+   "text": "州"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.975,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1625,
+   "d": 0.275,
+   "text": "部分"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4875,
+   "d": 0.1375,
+   "text": "或"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6625,
+   "d": 0.3,
+   "text": "全部"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0,
+   "d": 0.3625,
+   "text": "情況"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3875,
+   "d": 0.2375,
+   "text": "下"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6375,
+   "d": 0.2625,
+   "text": "禁止"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.925,
+   "d": 0.2,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1375,
+   "d": 0.525,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.975,
+   "d": 0.125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.15,
+   "d": 0.15,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.15,
+   "text": "州"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5625,
+   "d": 0.325,
+   "text": "正在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.95,
+   "d": 0.0875,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1,
+   "d": 0.2875,
+   "text": "這些"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4,
+   "d": 0.3625,
+   "text": "平台"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.775,
+   "d": 0.7,
+   "text": "打官司"
+  }
+ ]
+}

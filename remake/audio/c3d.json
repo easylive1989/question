@@ -1,0 +1,215 @@
+{
+ "say": "當然也有經濟學家持相反看法：操縱者反而會吸引更多懂行情的人進場賺他的錢，讓價格更準。但這有個前提，市場要夠大。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.325,
+   "text": "當然"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.475,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.625,
+   "d": 0.1125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8,
+   "d": 0.2875,
+   "text": "經濟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1375,
+   "d": 0.375,
+   "text": "學家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5125,
+   "d": 0.1625,
+   "text": "持"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7125,
+   "d": 0.3625,
+   "text": "相反"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1375,
+   "d": 0.4875,
+   "text": "看法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.925,
+   "d": 0.3375,
+   "text": "操縱"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3125,
+   "d": 0.1625,
+   "text": "者"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4875,
+   "d": 0.3,
+   "text": "反而"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8125,
+   "d": 0.1375,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.975,
+   "d": 0.3125,
+   "text": "吸引"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3875,
+   "d": 0.1,
+   "text": "更"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.55,
+   "d": 0.15,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7125,
+   "d": 0.15,
+   "text": "懂"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9,
+   "d": 0.525,
+   "text": "行情的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.425,
+   "d": 0.2125,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.725,
+   "d": 0.325,
+   "text": "進場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1125,
+   "d": 0.1375,
+   "text": "賺"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2875,
+   "d": 0.2875,
+   "text": "他的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5875,
+   "d": 0.3875,
+   "text": "錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.275,
+   "d": 0.175,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5,
+   "d": 0.3125,
+   "text": "價格"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.875,
+   "d": 0.1,
+   "text": "更"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.05,
+   "d": 0.2375,
+   "text": "準"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2375,
+   "d": 0.15,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.45,
+   "d": 0.1375,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5875,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7625,
+   "d": 0.1,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.875,
+   "d": 0.5875,
+   "text": "前提"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7,
+   "d": 0.4,
+   "text": "市場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.15,
+   "d": 0.1375,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.3375,
+   "d": 0.15,
+   "text": "夠"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5,
+   "d": 0.3,
+   "text": "大"
+  }
+ ]
+}

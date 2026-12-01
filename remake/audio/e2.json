@@ -1,0 +1,125 @@
+{
+ "say": "球賽被操縱，毀掉的是一場比賽；選舉被操縱，毀掉的是整個社會接下來四年，由誰來治理。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.425,
+   "text": "球賽"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.525,
+   "d": 0.125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6625,
+   "d": 0.5375,
+   "text": "操縱"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.45,
+   "d": 0.4875,
+   "text": "毀掉的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.95,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.075,
+   "d": 0.3125,
+   "text": "一場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4375,
+   "d": 0.4875,
+   "text": "比賽"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.225,
+   "d": 0.325,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5875,
+   "d": 0.1125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7125,
+   "d": 0.5375,
+   "text": "操縱"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.55,
+   "d": 0.45,
+   "text": "毀掉的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0125,
+   "d": 0.1125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1625,
+   "d": 0.3125,
+   "text": "整個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4875,
+   "d": 0.3375,
+   "text": "社會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.875,
+   "d": 0.4625,
+   "text": "接下來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.35,
+   "d": 0.525,
+   "text": "四年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1875,
+   "d": 0.1375,
+   "text": "由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.1625,
+   "text": "誰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.525,
+   "d": 0.1625,
+   "text": "來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7375,
+   "d": 0.45,
+   "text": "治理"
+  }
+ ]
+}

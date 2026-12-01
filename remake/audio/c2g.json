@@ -1,0 +1,155 @@
+{
+ "say": "所以比較公平的說法是：賭盤是有用的資訊，但不是神諭。而且準不準，其實也不是各國禁止它的主要原因。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.325,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9,
+   "d": 0.4125,
+   "text": "公平的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.325,
+   "d": 0.4125,
+   "text": "說法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.75,
+   "d": 0.3625,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4375,
+   "d": 0.1125,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.575,
+   "d": 0.1625,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7625,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9,
+   "d": 0.475,
+   "text": "有用的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4125,
+   "d": 0.475,
+   "text": "資訊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2,
+   "d": 0.1375,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3625,
+   "d": 0.25,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.65,
+   "d": 0.175,
+   "text": "神"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8875,
+   "d": 0.2375,
+   "text": "諭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1125,
+   "d": 0.3375,
+   "text": "而且"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4625,
+   "d": 0.1625,
+   "text": "準"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6875,
+   "d": 0.4,
+   "text": "不準"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3875,
+   "d": 0.3625,
+   "text": "其實"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.75,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.925,
+   "d": 0.2125,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1875,
+   "d": 0.3,
+   "text": "各國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5375,
+   "d": 0.3,
+   "text": "禁止"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.875,
+   "d": 0.3,
+   "text": "它的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.225,
+   "d": 0.325,
+   "text": "主要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5625,
+   "d": 0.425,
+   "text": "原因"
+  }
+ ]
+}

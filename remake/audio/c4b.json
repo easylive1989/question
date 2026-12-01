@@ -1,0 +1,119 @@
+{
+ "say": "選擇發牌照、嚴格監管的，主要是英國、愛爾蘭、義大利；澳洲的博彩公司也長期開政治盤。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4375,
+   "text": "選擇"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5625,
+   "d": 0.2,
+   "text": "發"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7625,
+   "d": 0.525,
+   "text": "牌照"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5875,
+   "d": 0.2875,
+   "text": "嚴格"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9125,
+   "d": 0.65,
+   "text": "監管的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.85,
+   "d": 0.3,
+   "text": "主要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1625,
+   "d": 0.1125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.275,
+   "d": 0.55,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1125,
+   "d": 0.5125,
+   "text": "愛爾蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.975,
+   "d": 0.6,
+   "text": "義大利"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.875,
+   "d": 0.45,
+   "text": "澳洲的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3875,
+   "d": 0.1,
+   "text": "博"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5125,
+   "d": 0.175,
+   "text": "彩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.75,
+   "d": 0.4375,
+   "text": "公司"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2,
+   "d": 0.2125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.425,
+   "d": 0.3375,
+   "text": "長期"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8375,
+   "d": 0.15,
+   "text": "開"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.025,
+   "d": 0.2875,
+   "text": "政治"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3875,
+   "d": 0.2875,
+   "text": "盤"
+  }
+ ]
+}

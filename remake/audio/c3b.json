@@ -1,0 +1,227 @@
+{
+ "say": "第一，操縱賠率。二零一二年美國大選，有研究拿到Intrade平台的完整交易紀錄，發現有一個大戶，在最後兩週包下了押羅姆尼部位的三分之一，虧了大約400萬美元。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.45,
+   "text": "第一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.775,
+   "d": 0.3625,
+   "text": "操縱"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1875,
+   "d": 0.475,
+   "text": "賠率"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6,
+   "d": 0.3,
+   "text": "二零"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.95,
+   "d": 0.3375,
+   "text": "一二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.325,
+   "d": 0.1875,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5125,
+   "d": 0.325,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8625,
+   "d": 0.525,
+   "text": "大選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7,
+   "d": 0.1375,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8875,
+   "d": 0.275,
+   "text": "研究"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1875,
+   "d": 0.3,
+   "text": "拿到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.525,
+   "d": 0.2875,
+   "text": "Intrade"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8375,
+   "d": 0.4625,
+   "text": "平台的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.325,
+   "d": 0.325,
+   "text": "完整"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.725,
+   "d": 0.225,
+   "text": "交易"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.025,
+   "d": 0.4875,
+   "text": "紀錄"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7125,
+   "d": 0.3875,
+   "text": "發現"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.125,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3,
+   "d": 0.1875,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4875,
+   "d": 0.575,
+   "text": "大戶"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.3375,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.525,
+   "d": 0.3375,
+   "text": "最後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9,
+   "d": 0.1375,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0875,
+   "d": 0.35,
+   "text": "週包"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.45,
+   "d": 0.2125,
+   "text": "下"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6625,
+   "d": 0.0875,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.775,
+   "d": 0.3625,
+   "text": "押羅"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1375,
+   "d": 0.15,
+   "text": "姆"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.325,
+   "d": 0.125,
+   "text": "尼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.4875,
+   "d": 0.4125,
+   "text": "部位的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9,
+   "d": 0.3125,
+   "text": "三分"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.275,
+   "d": 0.45,
+   "text": "之一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.025,
+   "d": 0.1375,
+   "text": "虧"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.1875,
+   "d": 0.1,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.3,
+   "d": 0.325,
+   "text": "大約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.65,
+   "d": 0.5375,
+   "text": "400萬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.1875,
+   "d": 0.475,
+   "text": "美元"
+  }
+ ]
+}

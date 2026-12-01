@@ -1,0 +1,167 @@
+{
+ "say": "最特別的是美國。二零二四年聯邦法院判Kalshi勝訴，二零二五年監管機關CFTC撤回上訴，選舉合約在聯邦層級等於開了綠燈。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1875,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.4625,
+   "text": "特別的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7875,
+   "d": 0.175,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9875,
+   "d": 0.5125,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3375,
+   "d": 0.675,
+   "text": "二零二四"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0375,
+   "d": 0.2,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2375,
+   "d": 0.35,
+   "text": "聯邦"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6375,
+   "d": 0.3375,
+   "text": "法院"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0125,
+   "d": 0.15,
+   "text": "判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.225,
+   "d": 0.3,
+   "text": "Kalshi"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.5625,
+   "d": 0.5875,
+   "text": "勝訴"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.45,
+   "d": 0.6875,
+   "text": "二零二五"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1875,
+   "d": 0.1375,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.375,
+   "d": 0.35,
+   "text": "監管"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7875,
+   "d": 0.325,
+   "text": "機關"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.15,
+   "d": 0.65,
+   "text": "CFTC"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8375,
+   "d": 0.3375,
+   "text": "撤回"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2,
+   "d": 0.575,
+   "text": "上訴"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.05,
+   "d": 0.3375,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.4625,
+   "d": 0.3625,
+   "text": "合約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.85,
+   "d": 0.1625,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0125,
+   "d": 0.3625,
+   "text": "聯邦"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4375,
+   "d": 0.3125,
+   "text": "層級"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.8125,
+   "d": 0.2625,
+   "text": "等於"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1625,
+   "d": 0.1875,
+   "text": "開"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.35,
+   "d": 0.125,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.475,
+   "d": 0.3875,
+   "text": "綠燈"
+  }
+ ]
+}

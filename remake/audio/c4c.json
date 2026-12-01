@@ -1,0 +1,203 @@
+{
+ "say": "明確禁止、或根本不發牌照的就多了，像荷蘭、葡萄牙。Polymarket自己的地區限制清單上，被擋或只能平倉的國家超過30個，台灣、泰國都在裡面。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "明確"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.525,
+   "d": 0.525,
+   "text": "禁止"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.325,
+   "d": 0.15,
+   "text": "或"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.525,
+   "d": 0.2625,
+   "text": "根本"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.85,
+   "d": 0.0875,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9375,
+   "d": 0.2125,
+   "text": "發"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1625,
+   "d": 0.4625,
+   "text": "牌照的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.65,
+   "d": 0.125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8375,
+   "d": 0.1375,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.025,
+   "d": 0.25,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.55,
+   "d": 0.175,
+   "text": "像"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.775,
+   "d": 0.4625,
+   "text": "荷蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.5375,
+   "d": 0.7125,
+   "text": "葡萄牙"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1375,
+   "d": 0.625,
+   "text": "Polymarket"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8125,
+   "d": 0.3625,
+   "text": "自己的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.225,
+   "d": 0.2875,
+   "text": "地區"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5625,
+   "d": 0.325,
+   "text": "限制"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.9125,
+   "d": 0.3625,
+   "text": "清單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3125,
+   "d": 0.3125,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9125,
+   "d": 0.125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0625,
+   "d": 0.15,
+   "text": "擋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.25,
+   "d": 0.1375,
+   "text": "或"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.45,
+   "d": 0.2625,
+   "text": "只能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7375,
+   "d": 0.1125,
+   "text": "平"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.925,
+   "d": 0.325,
+   "text": "倉的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.3125,
+   "d": 0.3125,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.625,
+   "d": 0.35,
+   "text": "超過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0125,
+   "d": 0.75,
+   "text": "30個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.05,
+   "d": 0.45,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.8125,
+   "d": 0.325,
+   "text": "泰國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.1625,
+   "d": 0.1125,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.3125,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4625,
+   "d": 0.5,
+   "text": "裡面"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "say": "但就在今年的台灣，有人只在同一個平台押了20顆USDC，大約台幣六百多塊，就被警方帶回偵辦。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1625,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.1125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4625,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.65,
+   "d": 0.3875,
+   "text": "今年的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.075,
+   "d": 0.4875,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.875,
+   "d": 0.275,
+   "text": "有人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.2125,
+   "d": 0.0875,
+   "text": "只"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3375,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5,
+   "d": 0.2875,
+   "text": "同一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.85,
+   "d": 0.1125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9875,
+   "d": 0.375,
+   "text": "平台"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.375,
+   "d": 0.1875,
+   "text": "押"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5625,
+   "d": 0.075,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.65,
+   "d": 0.5875,
+   "text": "20顆"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.25,
+   "d": 0.7875,
+   "text": "USDC"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.325,
+   "d": 0.2875,
+   "text": "大約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.625,
+   "d": 0.35,
+   "text": "台幣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0125,
+   "d": 0.3125,
+   "text": "六百"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.375,
+   "d": 0.1375,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5375,
+   "d": 0.325,
+   "text": "塊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.15,
+   "d": 0.125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2875,
+   "d": 0.1125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.45,
+   "d": 0.3375,
+   "text": "警方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.825,
+   "d": 0.3375,
+   "text": "帶回"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2125,
+   "d": 0.4375,
+   "text": "偵辦"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "say": "再想想規模：總統大選的市場有幾十億美元，大戶都不容易推動；但一場縣市長選舉的盤，可能只有幾百萬台幣，要推動賠率就容易太多了。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.175,
+   "text": "再"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3,
+   "d": 0.175,
+   "text": "想"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5,
+   "d": 0.1375,
+   "text": "想"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.725,
+   "d": 0.525,
+   "text": "規模"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5375,
+   "d": 0.325,
+   "text": "總統"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9,
+   "d": 0.4625,
+   "text": "大選的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.375,
+   "d": 0.4375,
+   "text": "市場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.075,
+   "d": 0.0875,
+   "text": "幾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2125,
+   "d": 0.3,
+   "text": "十億"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5375,
+   "d": 0.4875,
+   "text": "美元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3625,
+   "d": 0.3375,
+   "text": "大戶"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.75,
+   "d": 0.1,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.85,
+   "d": 0.425,
+   "text": "不容易"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.35,
+   "d": 0.4625,
+   "text": "推動"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1,
+   "d": 0.1375,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2375,
+   "d": 0.275,
+   "text": "一場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5375,
+   "d": 0.5625,
+   "text": "縣市長"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.125,
+   "d": 0.475,
+   "text": "選舉的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6625,
+   "d": 0.3,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3125,
+   "d": 0.2375,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.6125,
+   "d": 0.25,
+   "text": "只有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.925,
+   "d": 0.125,
+   "text": "幾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.075,
+   "d": 0.325,
+   "text": "百萬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.425,
+   "d": 0.5,
+   "text": "台幣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.175,
+   "d": 0.1375,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.3625,
+   "d": 0.25,
+   "text": "推動"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6625,
+   "d": 0.375,
+   "text": "賠率"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0875,
+   "d": 0.1875,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.2875,
+   "d": 0.25,
+   "text": "容易"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.6125,
+   "d": 0.15,
+   "text": "太"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.8125,
+   "d": 0.1375,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0,
+   "d": 0.225,
+   "text": "了"
+  }
+ ]
+}

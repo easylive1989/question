@@ -1,0 +1,185 @@
+{
+ "say": "事件一路延燒，二零二五年4月，英國博彩委員會起訴了15個人，多數跟保守黨有關。民調也顯示，三分之二的選民不認同這種行為。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.425,
+   "text": "事件"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.525,
+   "d": 0.3125,
+   "text": "一路"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.85,
+   "d": 0.55,
+   "text": "延燒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.65,
+   "d": 0.6125,
+   "text": "二零二五"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3125,
+   "d": 0.1375,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.475,
+   "d": 0.2,
+   "text": "4"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7,
+   "d": 0.325,
+   "text": "月"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3625,
+   "d": 0.3125,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.675,
+   "d": 0.1625,
+   "text": "博"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8625,
+   "d": 0.1875,
+   "text": "彩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0625,
+   "d": 0.4625,
+   "text": "委員會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.55,
+   "d": 0.3625,
+   "text": "起訴"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.975,
+   "d": 0.1125,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1,
+   "d": 0.5375,
+   "text": "15個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6375,
+   "d": 0.3,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.275,
+   "d": 0.3,
+   "text": "多數"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6,
+   "d": 0.15,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7625,
+   "d": 0.5625,
+   "text": "保守黨"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3625,
+   "d": 0.425,
+   "text": "有關"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7625,
+   "d": 0.4375,
+   "text": "民調"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2125,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.375,
+   "d": 0.5625,
+   "text": "顯示"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.225,
+   "d": 0.3125,
+   "text": "三分"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6,
+   "d": 0.125,
+   "text": "之"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.75,
+   "d": 0.3125,
+   "text": "二的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.075,
+   "d": 0.3375,
+   "text": "選民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.475,
+   "d": 0.1375,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.625,
+   "d": 0.3625,
+   "text": "認同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.05,
+   "d": 0.275,
+   "text": "這種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.35,
+   "d": 0.5125,
+   "text": "行為"
+  }
+ ]
+}

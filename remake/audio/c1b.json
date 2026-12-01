@@ -1,0 +1,149 @@
+{
+ "say": "後來賭到教會都受不了，一五九一年，教宗額我略十四世直接下令：誰敢賭教宗選舉，一律開除教籍。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4125,
+   "text": "後來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.575,
+   "d": 0.1125,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.725,
+   "d": 0.1375,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8875,
+   "d": 0.35,
+   "text": "教會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.275,
+   "d": 0.125,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.425,
+   "d": 0.6125,
+   "text": "受不了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.35,
+   "d": 0.575,
+   "text": "一五九一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.975,
+   "d": 0.3,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.625,
+   "d": 0.325,
+   "text": "教宗"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9875,
+   "d": 0.125,
+   "text": "額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.125,
+   "d": 0.125,
+   "text": "我"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2625,
+   "d": 0.125,
+   "text": "略"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4125,
+   "d": 0.4375,
+   "text": "十四"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.875,
+   "d": 0.15,
+   "text": "世"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.075,
+   "d": 0.3125,
+   "text": "直接"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4125,
+   "d": 0.5125,
+   "text": "下令"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1625,
+   "d": 0.2,
+   "text": "誰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4,
+   "d": 0.125,
+   "text": "敢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.575,
+   "d": 0.125,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.75,
+   "d": 0.3,
+   "text": "教宗"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.075,
+   "d": 0.5125,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.875,
+   "d": 0.25,
+   "text": "一律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2,
+   "d": 0.3125,
+   "text": "開除"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5625,
+   "d": 0.5375,
+   "text": "教籍"
+  }
+ ]
+}

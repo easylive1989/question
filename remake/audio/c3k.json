@@ -1,0 +1,185 @@
+{
+ "say": "第三，可能也是最難防的：內線交易。二零二四年英國大選，首相蘇納克的國會私人秘書，在日期公布前下注100英鎊，賭大選會在七月舉行。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4875,
+   "text": "第三"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9,
+   "d": 0.2625,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2125,
+   "d": 0.2875,
+   "text": "也是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.525,
+   "d": 0.175,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7375,
+   "d": 0.1375,
+   "text": "難"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9125,
+   "d": 0.5125,
+   "text": "防的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6625,
+   "d": 0.3375,
+   "text": "內線"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0625,
+   "d": 0.4625,
+   "text": "交易"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.45,
+   "d": 0.675,
+   "text": "二零二四"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.15,
+   "d": 0.175,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.325,
+   "d": 0.325,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.675,
+   "d": 0.525,
+   "text": "大選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4875,
+   "d": 0.375,
+   "text": "首相"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8875,
+   "d": 0.1625,
+   "text": "蘇"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.0875,
+   "d": 0.425,
+   "text": "納克的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5875,
+   "d": 0.275,
+   "text": "國會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8875,
+   "d": 0.3625,
+   "text": "私人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.25,
+   "d": 0.5375,
+   "text": "秘書"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.1,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2625,
+   "d": 0.2625,
+   "text": "日期"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6,
+   "d": 0.2875,
+   "text": "公布"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.925,
+   "d": 0.1625,
+   "text": "前"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.125,
+   "d": 0.3625,
+   "text": "下注"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.5125,
+   "d": 0.25,
+   "text": "100"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.775,
+   "d": 0.4625,
+   "text": "英鎊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5125,
+   "d": 0.125,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.6625,
+   "d": 0.4875,
+   "text": "大選會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1875,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.325,
+   "d": 0.375,
+   "text": "七月"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.7375,
+   "d": 0.4625,
+   "text": "舉行"
+  }
+ ]
+}

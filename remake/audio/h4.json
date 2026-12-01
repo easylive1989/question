@@ -1,0 +1,131 @@
+{
+ "say": "同樣是猜誰會當選，為什麼有的國家把它當成金融商品，大多數國家卻把它當犯罪？",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3875,
+   "text": "同樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.1625,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6875,
+   "d": 0.2125,
+   "text": "猜"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9125,
+   "d": 0.1625,
+   "text": "誰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1125,
+   "d": 0.1375,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.275,
+   "d": 0.5125,
+   "text": "當選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1,
+   "d": 0.425,
+   "text": "為什麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.55,
+   "d": 0.225,
+   "text": "有的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8375,
+   "d": 0.3375,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2,
+   "d": 0.15,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.375,
+   "d": 0.1625,
+   "text": "它"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5625,
+   "d": 0.325,
+   "text": "當成"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9625,
+   "d": 0.3375,
+   "text": "金融"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.325,
+   "d": 0.5125,
+   "text": "商品"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0875,
+   "d": 0.5125,
+   "text": "大多數"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.65,
+   "d": 0.35,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0,
+   "d": 0.2,
+   "text": "卻"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2,
+   "d": 0.175,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4,
+   "d": 0.15,
+   "text": "它"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.55,
+   "d": 0.125,
+   "text": "當"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.725,
+   "d": 0.4875,
+   "text": "犯罪"
+  }
+ ]
+}

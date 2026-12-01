@@ -1,0 +1,203 @@
+{
+ "say": "他們二零一二年的另一篇研究也發現：在沒有民調的年代，賭盤很有用；但有了民調之後，賭盤的價格大致就是跟著民調走。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3125,
+   "text": "他們"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.425,
+   "d": 0.35,
+   "text": "二零"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.825,
+   "d": 0.3375,
+   "text": "一二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1875,
+   "d": 0.2875,
+   "text": "年的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4875,
+   "d": 0.0875,
+   "text": "另"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6375,
+   "d": 0.3125,
+   "text": "一篇"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0,
+   "d": 0.3375,
+   "text": "研究"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.35,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5,
+   "d": 0.5375,
+   "text": "發現"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3875,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5375,
+   "d": 0.2375,
+   "text": "沒有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.775,
+   "d": 0.475,
+   "text": "民調的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2625,
+   "d": 0.475,
+   "text": "年代"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.05,
+   "d": 0.1,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.175,
+   "d": 0.2,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4,
+   "d": 0.125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5875,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7625,
+   "d": 0.3,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.325,
+   "d": 0.15,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.525,
+   "d": 0.0875,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6625,
+   "d": 0.1,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7625,
+   "d": 0.35,
+   "text": "民調"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.15,
+   "d": 0.0875,
+   "text": "之"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3,
+   "d": 0.325,
+   "text": "後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8625,
+   "d": 0.0875,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.975,
+   "d": 0.3125,
+   "text": "盤的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3375,
+   "d": 0.3375,
+   "text": "價格"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.675,
+   "d": 0.4125,
+   "text": "大致"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.1375,
+   "d": 0.2875,
+   "text": "就是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.475,
+   "d": 0.125,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6625,
+   "d": 0.1375,
+   "text": "著"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8,
+   "d": 0.1,
+   "text": "民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9875,
+   "d": 0.475,
+   "text": "調走"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "say": "所以，為什麼全世界只有這麼少的國家開放賭選舉？不是因為賭盤一定不準，而是因為選舉跟球賽有一個根本的差別：下注的人，同時也可能是影響結果的人。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.5875,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.95,
+   "d": 0.425,
+   "text": "為什麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4,
+   "d": 0.575,
+   "text": "全世界"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0125,
+   "d": 0.2875,
+   "text": "只有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3625,
+   "d": 0.2375,
+   "text": "這麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6125,
+   "d": 0.3,
+   "text": "少的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9875,
+   "d": 0.3375,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.35,
+   "d": 0.3,
+   "text": "開放"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7125,
+   "d": 0.1375,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8625,
+   "d": 0.5125,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.325,
+   "d": 0.2875,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6125,
+   "d": 0.325,
+   "text": "因為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.9875,
+   "d": 0.125,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1625,
+   "d": 0.225,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3875,
+   "d": 0.2375,
+   "text": "一定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6875,
+   "d": 0.4625,
+   "text": "不準"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4125,
+   "d": 0.325,
+   "text": "而是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7375,
+   "d": 0.3,
+   "text": "因為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0625,
+   "d": 0.375,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5,
+   "d": 0.1125,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.6625,
+   "d": 0.4625,
+   "text": "球賽"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.15,
+   "d": 0.15,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.35,
+   "d": 0.2375,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.65,
+   "d": 0.3875,
+   "text": "根本的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0625,
+   "d": 0.5875,
+   "text": "差別"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9375,
+   "d": 0.5125,
+   "text": "下注的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.45,
+   "d": 0.325,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1125,
+   "d": 0.35,
+   "text": "同時"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.4625,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.625,
+   "d": 0.2375,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.9,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.0375,
+   "d": 0.4,
+   "text": "影響"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4875,
+   "d": 0.45,
+   "text": "結果的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.9375,
+   "d": 0.2875,
+   "text": "人"
+  }
+ ]
+}

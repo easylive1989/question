@@ -1,0 +1,95 @@
+{
+ "say": "而且在還沒有科學民調的年代，這些賭盤預測選舉其實相當準。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "而且"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.675,
+   "d": 0.1625,
+   "text": "還"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.85,
+   "d": 0.25,
+   "text": "沒有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1625,
+   "d": 0.325,
+   "text": "科學"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5,
+   "d": 0.425,
+   "text": "民調的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9375,
+   "d": 0.4875,
+   "text": "年代"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.775,
+   "d": 0.25,
+   "text": "這些"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0625,
+   "d": 0.1125,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2,
+   "d": 0.1875,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4,
+   "d": 0.3625,
+   "text": "預測"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.775,
+   "d": 0.3375,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.15,
+   "d": 0.35,
+   "text": "其實"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.55,
+   "d": 0.35,
+   "text": "相當"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9625,
+   "d": 0.2375,
+   "text": "準"
+  }
+ ]
+}

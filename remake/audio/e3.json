@@ -1,0 +1,179 @@
+{
+ "say": "開放的國家押的是：資訊的價值大於風險，而且監管跟得上。禁止的國家則認為：只要錢有一點機會滲進投票，代價就太大了。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.5,
+   "text": "開放的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.675,
+   "d": 0.2875,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9625,
+   "d": 0.275,
+   "text": "押的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.25,
+   "d": 0.35,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.925,
+   "d": 0.4375,
+   "text": "資訊的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4125,
+   "d": 0.3,
+   "text": "價值"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.725,
+   "d": 0.325,
+   "text": "大於"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.075,
+   "d": 0.55,
+   "text": "風險"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9125,
+   "d": 0.35,
+   "text": "而且"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3,
+   "d": 0.325,
+   "text": "監管"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.675,
+   "d": 0.1125,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.825,
+   "d": 0.475,
+   "text": "得上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.25,
+   "d": 0.475,
+   "text": "禁止的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8,
+   "d": 0.35,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1625,
+   "d": 0.175,
+   "text": "則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.4875,
+   "text": "認為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.15,
+   "d": 0.2625,
+   "text": "只要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4375,
+   "d": 0.1625,
+   "text": "錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.65,
+   "d": 0.1375,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.825,
+   "d": 0.25,
+   "text": "一點"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.1375,
+   "d": 0.325,
+   "text": "機會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.4875,
+   "d": 0.1625,
+   "text": "滲"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7125,
+   "d": 0.075,
+   "text": "進"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.875,
+   "d": 0.5375,
+   "text": "投票"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7,
+   "d": 0.3125,
+   "text": "代價"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0125,
+   "d": 0.125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1625,
+   "d": 0.15,
+   "text": "太"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.3375,
+   "d": 0.2125,
+   "text": "大"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5625,
+   "d": 0.2,
+   "text": "了"
+  }
+ ]
+}

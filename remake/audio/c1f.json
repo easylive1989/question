@@ -1,0 +1,101 @@
+{
+ "say": "像威斯康辛州的憲法甚至規定，下注某場選舉的人，可以被剝奪那場選舉的投票權。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.225,
+   "text": "像"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3375,
+   "d": 1.025,
+   "text": "威斯康辛州的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.375,
+   "d": 0.4125,
+   "text": "憲法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7875,
+   "d": 0.3125,
+   "text": "甚至"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.175,
+   "d": 0.4125,
+   "text": "規定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9,
+   "d": 0.3625,
+   "text": "下注"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.275,
+   "d": 0.35,
+   "text": "某場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.65,
+   "d": 0.5,
+   "text": "選舉的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.15,
+   "d": 0.325,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.85,
+   "d": 0.1875,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.05,
+   "d": 0.15,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.225,
+   "d": 0.3125,
+   "text": "剝奪"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.575,
+   "d": 0.15,
+   "text": "那"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7375,
+   "d": 0.1875,
+   "text": "場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.95,
+   "d": 0.475,
+   "text": "選舉的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4375,
+   "d": 0.75,
+   "text": "投票權"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "say": "但兩位政治學家不服氣。他們認為這樣比不公平，民調只是當下的快照，只要合理修正，民調反而比市場準。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.175,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3,
+   "d": 0.1375,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.45,
+   "d": 0.1625,
+   "text": "位"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6625,
+   "d": 0.325,
+   "text": "政治"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.025,
+   "d": 0.4,
+   "text": "學家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.475,
+   "d": 0.65,
+   "text": "不服氣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.05,
+   "d": 0.325,
+   "text": "他們"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.375,
+   "d": 0.35,
+   "text": "認為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7875,
+   "d": 0.2625,
+   "text": "這樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0875,
+   "d": 0.1125,
+   "text": "比"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.25,
+   "d": 0.1,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4125,
+   "d": 0.4625,
+   "text": "公平"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1875,
+   "d": 0.35,
+   "text": "民調"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.575,
+   "d": 0.2875,
+   "text": "只是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.875,
+   "d": 0.475,
+   "text": "當下的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4125,
+   "d": 0.5125,
+   "text": "快照"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2125,
+   "d": 0.275,
+   "text": "只要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.525,
+   "d": 0.3,
+   "text": "合理"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8625,
+   "d": 0.5125,
+   "text": "修正"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.65,
+   "d": 0.3625,
+   "text": "民調"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0375,
+   "d": 0.3,
+   "text": "反而"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.3625,
+   "d": 0.1125,
+   "text": "比"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.525,
+   "d": 0.3625,
+   "text": "市場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9625,
+   "d": 0.2625,
+   "text": "準"
+  }
+ ]
+}

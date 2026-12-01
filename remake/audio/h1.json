@@ -1,0 +1,143 @@
+{
+ "say": "二零二四年美國總統大選，光是Polymarket這一個預測市場，押在誰會當選上的錢，就超過36億美元。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.6625,
+   "text": "二零二四"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7875,
+   "d": 0.2,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9875,
+   "d": 0.3375,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3625,
+   "d": 0.3125,
+   "text": "總統"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.725,
+   "d": 0.5,
+   "text": "大選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.525,
+   "d": 0.15,
+   "text": "光"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7125,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9,
+   "d": 0.6125,
+   "text": "Polymarket"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5875,
+   "d": 0.1125,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7,
+   "d": 0.2375,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.95,
+   "d": 0.325,
+   "text": "預測"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2875,
+   "d": 0.525,
+   "text": "市場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1,
+   "d": 0.1625,
+   "text": "押"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.275,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4375,
+   "d": 0.1625,
+   "text": "誰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.65,
+   "d": 0.1375,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8125,
+   "d": 0.325,
+   "text": "當選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1625,
+   "d": 0.3,
+   "text": "上的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.475,
+   "d": 0.3625,
+   "text": "錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1625,
+   "d": 0.125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.325,
+   "d": 0.3,
+   "text": "超過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6625,
+   "d": 0.65,
+   "text": "36億"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.35,
+   "d": 0.475,
+   "text": "美元"
+  }
+ ]
+}

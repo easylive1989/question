@@ -1,0 +1,185 @@
+{
+ "say": "愛荷華大學從一九八八年開始經營一個學術用的選舉市場。研究者拿它跟964份全國民調比，結果市場有74%的時候比較接近最後結果。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.5625,
+   "text": "愛荷華"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6625,
+   "d": 0.45,
+   "text": "大學"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1375,
+   "d": 0.2,
+   "text": "從"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.375,
+   "d": 0.675,
+   "text": "一九八八"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.05,
+   "d": 0.175,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3,
+   "d": 0.325,
+   "text": "開始"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.65,
+   "d": 0.375,
+   "text": "經營"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.05,
+   "d": 0.2375,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3,
+   "d": 0.4,
+   "text": "學術"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.725,
+   "d": 0.3,
+   "text": "用的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0375,
+   "d": 0.3375,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.425,
+   "d": 0.5375,
+   "text": "市場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.9,
+   "d": 0.5625,
+   "text": "研究者"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.475,
+   "d": 0.175,
+   "text": "拿"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6625,
+   "d": 0.175,
+   "text": "它"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.875,
+   "d": 0.1,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.0375,
+   "d": 1.0375,
+   "text": "964份"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1375,
+   "d": 0.3625,
+   "text": "全國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5,
+   "d": 0.3875,
+   "text": "民調"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9625,
+   "d": 0.25,
+   "text": "比"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5125,
+   "d": 0.3,
+   "text": "結果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8375,
+   "d": 0.4,
+   "text": "市場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2875,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.425,
+   "d": 1.0125,
+   "text": "74%"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.45,
+   "d": 0.1375,
+   "text": "的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.6,
+   "d": 0.45,
+   "text": "時候"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0625,
+   "d": 0.3375,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.45,
+   "d": 0.2625,
+   "text": "接近"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.825,
+   "d": 0.3375,
+   "text": "最後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.2125,
+   "d": 0.4625,
+   "text": "結果"
+  }
+ ]
+}

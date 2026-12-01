@@ -1,0 +1,101 @@
+{
+ "say": "所以開放的國家，不是不知道風險，而是認為可以用牌照和監管，把風險管住。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5375,
+   "d": 0.4375,
+   "text": "開放的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.05,
+   "d": 0.475,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.725,
+   "d": 0.25,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0125,
+   "d": 0.4375,
+   "text": "不知道"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4625,
+   "d": 0.525,
+   "text": "風險"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.275,
+   "d": 0.35,
+   "text": "而是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6625,
+   "d": 0.4,
+   "text": "認為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.15,
+   "d": 0.175,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.375,
+   "d": 0.125,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.55,
+   "d": 0.4125,
+   "text": "牌照"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0,
+   "d": 0.1625,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2,
+   "d": 0.5,
+   "text": "監管"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.875,
+   "d": 0.2375,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1125,
+   "d": 0.3375,
+   "text": "風險"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5,
+   "d": 0.525,
+   "text": "管住"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "say": "這支影片就沿著這條線，依序看四件事：歷史上大家在怕什麼、支持者的理由、錢跑進投票的三種方式，最後回到台灣。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1875,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.325,
+   "d": 0.125,
+   "text": "支"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4625,
+   "d": 0.4375,
+   "text": "影片"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0,
+   "d": 0.1375,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1625,
+   "d": 0.125,
+   "text": "沿"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3375,
+   "d": 0.1125,
+   "text": "著"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4875,
+   "d": 0.3125,
+   "text": "這條"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.8,
+   "d": 0.3375,
+   "text": "線"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.475,
+   "d": 0.225,
+   "text": "依序"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.775,
+   "d": 0.15,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.95,
+   "d": 0.15,
+   "text": "四"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.125,
+   "d": 0.1625,
+   "text": "件"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3375,
+   "d": 0.35,
+   "text": "事"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0375,
+   "d": 0.2625,
+   "text": "歷史"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3625,
+   "d": 0.1625,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.55,
+   "d": 0.3375,
+   "text": "大家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8875,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.05,
+   "d": 0.1875,
+   "text": "怕"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2375,
+   "d": 0.5,
+   "text": "什麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.05,
+   "d": 0.325,
+   "text": "支持"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.375,
+   "d": 0.3,
+   "text": "者的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.675,
+   "d": 0.525,
+   "text": "理由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5,
+   "d": 0.175,
+   "text": "錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7,
+   "d": 0.1625,
+   "text": "跑"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.9125,
+   "d": 0.075,
+   "text": "進"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0625,
+   "d": 0.5125,
+   "text": "投票的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5875,
+   "d": 0.175,
+   "text": "三"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8125,
+   "d": 0.125,
+   "text": "種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9875,
+   "d": 0.5125,
+   "text": "方式"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8,
+   "d": 0.325,
+   "text": "最後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.15,
+   "d": 0.3125,
+   "text": "回到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4625,
+   "d": 0.4375,
+   "text": "台灣"
+  }
+ ]
+}

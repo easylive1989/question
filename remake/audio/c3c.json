@@ -1,0 +1,167 @@
+{
+ "say": "明知會虧還一直買，研究者推測，目的可能是讓羅姆尼看起來比較有希望，藉此拉抬募款、士氣和投票率。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3875,
+   "text": "明知"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.525,
+   "d": 0.15,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.725,
+   "d": 0.1625,
+   "text": "虧"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.925,
+   "d": 0.1625,
+   "text": "還"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1,
+   "d": 0.225,
+   "text": "一直"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3625,
+   "d": 0.2875,
+   "text": "買"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9625,
+   "d": 0.45,
+   "text": "研究者"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.45,
+   "d": 0.525,
+   "text": "推測"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2625,
+   "d": 0.275,
+   "text": "目的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5875,
+   "d": 0.225,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8375,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.025,
+   "d": 0.15,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.225,
+   "d": 0.1375,
+   "text": "羅"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3625,
+   "d": 0.15,
+   "text": "姆"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.55,
+   "d": 0.1,
+   "text": "尼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7125,
+   "d": 0.5,
+   "text": "看起來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2625,
+   "d": 0.2875,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5625,
+   "d": 0.1125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7,
+   "d": 0.5125,
+   "text": "希望"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.525,
+   "d": 0.1375,
+   "text": "藉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6875,
+   "d": 0.1625,
+   "text": "此"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8875,
+   "d": 0.1875,
+   "text": "拉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.075,
+   "d": 0.175,
+   "text": "抬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2625,
+   "d": 0.4875,
+   "text": "募款"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0,
+   "d": 0.375,
+   "text": "士氣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4375,
+   "d": 0.1875,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.625,
+   "d": 0.65,
+   "text": "投票率"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "say": "二零一八年九合一，有媒體報導，警方調查發現有中資介入賭盤，金流可能高達350億台幣。不過這個數字沒辦法獨立查證，大家參考就好。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.7,
+   "text": "二零一八"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8,
+   "d": 0.1375,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9875,
+   "d": 0.3625,
+   "text": "九合"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.375,
+   "d": 0.2875,
+   "text": "一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.925,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.075,
+   "d": 0.3125,
+   "text": "媒體"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4375,
+   "d": 0.475,
+   "text": "報導"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2125,
+   "d": 0.325,
+   "text": "警方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5875,
+   "d": 0.3875,
+   "text": "調查"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.975,
+   "d": 0.3875,
+   "text": "發現"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3875,
+   "d": 0.1625,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6125,
+   "d": 0.15,
+   "text": "中"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8125,
+   "d": 0.125,
+   "text": "資"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.95,
+   "d": 0.35,
+   "text": "介入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.35,
+   "d": 0.1125,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.525,
+   "d": 0.3,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1625,
+   "d": 0.3375,
+   "text": "金流"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.55,
+   "d": 0.25,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8625,
+   "d": 0.3375,
+   "text": "高達"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2,
+   "d": 0.7375,
+   "text": "350億"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0125,
+   "d": 0.4875,
+   "text": "台幣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.4375,
+   "d": 0.2625,
+   "text": "不過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.75,
+   "d": 0.2375,
+   "text": "這個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0,
+   "d": 0.375,
+   "text": "數字"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4,
+   "d": 0.525,
+   "text": "沒辦法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.975,
+   "d": 0.2125,
+   "text": "獨立"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.2375,
+   "d": 0.5375,
+   "text": "查證"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.05,
+   "d": 0.325,
+   "text": "大家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.375,
+   "d": 0.375,
+   "text": "參考"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.7875,
+   "d": 0.1125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.9375,
+   "d": 0.2875,
+   "text": "好"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "say": "那支持開放的人怎麼說？他們最強的論點是：賭盤比民調還準。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1875,
+   "text": "那"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.325,
+   "d": 0.325,
+   "text": "支持"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7,
+   "d": 0.5,
+   "text": "開放的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2,
+   "d": 0.15,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.425,
+   "d": 0.6625,
+   "text": "怎麼說"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9625,
+   "d": 0.325,
+   "text": "他們"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3375,
+   "d": 0.125,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4875,
+   "d": 0.3375,
+   "text": "強的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8625,
+   "d": 0.3375,
+   "text": "論點"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2375,
+   "d": 0.3625,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9125,
+   "d": 0.1,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0375,
+   "d": 0.175,
+   "text": "盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.25,
+   "d": 0.15,
+   "text": "比"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4125,
+   "d": 0.35,
+   "text": "民調"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7875,
+   "d": 0.1625,
+   "text": "還"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0,
+   "d": 0.25,
+   "text": "準"
+  }
+ ]
+}

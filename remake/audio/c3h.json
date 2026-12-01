@@ -1,0 +1,251 @@
+{
+ "say": "同一個候選人，在Kalshi上的勝率如果是67%而不是50%，選民認為他會贏的比例就高了10個百分點。同一份調查裡，超過八成的選民認為，預測市場應該更嚴格管制，甚至直接禁止。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.325,
+   "text": "同一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4875,
+   "d": 0.1125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6375,
+   "d": 0.675,
+   "text": "候選人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.675,
+   "d": 0.1125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.85,
+   "d": 0.3,
+   "text": "Kalshi"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1875,
+   "d": 0.325,
+   "text": "上的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.525,
+   "d": 0.425,
+   "text": "勝率"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9625,
+   "d": 0.3625,
+   "text": "如果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.35,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.525,
+   "d": 1.0125,
+   "text": "67%"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.575,
+   "d": 0.175,
+   "text": "而"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.85,
+   "d": 0.2375,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1,
+   "d": 1.05,
+   "text": "50%"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4125,
+   "d": 0.3625,
+   "text": "選民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.85,
+   "d": 0.3,
+   "text": "認為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2125,
+   "d": 0.1875,
+   "text": "他"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4125,
+   "d": 0.1375,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5625,
+   "d": 0.2625,
+   "text": "贏的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.875,
+   "d": 0.4,
+   "text": "比例"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3,
+   "d": 0.15,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5125,
+   "d": 0.1625,
+   "text": "高"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7,
+   "d": 0.125,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8375,
+   "d": 0.375,
+   "text": "10個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.225,
+   "d": 0.6375,
+   "text": "百分點"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.8125,
+   "d": 0.2,
+   "text": "同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0375,
+   "d": 0.2625,
+   "text": "一份"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.325,
+   "d": 0.4375,
+   "text": "調查"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.775,
+   "d": 0.275,
+   "text": "裡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.325,
+   "d": 0.325,
+   "text": "超過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.6625,
+   "d": 0.475,
+   "text": "八成的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.15,
+   "d": 0.3,
+   "text": "選民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.5375,
+   "d": 0.475,
+   "text": "認為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.3375,
+   "d": 0.2875,
+   "text": "預測"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.6375,
+   "d": 0.4,
+   "text": "市場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.0625,
+   "d": 0.3375,
+   "text": "應該"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.475,
+   "d": 0.0875,
+   "text": "更"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.6125,
+   "d": 0.325,
+   "text": "嚴格"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.975,
+   "d": 0.525,
+   "text": "管制"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.7875,
+   "d": 0.3375,
+   "text": "甚至"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.1625,
+   "d": 0.35,
+   "text": "直接"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.55,
+   "d": 0.475,
+   "text": "禁止"
+  }
+ ]
+}

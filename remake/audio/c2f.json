@@ -1,0 +1,257 @@
+{
+ "say": "實戰裡也常翻車。二零一九年澳洲大選，博彩公司Sportsbet對工黨太有信心，選前兩天就先把押工黨的錢賠出去，結果工黨輸了，公司估計至少損失520萬澳幣。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.2375,
+   "text": "實"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.375,
+   "d": 0.2,
+   "text": "戰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5875,
+   "d": 0.2,
+   "text": "裡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8125,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.975,
+   "d": 0.175,
+   "text": "常"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2125,
+   "d": 0.5125,
+   "text": "翻車"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5875,
+   "d": 0.675,
+   "text": "二零一九"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3125,
+   "d": 0.1375,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4875,
+   "d": 0.325,
+   "text": "澳洲"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.825,
+   "d": 0.525,
+   "text": "大選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.65,
+   "d": 0.125,
+   "text": "博"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8,
+   "d": 0.1625,
+   "text": "彩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.025,
+   "d": 0.3375,
+   "text": "公司"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4,
+   "d": 0.55,
+   "text": "Sportsbet"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.025,
+   "d": 0.1,
+   "text": "對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1875,
+   "d": 0.3375,
+   "text": "工黨"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5875,
+   "d": 0.1375,
+   "text": "太"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7375,
+   "d": 0.1125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.875,
+   "d": 0.5125,
+   "text": "信心"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7,
+   "d": 0.175,
+   "text": "選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.925,
+   "d": 0.1875,
+   "text": "前"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1125,
+   "d": 0.1875,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.35,
+   "d": 0.2375,
+   "text": "天"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.675,
+   "d": 0.1,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8125,
+   "d": 0.175,
+   "text": "先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0125,
+   "d": 0.1875,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2,
+   "d": 0.1625,
+   "text": "押"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.425,
+   "d": 0.4125,
+   "text": "工黨的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.85,
+   "d": 0.2,
+   "text": "錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.075,
+   "d": 0.1375,
+   "text": "賠"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.25,
+   "d": 0.55,
+   "text": "出去"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.075,
+   "d": 0.325,
+   "text": "結果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.4625,
+   "d": 0.3125,
+   "text": "工黨"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.8,
+   "d": 0.175,
+   "text": "輸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.025,
+   "d": 0.25,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.525,
+   "d": 0.35,
+   "text": "公司"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.95,
+   "d": 0.25,
+   "text": "估計"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.2875,
+   "d": 0.35,
+   "text": "至少"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.65,
+   "d": 0.425,
+   "text": "損失"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.125,
+   "d": 0.8,
+   "text": "520萬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.95,
+   "d": 0.15,
+   "text": "澳"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.15,
+   "d": 0.25,
+   "text": "幣"
+  }
+ ]
+}

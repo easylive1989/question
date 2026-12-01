@@ -1,0 +1,221 @@
+{
+ "say": "但漏洞也很明顯：平台在國外、用穩定幣下注，抓到的大多是小額散戶，大額資金很難追。立法院法制局已經建議修法，把網路和區塊鏈平台明確納入處罰。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.175,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.2875,
+   "d": 0.3875,
+   "text": "漏洞"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.725,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9125,
+   "d": 0.1375,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.05,
+   "d": 0.5625,
+   "text": "明顯"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.925,
+   "d": 0.3375,
+   "text": "平台"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.2875,
+   "d": 0.1125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4625,
+   "d": 0.4875,
+   "text": "國外"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3,
+   "d": 0.1,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.45,
+   "d": 0.25,
+   "text": "穩定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7875,
+   "d": 0.7,
+   "text": "幣下注"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8,
+   "d": 0.4125,
+   "text": "抓到的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.225,
+   "d": 0.3375,
+   "text": "大多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5875,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7625,
+   "d": 0.35,
+   "text": "小額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.125,
+   "d": 0.5875,
+   "text": "散戶"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8875,
+   "d": 0.3625,
+   "text": "大額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3,
+   "d": 0.275,
+   "text": "資金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.625,
+   "d": 0.1375,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.775,
+   "d": 0.1625,
+   "text": "難"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0,
+   "d": 0.275,
+   "text": "追"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2,
+   "d": 0.5625,
+   "text": "立法院"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7875,
+   "d": 0.35,
+   "text": "法制"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.1875,
+   "d": 0.325,
+   "text": "局"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.575,
+   "d": 0.25,
+   "text": "已經"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.925,
+   "d": 0.25,
+   "text": "建議"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.225,
+   "d": 0.5625,
+   "text": "修法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0,
+   "d": 0.2125,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.2375,
+   "d": 0.3625,
+   "text": "網路"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.6125,
+   "d": 0.1875,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.8375,
+   "d": 0.3875,
+   "text": "區塊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.225,
+   "d": 0.1375,
+   "text": "鏈"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.3875,
+   "d": 0.375,
+   "text": "平台"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.775,
+   "d": 0.3625,
+   "text": "明確"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.1625,
+   "d": 0.3,
+   "text": "納入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.4875,
+   "d": 0.575,
+   "text": "處罰"
+  }
+ ]
+}

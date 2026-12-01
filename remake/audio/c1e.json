@@ -1,0 +1,197 @@
+{
+ "say": "那為什麼後來消失了？一部分是因為科學民調出現、其他賭博管道變多；但美國很多州更早就立法禁止，原因就是擔心有人為了賭金動手腳。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.175,
+   "text": "那"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.2875,
+   "d": 0.45,
+   "text": "為什麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.775,
+   "d": 0.325,
+   "text": "後來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1125,
+   "d": 0.375,
+   "text": "消失"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5375,
+   "d": 0.2375,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6625,
+   "d": 0.475,
+   "text": "一部分"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.175,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3125,
+   "d": 0.3375,
+   "text": "因為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7125,
+   "d": 0.35,
+   "text": "科學"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.075,
+   "d": 0.3125,
+   "text": "民調"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4125,
+   "d": 0.525,
+   "text": "出現"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.275,
+   "d": 0.3375,
+   "text": "其他"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6625,
+   "d": 0.25,
+   "text": "賭博"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.95,
+   "d": 0.2875,
+   "text": "管道"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2875,
+   "d": 0.1125,
+   "text": "變"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4625,
+   "d": 0.2875,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.05,
+   "d": 0.1625,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2125,
+   "d": 0.3125,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5625,
+   "d": 0.1125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7375,
+   "d": 0.35,
+   "text": "多州"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1375,
+   "d": 0.1125,
+   "text": "更"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3125,
+   "d": 0.175,
+   "text": "早"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5375,
+   "d": 0.0875,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.675,
+   "d": 0.3375,
+   "text": "立法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.05,
+   "d": 0.4875,
+   "text": "禁止"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8375,
+   "d": 0.3,
+   "text": "原因"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2,
+   "d": 0.25,
+   "text": "就是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4625,
+   "d": 0.3625,
+   "text": "擔心"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9,
+   "d": 0.2875,
+   "text": "有人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.2,
+   "d": 0.275,
+   "text": "為了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5375,
+   "d": 0.2625,
+   "text": "賭金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.8625,
+   "d": 0.6875,
+   "text": "動手腳"
+  }
+ ]
+}

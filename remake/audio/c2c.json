@@ -1,0 +1,107 @@
+{
+ "say": "而且在選前100天以上，市場在每一屆選舉都明顯贏過民調。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3625,
+   "text": "而且"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.475,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6375,
+   "d": 0.1625,
+   "text": "選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.85,
+   "d": 0.1875,
+   "text": "前"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0375,
+   "d": 0.3,
+   "text": "100"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3875,
+   "d": 0.125,
+   "text": "天"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.525,
+   "d": 0.5125,
+   "text": "以上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.325,
+   "d": 0.4125,
+   "text": "市場"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7875,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9375,
+   "d": 0.1625,
+   "text": "每"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1125,
+   "d": 0.25,
+   "text": "一屆"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3875,
+   "d": 0.375,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8,
+   "d": 0.15,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.95,
+   "d": 0.4125,
+   "text": "明顯"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.375,
+   "d": 0.1125,
+   "text": "贏"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.575,
+   "d": 0.1375,
+   "text": "過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.725,
+   "d": 0.5,
+   "text": "民調"
+  }
+ ]
+}

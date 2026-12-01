@@ -1,0 +1,179 @@
+{
+ "say": "說到底，候選人、幕僚和選務人員，本來就是最早知道內情、也最能影響結果的人。讓他們能下注，就像讓球員賭自己的比賽。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.275,
+   "text": "說"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.375,
+   "d": 0.5,
+   "text": "到底"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.15,
+   "d": 0.675,
+   "text": "候選人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.15,
+   "d": 0.375,
+   "text": "幕僚"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5375,
+   "d": 0.1625,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7125,
+   "d": 0.35,
+   "text": "選務"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.075,
+   "d": 0.475,
+   "text": "人員"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8875,
+   "d": 0.3,
+   "text": "本來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.225,
+   "d": 0.2625,
+   "text": "就是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.5125,
+   "d": 0.3625,
+   "text": "最早"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.925,
+   "d": 0.2625,
+   "text": "知道"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2,
+   "d": 0.5125,
+   "text": "內情"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1875,
+   "d": 0.1,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.325,
+   "d": 0.125,
+   "text": "能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4625,
+   "d": 0.325,
+   "text": "影響"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8375,
+   "d": 0.475,
+   "text": "結果的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3125,
+   "d": 0.2875,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.625,
+   "d": 0.175,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.825,
+   "d": 0.3,
+   "text": "他們"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.125,
+   "d": 0.125,
+   "text": "能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.3,
+   "d": 0.55,
+   "text": "下注"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.1,
+   "d": 0.1125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2375,
+   "d": 0.1625,
+   "text": "像"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.425,
+   "d": 0.1125,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.575,
+   "d": 0.3375,
+   "text": "球員"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9875,
+   "d": 0.15,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1875,
+   "d": 0.4,
+   "text": "自己的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.625,
+   "d": 0.475,
+   "text": "比賽"
+  }
+ ]
+}

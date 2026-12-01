@@ -1,0 +1,191 @@
+{
+ "say": "不過證據不是一面倒。史丹佛的一項實驗發現，民調數字會影響人對政策的支持，但機率數字幾乎沒有效果。所以影響有多大，學界還在吵。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3,
+   "text": "不過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.45,
+   "d": 0.35,
+   "text": "證據"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8375,
+   "d": 0.3,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.15,
+   "d": 0.6625,
+   "text": "一面倒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6875,
+   "d": 0.2375,
+   "text": "史"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9375,
+   "d": 0.4625,
+   "text": "丹佛的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4,
+   "d": 0.25,
+   "text": "一項"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6875,
+   "d": 0.325,
+   "text": "實驗"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.05,
+   "d": 0.525,
+   "text": "發現"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8875,
+   "d": 0.35,
+   "text": "民調"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.25,
+   "d": 0.35,
+   "text": "數字"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6375,
+   "d": 0.1375,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7875,
+   "d": 0.3875,
+   "text": "影響"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1875,
+   "d": 0.175,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4625,
+   "d": 0.1125,
+   "text": "對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6125,
+   "d": 0.475,
+   "text": "政策的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1375,
+   "d": 0.55,
+   "text": "支持"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.9625,
+   "d": 0.1125,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.125,
+   "d": 0.3125,
+   "text": "機率"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.45,
+   "d": 0.3625,
+   "text": "數字"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8375,
+   "d": 0.4,
+   "text": "幾乎"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2375,
+   "d": 0.2625,
+   "text": "沒有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.525,
+   "d": 0.5,
+   "text": "效果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9375,
+   "d": 0.3875,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.35,
+   "d": 0.3625,
+   "text": "影響"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.7375,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.925,
+   "d": 0.4375,
+   "text": "多大"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.575,
+   "d": 0.3625,
+   "text": "學界"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.975,
+   "d": 0.15,
+   "text": "還"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.15,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.2875,
+   "d": 0.3,
+   "text": "吵"
+  }
+ ]
+}

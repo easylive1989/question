@@ -1,0 +1,173 @@
+{
+ "say": "先從歷史說起。賭選舉一點都不新，十六世紀的羅馬，每次樞機主教關起門來選教宗，城裡的銀行家就開盤讓人下注。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.225,
+   "text": "先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.375,
+   "d": 0.1625,
+   "text": "從"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5875,
+   "d": 0.3,
+   "text": "歷史"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9125,
+   "d": 0.5375,
+   "text": "說起"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3625,
+   "d": 0.1625,
+   "text": "賭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.525,
+   "d": 0.35,
+   "text": "選舉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8875,
+   "d": 0.2875,
+   "text": "一點"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2,
+   "d": 0.1375,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.35,
+   "d": 0.4375,
+   "text": "不新"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0625,
+   "d": 0.3875,
+   "text": "十六"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.475,
+   "d": 0.4375,
+   "text": "世紀的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9375,
+   "d": 0.4875,
+   "text": "羅馬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6625,
+   "d": 0.3125,
+   "text": "每次"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.9875,
+   "d": 0.35,
+   "text": "樞機"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4,
+   "d": 0.3125,
+   "text": "主教"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.775,
+   "d": 0.125,
+   "text": "關"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.9375,
+   "d": 0.35,
+   "text": "起門"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2875,
+   "d": 0.15,
+   "text": "來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.45,
+   "d": 0.15,
+   "text": "選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6625,
+   "d": 0.4875,
+   "text": "教宗"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4375,
+   "d": 0.175,
+   "text": "城"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.6375,
+   "d": 0.2375,
+   "text": "裡的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.875,
+   "d": 0.65,
+   "text": "銀行家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5375,
+   "d": 0.125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.725,
+   "d": 0.375,
+   "text": "開盤"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.1125,
+   "d": 0.175,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2875,
+   "d": 0.1125,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4375,
+   "d": 0.5125,
+   "text": "下注"
+  }
+ ]
+}
