@@ -1,0 +1,221 @@
+{
+ "say": "但這些考量，只能在法律定好的範圍內調整。像交通罰單，有統一的裁罰基準，同一種違規、同一種車，金額基本上是固定的，不會因為你是富豪就多罰。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1625,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.2875,
+   "text": "這些"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6375,
+   "d": 0.5125,
+   "text": "考量"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.45,
+   "d": 0.25,
+   "text": "只能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.775,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9125,
+   "d": 0.3125,
+   "text": "法律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.2625,
+   "d": 0.475,
+   "text": "定好的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.75,
+   "d": 0.3375,
+   "text": "範圍"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1125,
+   "d": 0.125,
+   "text": "內"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2875,
+   "d": 0.45,
+   "text": "調整"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6125,
+   "d": 0.2125,
+   "text": "像"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.875,
+   "d": 0.3,
+   "text": "交通"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.225,
+   "d": 0.4625,
+   "text": "罰單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.9875,
+   "d": 0.1125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1375,
+   "d": 0.45,
+   "text": "統一的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5875,
+   "d": 0.2,
+   "text": "裁"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8,
+   "d": 0.175,
+   "text": "罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.9875,
+   "d": 0.4375,
+   "text": "基準"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.775,
+   "d": 0.1375,
+   "text": "同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.95,
+   "d": 0.2,
+   "text": "一種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1875,
+   "d": 0.5,
+   "text": "違規"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.025,
+   "d": 0.1375,
+   "text": "同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2,
+   "d": 0.2375,
+   "text": "一種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.4875,
+   "d": 0.3625,
+   "text": "車"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.125,
+   "d": 0.3,
+   "text": "金額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4625,
+   "d": 0.5625,
+   "text": "基本上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0625,
+   "d": 0.1125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.275,
+   "d": 0.6125,
+   "text": "固定的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.125,
+   "d": 0.2875,
+   "text": "不會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.425,
+   "d": 0.2875,
+   "text": "因為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.75,
+   "d": 0.1125,
+   "text": "你"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.8875,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.0875,
+   "d": 0.3625,
+   "text": "富豪"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4875,
+   "d": 0.1125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.6375,
+   "d": 0.1375,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.8,
+   "d": 0.35,
+   "text": "罰"
+  }
+ ]
+}

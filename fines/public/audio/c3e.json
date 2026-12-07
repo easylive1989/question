@@ -1,0 +1,239 @@
+{
+ "say": "瑞士就把財富也算進去。二零一零年，聖加侖州一位開法拉利的累犯，在村莊裡開到限速的將近兩倍，法院估計他身家超過2000萬美元，判了大約29萬美元的罰金。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4125,
+   "text": "瑞士"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5375,
+   "d": 0.1625,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7125,
+   "d": 0.1875,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9125,
+   "d": 0.4,
+   "text": "財富"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3375,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5,
+   "d": 0.175,
+   "text": "算"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7375,
+   "d": 0.4625,
+   "text": "進去"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.125,
+   "d": 0.6125,
+   "text": "二零一零"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.825,
+   "d": 0.2875,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3875,
+   "d": 0.175,
+   "text": "聖"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.625,
+   "d": 0.15,
+   "text": "加"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8125,
+   "d": 0.325,
+   "text": "侖州"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1625,
+   "d": 0.2875,
+   "text": "一位"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5125,
+   "d": 0.3625,
+   "text": "開法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.875,
+   "d": 0.4,
+   "text": "拉利的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.275,
+   "d": 0.475,
+   "text": "累犯"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1125,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.25,
+   "d": 0.3875,
+   "text": "村莊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6625,
+   "d": 0.15,
+   "text": "裡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.875,
+   "d": 0.15,
+   "text": "開"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0375,
+   "d": 0.15,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2,
+   "d": 0.1625,
+   "text": "限"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4,
+   "d": 0.2875,
+   "text": "速的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7125,
+   "d": 0.275,
+   "text": "將近"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.05,
+   "d": 0.1625,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2625,
+   "d": 0.2875,
+   "text": "倍"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8125,
+   "d": 0.325,
+   "text": "法院"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2125,
+   "d": 0.2125,
+   "text": "估計"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.5,
+   "d": 0.1875,
+   "text": "他"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6875,
+   "d": 0.3625,
+   "text": "身家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.05,
+   "d": 0.35,
+   "text": "超過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.4375,
+   "d": 0.5375,
+   "text": "2000萬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.975,
+   "d": 0.525,
+   "text": "美元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.8125,
+   "d": 0.1875,
+   "text": "判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.0125,
+   "d": 0.0875,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.1125,
+   "d": 0.3375,
+   "text": "大約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4625,
+   "d": 0.7375,
+   "text": "29萬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.2,
+   "d": 0.4375,
+   "text": "美元的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.65,
+   "d": 0.3875,
+   "text": "罰金"
+  }
+ ]
+}

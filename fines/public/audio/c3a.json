@@ -1,0 +1,179 @@
+{
+ "say": "既然有這些好處，為什麼大多數國家還是用固定罰金？主要卡在三個難題：查收入很麻煩、收入不等於財富，還有社會能不能接受。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3625,
+   "text": "既然"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.675,
+   "d": 0.25,
+   "text": "這些"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9625,
+   "d": 0.5375,
+   "text": "好處"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.775,
+   "d": 0.425,
+   "text": "為什麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.225,
+   "d": 0.5125,
+   "text": "大多數"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.775,
+   "d": 0.425,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2375,
+   "d": 0.2875,
+   "text": "還是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5375,
+   "d": 0.15,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7875,
+   "d": 0.2375,
+   "text": "固定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0625,
+   "d": 0.3875,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4,
+   "d": 0.3375,
+   "text": "主要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7625,
+   "d": 0.225,
+   "text": "卡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.15,
+   "d": 0.15,
+   "text": "三"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.35,
+   "d": 0.1125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4625,
+   "d": 0.5625,
+   "text": "難題"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2875,
+   "d": 0.525,
+   "text": "查收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.85,
+   "d": 0.1375,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.9875,
+   "d": 0.525,
+   "text": "麻煩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8375,
+   "d": 0.35,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.1875,
+   "d": 0.125,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.35,
+   "d": 0.225,
+   "text": "等於"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6125,
+   "d": 0.575,
+   "text": "財富"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.45,
+   "d": 0.275,
+   "text": "還有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.75,
+   "d": 0.325,
+   "text": "社會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1125,
+   "d": 0.125,
+   "text": "能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.2875,
+   "d": 0.225,
+   "text": "不能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.575,
+   "d": 0.5125,
+   "text": "接受"
+  }
+ ]
+}

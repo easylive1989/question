@@ -1,0 +1,263 @@
+{
+ "say": "第三個理由，是避免罰金把窮人壓垮。美國司法部二零一五年調查密蘇里州弗格森市，發現一位女性只是二零零七年違規停車一次，罰款151美元；因為付不出來、又錯過出庭，罰單越滾越多。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3375,
+   "text": "第三"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5,
+   "d": 0.1125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6125,
+   "d": 0.5125,
+   "text": "理由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3625,
+   "d": 0.2,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5875,
+   "d": 0.325,
+   "text": "避免"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9375,
+   "d": 0.325,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3125,
+   "d": 0.175,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5,
+   "d": 0.325,
+   "text": "窮人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8875,
+   "d": 0.525,
+   "text": "壓垮"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.275,
+   "d": 0.35,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.65,
+   "d": 0.55,
+   "text": "司法部"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2125,
+   "d": 0.6875,
+   "text": "二零一五"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.95,
+   "d": 0.1375,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1375,
+   "d": 0.3875,
+   "text": "調查"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.525,
+   "d": 0.475,
+   "text": "密蘇里"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.0625,
+   "d": 0.1625,
+   "text": "州"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2375,
+   "d": 0.1625,
+   "text": "弗"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4375,
+   "d": 0.1625,
+   "text": "格"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6125,
+   "d": 0.1625,
+   "text": "森"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8375,
+   "d": 0.3375,
+   "text": "市"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4875,
+   "d": 0.35,
+   "text": "發現"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8375,
+   "d": 0.3375,
+   "text": "一位"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2125,
+   "d": 0.2875,
+   "text": "女性"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6375,
+   "d": 0.2875,
+   "text": "只是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9375,
+   "d": 0.7625,
+   "text": "二零零七"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.725,
+   "d": 0.1625,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.8875,
+   "d": 0.35,
+   "text": "違規"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.2625,
+   "d": 0.375,
+   "text": "停車"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.6375,
+   "d": 0.475,
+   "text": "一次"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.325,
+   "d": 0.3875,
+   "text": "罰款"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.725,
+   "d": 1.2875,
+   "text": "151美元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.3375,
+   "d": 0.2875,
+   "text": "因為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.6375,
+   "d": 0.15,
+   "text": "付"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.7875,
+   "d": 0.125,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.9375,
+   "d": 0.5,
+   "text": "出來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.7375,
+   "d": 0.1,
+   "text": "又"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.875,
+   "d": 0.325,
+   "text": "錯過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.225,
+   "d": 0.4875,
+   "text": "出庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.9875,
+   "d": 0.35,
+   "text": "罰單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.375,
+   "d": 0.125,
+   "text": "越"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.5625,
+   "d": 0.0875,
+   "text": "滾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.6875,
+   "d": 0.1625,
+   "text": "越"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.9125,
+   "d": 0.2,
+   "text": "多"
+  }
+ ]
+}

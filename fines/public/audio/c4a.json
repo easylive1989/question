@@ -1,0 +1,179 @@
+{
+ "say": "把地圖攤開來看，日額罰金主要集中在歐洲：北歐、德國、奧地利、瑞士、法國、西班牙、葡萄牙，大約一半的歐洲國家，都有某種按日計算的罰金。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1625,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.275,
+   "d": 0.3125,
+   "text": "地圖"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6125,
+   "d": 0.4,
+   "text": "攤開"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0125,
+   "d": 0.1375,
+   "text": "來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2125,
+   "d": 0.2875,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.825,
+   "d": 0.3,
+   "text": "日額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1375,
+   "d": 0.3125,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.55,
+   "d": 0.3125,
+   "text": "主要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9,
+   "d": 0.3,
+   "text": "集中"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2625,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4125,
+   "d": 0.525,
+   "text": "歐洲"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.225,
+   "d": 0.475,
+   "text": "北歐"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0,
+   "d": 0.4875,
+   "text": "德國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7625,
+   "d": 0.6625,
+   "text": "奧地利"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7125,
+   "d": 0.525,
+   "text": "瑞士"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4375,
+   "d": 0.575,
+   "text": "法國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.25,
+   "d": 0.75,
+   "text": "西班牙"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2375,
+   "d": 0.725,
+   "text": "葡萄牙"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.15,
+   "d": 0.35,
+   "text": "大約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.525,
+   "d": 0.3625,
+   "text": "一半的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9125,
+   "d": 0.3375,
+   "text": "歐洲"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.2875,
+   "d": 0.5125,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0375,
+   "d": 0.1125,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.175,
+   "d": 0.1125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.3,
+   "d": 0.1625,
+   "text": "某"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.5,
+   "d": 0.125,
+   "text": "種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.65,
+   "d": 0.25,
+   "text": "按日"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.975,
+   "d": 0.45,
+   "text": "計算的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4375,
+   "d": 0.3875,
+   "text": "罰金"
+  }
+ ]
+}

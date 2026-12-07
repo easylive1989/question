@@ -1,0 +1,179 @@
+{
+ "say": "所以真正的光譜大概是這樣：一端是固定罰金，中間是法官要考慮資力或低收入減免，另一端才是芬蘭這種公式化的日額罰金。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3625,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.525,
+   "d": 0.425,
+   "text": "真正的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.025,
+   "d": 0.325,
+   "text": "光譜"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3875,
+   "d": 0.2875,
+   "text": "大概"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6875,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.8375,
+   "d": 0.5,
+   "text": "這樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.65,
+   "d": 0.2625,
+   "text": "一端"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9375,
+   "d": 0.1125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1375,
+   "d": 0.2375,
+   "text": "固定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.425,
+   "d": 0.4875,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.25,
+   "d": 0.325,
+   "text": "中間"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7625,
+   "d": 0.3625,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.15,
+   "d": 0.1375,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3125,
+   "d": 0.3125,
+   "text": "考慮"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6875,
+   "d": 0.35,
+   "text": "資力"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.075,
+   "d": 0.175,
+   "text": "或"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2625,
+   "d": 0.5,
+   "text": "低收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8125,
+   "d": 0.5,
+   "text": "減免"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.65,
+   "d": 0.1,
+   "text": "另"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8375,
+   "d": 0.275,
+   "text": "一端"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.175,
+   "d": 0.175,
+   "text": "才"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3625,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5375,
+   "d": 0.3,
+   "text": "芬蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9,
+   "d": 0.2375,
+   "text": "這種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2125,
+   "d": 0.3,
+   "text": "公式"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.575,
+   "d": 0.325,
+   "text": "化的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9,
+   "d": 0.325,
+   "text": "日額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2375,
+   "d": 0.4125,
+   "text": "罰金"
+  }
+ ]
+}

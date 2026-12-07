@@ -1,0 +1,245 @@
+{
+ "say": "第二，收入不等於財富。日額罰金主要看所得，但很多富人的錢放在股票和房地產裡，帳面上的月收入不一定高；反過來，剛退休的人可能存款很多，每月收入卻很少。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.475,
+   "text": "第二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8375,
+   "d": 0.3875,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.225,
+   "d": 0.125,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3875,
+   "d": 0.25,
+   "text": "等於"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6625,
+   "d": 0.5625,
+   "text": "財富"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0125,
+   "d": 0.35,
+   "text": "日額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3875,
+   "d": 0.3375,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8125,
+   "d": 0.3125,
+   "text": "主要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1625,
+   "d": 0.1375,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3375,
+   "d": 0.5375,
+   "text": "所得"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1875,
+   "d": 0.1,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.325,
+   "d": 0.1,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4875,
+   "d": 0.1375,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6375,
+   "d": 0.4125,
+   "text": "富人的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0625,
+   "d": 0.2125,
+   "text": "錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3375,
+   "d": 0.3,
+   "text": "放在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7,
+   "d": 0.4375,
+   "text": "股票"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2,
+   "d": 0.1875,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4,
+   "d": 0.5625,
+   "text": "房地產"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0,
+   "d": 0.2875,
+   "text": "裡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5875,
+   "d": 0.1625,
+   "text": "帳"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.75,
+   "d": 0.1375,
+   "text": "面"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9125,
+   "d": 0.3,
+   "text": "上的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.225,
+   "d": 0.175,
+   "text": "月"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.4125,
+   "d": 0.35,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.775,
+   "d": 0.375,
+   "text": "不一定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.25,
+   "d": 0.275,
+   "text": "高"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7625,
+   "d": 0.675,
+   "text": "反過來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.7375,
+   "d": 0.125,
+   "text": "剛"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9125,
+   "d": 0.4625,
+   "text": "退休的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.375,
+   "d": 0.2,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.6875,
+   "d": 0.2375,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.9875,
+   "d": 0.375,
+   "text": "存款"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.3875,
+   "d": 0.1125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.5875,
+   "d": 0.3,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.1,
+   "d": 0.35,
+   "text": "每月"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.4625,
+   "d": 0.35,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.8375,
+   "d": 0.1375,
+   "text": "卻"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.025,
+   "d": 0.125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.2,
+   "d": 0.3125,
+   "text": "少"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "say": "這也是為什麼，就算在芬蘭，大量的小違規還是用固定罰款。路邊開單、照相寄單，要的是快、便宜、不用審。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.175,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.275,
+   "d": 0.2625,
+   "text": "也是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6,
+   "d": 0.6625,
+   "text": "為什麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.525,
+   "d": 0.3,
+   "text": "就算"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.875,
+   "d": 0.1125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0,
+   "d": 0.475,
+   "text": "芬蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8125,
+   "d": 0.45,
+   "text": "大量的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.275,
+   "d": 0.2,
+   "text": "小"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.475,
+   "d": 0.3625,
+   "text": "違規"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8875,
+   "d": 0.2875,
+   "text": "還是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1875,
+   "d": 0.15,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4375,
+   "d": 0.2375,
+   "text": "固定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7125,
+   "d": 0.525,
+   "text": "罰款"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2,
+   "d": 0.325,
+   "text": "路邊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5875,
+   "d": 0.4875,
+   "text": "開單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.3,
+   "text": "照相"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7,
+   "d": 0.4125,
+   "text": "寄單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.425,
+   "d": 0.2625,
+   "text": "要的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9,
+   "d": 0.3,
+   "text": "快"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5,
+   "d": 0.5375,
+   "text": "便宜"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.275,
+   "d": 0.3125,
+   "text": "不用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.625,
+   "d": 0.2875,
+   "text": "審"
+  }
+ ]
+}

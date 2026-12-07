@@ -1,0 +1,167 @@
+{
+ "say": "你覺得呢？台灣的罰單，應該按收入計算，還是維持一樣的金額？留言告訴我。影片用到的研究和資料，我都整理在說明欄。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1625,
+   "text": "你"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.3,
+   "text": "覺得"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.625,
+   "d": 0.2375,
+   "text": "呢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.725,
+   "d": 0.475,
+   "text": "台灣的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.2125,
+   "d": 0.4625,
+   "text": "罰單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0,
+   "d": 0.2875,
+   "text": "應該"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3125,
+   "d": 0.0875,
+   "text": "按"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.425,
+   "d": 0.325,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8,
+   "d": 0.475,
+   "text": "計算"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.625,
+   "d": 0.2625,
+   "text": "還是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9375,
+   "d": 0.325,
+   "text": "維持"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2625,
+   "d": 0.375,
+   "text": "一樣的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6625,
+   "d": 0.4875,
+   "text": "金額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.0625,
+   "d": 0.3625,
+   "text": "留言"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.475,
+   "d": 0.3125,
+   "text": "告訴"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8625,
+   "d": 0.2375,
+   "text": "我"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9375,
+   "d": 0.3625,
+   "text": "影片"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.3125,
+   "d": 0.4375,
+   "text": "用到的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7625,
+   "d": 0.3375,
+   "text": "研究"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.15,
+   "d": 0.175,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.375,
+   "d": 0.4625,
+   "text": "資料"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1,
+   "d": 0.1,
+   "text": "我"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.2375,
+   "d": 0.125,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.4125,
+   "d": 0.3625,
+   "text": "整理"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.8,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.95,
+   "d": 0.2,
+   "text": "說"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.15,
+   "d": 0.4375,
+   "text": "明欄"
+  }
+ ]
+}

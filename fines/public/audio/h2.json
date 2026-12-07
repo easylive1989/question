@@ -1,0 +1,119 @@
+{
+ "say": "同樣超速32公里，換成一般上班族，罰金可能只要幾百歐元。差別只有一個：他賺得多。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "同樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.4,
+   "text": "超速"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.925,
+   "d": 1.05,
+   "text": "32公里"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.2625,
+   "d": 0.325,
+   "text": "換成"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6,
+   "d": 0.3,
+   "text": "一般"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.925,
+   "d": 0.75,
+   "text": "上班族"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9375,
+   "d": 0.3,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.325,
+   "d": 0.25,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6375,
+   "d": 0.3125,
+   "text": "只要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0,
+   "d": 0.1375,
+   "text": "幾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1625,
+   "d": 0.1625,
+   "text": "百"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3375,
+   "d": 0.475,
+   "text": "歐元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8,
+   "d": 0.4375,
+   "text": "差別"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2625,
+   "d": 0.3,
+   "text": "只有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6,
+   "d": 0.4375,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2375,
+   "d": 0.2125,
+   "text": "他"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.475,
+   "d": 0.1375,
+   "text": "賺"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.6375,
+   "d": 0.1,
+   "text": "得"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8,
+   "d": 0.1875,
+   "text": "多"
+  }
+ ]
+}

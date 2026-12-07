@@ -1,0 +1,233 @@
+{
+ "say": "而且效果主要來自高收入的人，也就是原本最不怕罰的那群。研究也估算，如果改用固定金額達到同樣的嚇阻效果，收入最低的四分之一，罰金的漲幅要多出大約300%。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3375,
+   "text": "而且"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4625,
+   "d": 0.3625,
+   "text": "效果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8875,
+   "d": 0.3,
+   "text": "主要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2,
+   "d": 0.1375,
+   "text": "來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3875,
+   "d": 0.3125,
+   "text": "自高"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7125,
+   "d": 0.4625,
+   "text": "收入的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.175,
+   "d": 0.3,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.825,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.975,
+   "d": 0.2625,
+   "text": "就是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.25,
+   "d": 0.35,
+   "text": "原本"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7,
+   "d": 0.125,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8375,
+   "d": 0.3625,
+   "text": "不怕"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2,
+   "d": 0.2875,
+   "text": "罰的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.5,
+   "d": 0.1875,
+   "text": "那"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7125,
+   "d": 0.275,
+   "text": "群"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0125,
+   "d": 0.35,
+   "text": "研究"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.375,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5625,
+   "d": 0.475,
+   "text": "估算"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.2625,
+   "text": "如果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6625,
+   "d": 0.1375,
+   "text": "改"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8125,
+   "d": 0.0875,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0,
+   "d": 0.2125,
+   "text": "固定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.325,
+   "d": 0.3375,
+   "text": "金額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7125,
+   "d": 0.3125,
+   "text": "達到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0625,
+   "d": 0.425,
+   "text": "同樣的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5,
+   "d": 0.35,
+   "text": "嚇阻"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8625,
+   "d": 0.55,
+   "text": "效果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7,
+   "d": 0.35,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1,
+   "d": 0.45,
+   "text": "最低的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5625,
+   "d": 0.3375,
+   "text": "四分"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9625,
+   "d": 0.475,
+   "text": "之一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.65,
+   "d": 0.5125,
+   "text": "罰金的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.175,
+   "d": 0.375,
+   "text": "漲幅"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.575,
+   "d": 0.15,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.7875,
+   "d": 0.1125,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.925,
+   "d": 0.1625,
+   "text": "出"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.1125,
+   "d": 0.3625,
+   "text": "大約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.5,
+   "d": 0.975,
+   "text": "300%"
+  }
+ ]
+}

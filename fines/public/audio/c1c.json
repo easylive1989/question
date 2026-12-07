@@ -1,0 +1,191 @@
+{
+ "say": "在芬蘭，一天的金額，大約是每月的淨收入，先扣掉255歐元的基本生活費，再除以60。有扶養家人可以再少一點，最低6歐元，而且沒有上限。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1875,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.475,
+   "text": "芬蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.125,
+   "d": 0.3625,
+   "text": "一天的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5375,
+   "d": 0.5,
+   "text": "金額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3,
+   "d": 0.2875,
+   "text": "大約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7875,
+   "d": 0.4375,
+   "text": "每月的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2375,
+   "d": 0.075,
+   "text": "淨"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4,
+   "d": 0.5125,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2,
+   "d": 0.1625,
+   "text": "先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4375,
+   "d": 0.325,
+   "text": "扣掉"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.775,
+   "d": 0.7875,
+   "text": "255"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5625,
+   "d": 0.45,
+   "text": "歐元的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.05,
+   "d": 0.3,
+   "text": "基本"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3875,
+   "d": 0.7125,
+   "text": "生活費"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4125,
+   "d": 0.125,
+   "text": "再"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5625,
+   "d": 0.2625,
+   "text": "除以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8875,
+   "d": 0.575,
+   "text": "60"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.3625,
+   "d": 0.1625,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.55,
+   "d": 0.3375,
+   "text": "扶養"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9375,
+   "d": 0.3625,
+   "text": "家人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4125,
+   "d": 0.1625,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.65,
+   "d": 0.1125,
+   "text": "再"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.775,
+   "d": 0.1875,
+   "text": "少"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.975,
+   "d": 0.4125,
+   "text": "一點"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.7125,
+   "d": 0.275,
+   "text": "最低"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0375,
+   "d": 0.1375,
+   "text": "6"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1875,
+   "d": 0.525,
+   "text": "歐元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.0,
+   "d": 0.3375,
+   "text": "而且"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.3625,
+   "d": 0.25,
+   "text": "沒有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.625,
+   "d": 0.5625,
+   "text": "上限"
+  }
+ ]
+}

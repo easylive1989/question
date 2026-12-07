@@ -1,0 +1,203 @@
+{
+ "say": "所以在芬蘭，罰單上的金額常常讓外國人嚇一跳。二零零二年，Nokia的高階主管Vanjoki，騎機車在限速50的路段騎到75，被罰了11萬6千歐元。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6625,
+   "d": 0.5,
+   "text": "芬蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4125,
+   "d": 0.3625,
+   "text": "罰單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.8,
+   "d": 0.3,
+   "text": "上的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1375,
+   "d": 0.325,
+   "text": "金額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.475,
+   "d": 0.4125,
+   "text": "常常"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.925,
+   "d": 0.125,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.075,
+   "d": 0.4375,
+   "text": "外國人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.55,
+   "d": 0.6625,
+   "text": "嚇一跳"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.15,
+   "d": 0.65,
+   "text": "二零零二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.85,
+   "d": 0.3,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4375,
+   "d": 0.375,
+   "text": "Nokia"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.825,
+   "d": 0.1125,
+   "text": "的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.0,
+   "d": 0.325,
+   "text": "高階"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3625,
+   "d": 0.3625,
+   "text": "主管"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7375,
+   "d": 0.625,
+   "text": "Vanjoki"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.6875,
+   "d": 0.575,
+   "text": "騎機車"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.275,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.425,
+   "d": 0.1625,
+   "text": "限"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.625,
+   "d": 0.1625,
+   "text": "速"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8,
+   "d": 0.2625,
+   "text": "50"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0875,
+   "d": 0.15,
+   "text": "的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2625,
+   "d": 0.3125,
+   "text": "路段"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6125,
+   "d": 0.1125,
+   "text": "騎"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7875,
+   "d": 0.1625,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9625,
+   "d": 0.7125,
+   "text": "75"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.85,
+   "d": 0.175,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0375,
+   "d": 0.2125,
+   "text": "罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.2625,
+   "d": 0.1,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.375,
+   "d": 0.5125,
+   "text": "11萬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.8875,
+   "d": 0.3375,
+   "text": "6千"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.2375,
+   "d": 0.5,
+   "text": "歐元"
+  }
+ ]
+}

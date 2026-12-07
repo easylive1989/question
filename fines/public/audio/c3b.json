@@ -1,0 +1,233 @@
+{
+ "say": "第一，行政成本。要按收入開罰，就得知道對方賺多少。芬蘭的稅務資料很完整，執法機關可以拿來核對；但很多國家的警察開單時，根本查不到，也不應該隨便查到。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.45,
+   "text": "第一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.775,
+   "d": 0.4,
+   "text": "行政"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.225,
+   "d": 0.45,
+   "text": "成本"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5625,
+   "d": 0.175,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.75,
+   "d": 0.1375,
+   "text": "按"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9125,
+   "d": 0.3375,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3,
+   "d": 0.1875,
+   "text": "開"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5,
+   "d": 0.35,
+   "text": "罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0875,
+   "d": 0.1125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.225,
+   "d": 0.1,
+   "text": "得"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.375,
+   "d": 0.3,
+   "text": "知道"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.725,
+   "d": 0.3,
+   "text": "對方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0875,
+   "d": 0.1375,
+   "text": "賺"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.275,
+   "d": 0.5125,
+   "text": "多少"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6625,
+   "d": 0.4625,
+   "text": "芬蘭的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1375,
+   "d": 0.3375,
+   "text": "稅務"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.525,
+   "d": 0.3125,
+   "text": "資料"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.875,
+   "d": 0.125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.025,
+   "d": 0.5125,
+   "text": "完整"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8375,
+   "d": 0.35,
+   "text": "執法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2125,
+   "d": 0.35,
+   "text": "機關"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6625,
+   "d": 0.175,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.875,
+   "d": 0.3,
+   "text": "拿來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2,
+   "d": 0.4875,
+   "text": "核對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0375,
+   "d": 0.1125,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1875,
+   "d": 0.1,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.35,
+   "d": 0.15,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5375,
+   "d": 0.4125,
+   "text": "國家的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.975,
+   "d": 0.3875,
+   "text": "警察"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.375,
+   "d": 0.325,
+   "text": "開單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.7375,
+   "d": 0.3875,
+   "text": "時"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.3625,
+   "d": 0.2875,
+   "text": "根本"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.7,
+   "d": 0.2,
+   "text": "查"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.9375,
+   "d": 0.4,
+   "text": "不到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.5875,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.775,
+   "d": 0.4,
+   "text": "不應該"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.1875,
+   "d": 0.3375,
+   "text": "隨便"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.5625,
+   "d": 0.4875,
+   "text": "查到"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "say": "刑法第58條規定，法官科罰金的時候，應該審酌犯罪行為人的資力；行政罰法第18條也說，裁處罰鍰時，可以考量受處罰者的資力。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.5,
+   "text": "刑法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6125,
+   "d": 0.625,
+   "text": "第58"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.25,
+   "d": 0.325,
+   "text": "條規"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.65,
+   "d": 0.2375,
+   "text": "定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.125,
+   "d": 0.35,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5375,
+   "d": 0.1625,
+   "text": "科"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7125,
+   "d": 0.4625,
+   "text": "罰金的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1875,
+   "d": 0.5375,
+   "text": "時候"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.025,
+   "d": 0.3125,
+   "text": "應該"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.35,
+   "d": 0.15,
+   "text": "審"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.575,
+   "d": 0.1375,
+   "text": "酌"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.725,
+   "d": 0.175,
+   "text": "犯"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9625,
+   "d": 0.5,
+   "text": "罪行為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.475,
+   "d": 0.25,
+   "text": "人的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.775,
+   "d": 0.4625,
+   "text": "資力"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5125,
+   "d": 0.6375,
+   "text": "行政罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.15,
+   "d": 0.1875,
+   "text": "法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3375,
+   "d": 0.5,
+   "text": "第18"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.85,
+   "d": 0.1875,
+   "text": "條"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.05,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2,
+   "d": 0.4125,
+   "text": "說"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8875,
+   "d": 0.3375,
+   "text": "裁處"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.25,
+   "d": 0.3625,
+   "text": "罰鍰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6375,
+   "d": 0.3875,
+   "text": "時"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.3125,
+   "d": 0.1875,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.55,
+   "d": 0.3625,
+   "text": "考量"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.925,
+   "d": 0.1625,
+   "text": "受"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.125,
+   "d": 0.375,
+   "text": "處罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5125,
+   "d": 0.225,
+   "text": "者的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.7875,
+   "d": 0.4375,
+   "text": "資力"
+  }
+ ]
+}

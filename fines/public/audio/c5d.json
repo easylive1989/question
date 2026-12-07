@@ -1,0 +1,221 @@
+{
+ "say": "如果台灣想學芬蘭，至少要先回答三個問題：開單的人能不能查到收入？要看收入，還是看財產？還有，大家能不能接受同一個違規，罰金差到一百倍？",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.325,
+   "text": "如果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.45,
+   "d": 0.325,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8,
+   "d": 0.175,
+   "text": "想"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0125,
+   "d": 0.175,
+   "text": "學"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2,
+   "d": 0.475,
+   "text": "芬蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.05,
+   "d": 0.3,
+   "text": "至少"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.35,
+   "d": 0.125,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.475,
+   "d": 0.1625,
+   "text": "先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6875,
+   "d": 0.35,
+   "text": "回答"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0375,
+   "d": 0.1625,
+   "text": "三"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.25,
+   "d": 0.0875,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3625,
+   "d": 0.5375,
+   "text": "問題"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2375,
+   "d": 0.4375,
+   "text": "開單的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.675,
+   "d": 0.25,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.975,
+   "d": 0.1375,
+   "text": "能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1625,
+   "d": 0.2375,
+   "text": "不能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.45,
+   "d": 0.3375,
+   "text": "查到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8,
+   "d": 0.525,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2125,
+   "d": 0.1625,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4125,
+   "d": 0.15,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5875,
+   "d": 0.5125,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.35,
+   "d": 0.3,
+   "text": "還是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7125,
+   "d": 0.1625,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9125,
+   "d": 0.5,
+   "text": "財產"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.3125,
+   "d": 0.5375,
+   "text": "還有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0875,
+   "d": 0.3625,
+   "text": "大家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.45,
+   "d": 0.125,
+   "text": "能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.625,
+   "d": 0.2125,
+   "text": "不能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9,
+   "d": 0.35,
+   "text": "接受"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.275,
+   "d": 0.25,
+   "text": "同一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.5875,
+   "d": 0.1,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.7125,
+   "d": 0.5,
+   "text": "違規"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4875,
+   "d": 0.3,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.8625,
+   "d": 0.175,
+   "text": "差"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.0375,
+   "d": 0.1125,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.175,
+   "d": 0.55,
+   "text": "一百倍"
+  }
+ ]
+}

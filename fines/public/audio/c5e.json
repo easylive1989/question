@@ -1,0 +1,215 @@
+{
+ "say": "就連芬蘭自己也還在調整。芬蘭政府今年提案，要把最低日額從6歐元提高到10歐元，預計二零二七年起適用，這是二十多年來第一次調整。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1875,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.1375,
+   "text": "連"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4875,
+   "d": 0.3375,
+   "text": "芬蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8875,
+   "d": 0.3375,
+   "text": "自己"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.25,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.425,
+   "d": 0.15,
+   "text": "還"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6125,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.775,
+   "d": 0.45,
+   "text": "調整"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1,
+   "d": 0.35,
+   "text": "芬蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5125,
+   "d": 0.3375,
+   "text": "政府"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9,
+   "d": 0.3,
+   "text": "今年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.25,
+   "d": 0.4625,
+   "text": "提案"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.05,
+   "d": 0.125,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1875,
+   "d": 0.15,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3875,
+   "d": 0.2875,
+   "text": "最低"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7,
+   "d": 0.35,
+   "text": "日額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0625,
+   "d": 0.1875,
+   "text": "從"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.325,
+   "d": 0.125,
+   "text": "6"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4625,
+   "d": 0.3625,
+   "text": "歐元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8875,
+   "d": 0.35,
+   "text": "提高"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2375,
+   "d": 0.15,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4125,
+   "d": 0.15,
+   "text": "10"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5875,
+   "d": 0.5125,
+   "text": "歐元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.45,
+   "d": 0.2875,
+   "text": "預計"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.75,
+   "d": 0.75,
+   "text": "二零二七"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.525,
+   "d": 0.15,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.725,
+   "d": 0.1125,
+   "text": "起"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9,
+   "d": 0.525,
+   "text": "適用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7375,
+   "d": 0.2375,
+   "text": "這是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0,
+   "d": 0.35,
+   "text": "二十"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.3625,
+   "d": 0.175,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.55,
+   "d": 0.175,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.725,
+   "d": 0.175,
+   "text": "來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.95,
+   "d": 0.35,
+   "text": "第一次"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.325,
+   "d": 0.5,
+   "text": "調整"
+  }
+ ]
+}

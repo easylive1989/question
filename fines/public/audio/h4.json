@@ -1,0 +1,155 @@
+{
+ "say": "同一個數字，對有些人是一個月的伙食費，對有些人只是零錢。那為什麼全世界大多數的法律，罰金還是一律同價？",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3125,
+   "text": "同一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4625,
+   "d": 0.125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6,
+   "d": 0.55,
+   "text": "數字"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.45,
+   "d": 0.075,
+   "text": "對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.55,
+   "d": 0.3125,
+   "text": "有些"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.8875,
+   "d": 0.125,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0625,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.2125,
+   "d": 0.275,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5,
+   "d": 0.2625,
+   "text": "月的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7875,
+   "d": 0.6875,
+   "text": "伙食費"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8,
+   "d": 0.075,
+   "text": "對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9125,
+   "d": 0.325,
+   "text": "有些"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.25,
+   "d": 0.1375,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.475,
+   "d": 0.3,
+   "text": "只是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8,
+   "d": 0.5625,
+   "text": "零錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.325,
+   "d": 0.1875,
+   "text": "那"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.525,
+   "d": 0.45,
+   "text": "為什麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.0,
+   "d": 0.55,
+   "text": "全世界"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5625,
+   "d": 0.6125,
+   "text": "大多數的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1875,
+   "d": 0.525,
+   "text": "法律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9875,
+   "d": 0.325,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.35,
+   "d": 0.2875,
+   "text": "還是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6375,
+   "d": 0.3,
+   "text": "一律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.975,
+   "d": 0.175,
+   "text": "同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2125,
+   "d": 0.325,
+   "text": "價"
+  }
+ ]
+}

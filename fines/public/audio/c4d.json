@@ -1,0 +1,149 @@
+{
+ "say": "美國則出現新的折衷：舊金山二零二五年上路的測速照相，罰款50到500美元，但低收入戶可以減免一半，最多減八成。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.35,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5,
+   "d": 0.15,
+   "text": "則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6625,
+   "d": 0.35,
+   "text": "出現"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.05,
+   "d": 0.3,
+   "text": "新的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3875,
+   "d": 0.475,
+   "text": "折衷"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.15,
+   "d": 0.4875,
+   "text": "舊金山"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6625,
+   "d": 0.7,
+   "text": "二零二五"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4125,
+   "d": 0.1375,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.575,
+   "d": 0.4625,
+   "text": "上路的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0375,
+   "d": 0.2,
+   "text": "測"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2625,
+   "d": 0.1625,
+   "text": "速"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.475,
+   "d": 0.5125,
+   "text": "照相"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2625,
+   "d": 0.375,
+   "text": "罰款"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.65,
+   "d": 0.25,
+   "text": "50"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.925,
+   "d": 0.1625,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1125,
+   "d": 0.8125,
+   "text": "500美元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.225,
+   "d": 0.125,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4,
+   "d": 0.7,
+   "text": "低收入戶"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.15,
+   "d": 0.175,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4,
+   "d": 0.325,
+   "text": "減免"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7375,
+   "d": 0.45,
+   "text": "一半"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5,
+   "d": 0.3125,
+   "text": "最多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.85,
+   "d": 0.1375,
+   "text": "減"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0,
+   "d": 0.475,
+   "text": "八成"
+  }
+ ]
+}

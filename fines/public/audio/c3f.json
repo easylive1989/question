@@ -1,0 +1,233 @@
+{
+ "say": "第三，社會接受度。英國在一九九二年10月推出按收入計算的單位罰金，結果沒多久，報紙上就出現各種離譜的案例，例如亂丟垃圾被重罰；不到一年，政府就宣布廢除。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4875,
+   "text": "第三"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.85,
+   "d": 0.35,
+   "text": "社會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2375,
+   "d": 0.3625,
+   "text": "接受"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6625,
+   "d": 0.2625,
+   "text": "度"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7125,
+   "d": 0.325,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.075,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.225,
+   "d": 0.6375,
+   "text": "一九九二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9,
+   "d": 0.175,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1,
+   "d": 0.2125,
+   "text": "10"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3125,
+   "d": 0.1875,
+   "text": "月"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.55,
+   "d": 0.3125,
+   "text": "推出"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.875,
+   "d": 0.1625,
+   "text": "按"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0625,
+   "d": 0.3375,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.45,
+   "d": 0.425,
+   "text": "計算的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.9,
+   "d": 0.3,
+   "text": "單位"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.225,
+   "d": 0.5,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.05,
+   "d": 0.325,
+   "text": "結果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3875,
+   "d": 0.1375,
+   "text": "沒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.575,
+   "d": 0.4875,
+   "text": "多久"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.25,
+   "d": 0.325,
+   "text": "報紙"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.625,
+   "d": 0.225,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.925,
+   "d": 0.1,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0625,
+   "d": 0.35,
+   "text": "出現"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.475,
+   "d": 0.125,
+   "text": "各"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6375,
+   "d": 0.1375,
+   "text": "種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8125,
+   "d": 0.4125,
+   "text": "離譜的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.25,
+   "d": 0.4875,
+   "text": "案例"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.025,
+   "d": 0.2875,
+   "text": "例如"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.3625,
+   "d": 0.325,
+   "text": "亂丟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.725,
+   "d": 0.3125,
+   "text": "垃圾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.05,
+   "d": 0.125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.225,
+   "d": 0.5625,
+   "text": "重罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.975,
+   "d": 0.2875,
+   "text": "不到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.275,
+   "d": 0.4375,
+   "text": "一年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.05,
+   "d": 0.35,
+   "text": "政府"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.45,
+   "d": 0.1125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.5875,
+   "d": 0.325,
+   "text": "宣布"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.925,
+   "d": 0.5625,
+   "text": "廢除"
+  }
+ ]
+}

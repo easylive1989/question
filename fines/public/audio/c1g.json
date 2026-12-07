@@ -1,0 +1,101 @@
+{
+ "say": "芬蘭的想法很直接：罰金要讓每個人都一樣痛，而不是一樣貴。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.45,
+   "text": "芬蘭的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5625,
+   "d": 0.4125,
+   "text": "想法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0,
+   "d": 0.1125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1875,
+   "d": 0.475,
+   "text": "直接"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.95,
+   "d": 0.2875,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3125,
+   "d": 0.15,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4625,
+   "d": 0.1375,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6,
+   "d": 0.2875,
+   "text": "每個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8875,
+   "d": 0.2125,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2375,
+   "d": 0.1,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.375,
+   "d": 0.2875,
+   "text": "一樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7375,
+   "d": 0.3,
+   "text": "痛"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3125,
+   "d": 0.1375,
+   "text": "而"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.475,
+   "d": 0.25,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.725,
+   "d": 0.325,
+   "text": "一樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1375,
+   "d": 0.25,
+   "text": "貴"
+  }
+ ]
+}

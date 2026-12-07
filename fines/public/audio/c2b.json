@@ -1,0 +1,143 @@
+{
+ "say": "第二個理由是嚇阻。如果罰金對有錢人只是零錢，罰單就變成一種收費：付得起，就可以照樣違規。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.325,
+   "text": "第二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5,
+   "d": 0.1125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.625,
+   "d": 0.3375,
+   "text": "理由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.975,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1625,
+   "d": 0.55,
+   "text": "嚇阻"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5125,
+   "d": 0.35,
+   "text": "如果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9,
+   "d": 0.325,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3,
+   "d": 0.1375,
+   "text": "對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.45,
+   "d": 0.55,
+   "text": "有錢人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1,
+   "d": 0.2875,
+   "text": "只是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4,
+   "d": 0.55,
+   "text": "零錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.275,
+   "d": 0.325,
+   "text": "罰單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.65,
+   "d": 0.1125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7875,
+   "d": 0.3375,
+   "text": "變成"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1375,
+   "d": 0.25,
+   "text": "一種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4125,
+   "d": 0.5,
+   "text": "收費"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2375,
+   "d": 0.15,
+   "text": "付"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.425,
+   "d": 0.1125,
+   "text": "得"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5625,
+   "d": 0.35,
+   "text": "起"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2125,
+   "d": 0.1125,
+   "text": "就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3875,
+   "d": 0.175,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.625,
+   "d": 0.275,
+   "text": "照樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9125,
+   "d": 0.4625,
+   "text": "違規"
+  }
+ ]
+}

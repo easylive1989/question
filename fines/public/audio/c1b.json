@@ -1,0 +1,173 @@
+{
+ "say": "它的算法分成兩步。第一步，看你做錯的事有多嚴重，決定要罰幾天；第二步，看你多有錢，決定一天值多少錢。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3375,
+   "text": "它的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.45,
+   "d": 0.4125,
+   "text": "算法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8625,
+   "d": 0.3375,
+   "text": "分成"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.225,
+   "d": 0.1375,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4375,
+   "d": 0.2625,
+   "text": "步"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5125,
+   "d": 0.5625,
+   "text": "第一步"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.375,
+   "d": 0.15,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.525,
+   "d": 0.125,
+   "text": "你"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7,
+   "d": 0.475,
+   "text": "做錯的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1875,
+   "d": 0.1375,
+   "text": "事"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3375,
+   "d": 0.1625,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.5625,
+   "d": 0.1125,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7,
+   "d": 0.5,
+   "text": "嚴重"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5,
+   "d": 0.2375,
+   "text": "決定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.825,
+   "d": 0.125,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.9625,
+   "d": 0.2,
+   "text": "罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1625,
+   "d": 0.1,
+   "text": "幾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.35,
+   "d": 0.2875,
+   "text": "天"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.975,
+   "d": 0.2875,
+   "text": "第二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.2375,
+   "text": "步"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.875,
+   "d": 0.15,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0375,
+   "d": 0.1125,
+   "text": "你"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2,
+   "d": 0.15,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3625,
+   "d": 0.525,
+   "text": "有錢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2,
+   "d": 0.2625,
+   "text": "決定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5375,
+   "d": 0.375,
+   "text": "一天值"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9375,
+   "d": 0.3875,
+   "text": "多少"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.35,
+   "d": 0.35,
+   "text": "錢"
+  }
+ ]
+}

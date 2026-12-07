@@ -1,0 +1,293 @@
+{
+ "say": "但要注意，在德國，這套主要用在刑法上的罰金。德國刑法規定，罰金是5到360個日額，每個日額1到3萬歐元，所以理論上最高可以罰到一千多萬歐元。一般的交通違規，則還是照固定的罰款表。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.15,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.275,
+   "d": 0.1375,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4625,
+   "d": 0.4375,
+   "text": "注意"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.175,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.325,
+   "d": 0.525,
+   "text": "德國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.15,
+   "d": 0.1125,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.275,
+   "d": 0.175,
+   "text": "套"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5,
+   "d": 0.2875,
+   "text": "主要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8,
+   "d": 0.125,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.975,
+   "d": 0.1125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1,
+   "d": 0.4125,
+   "text": "刑法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5125,
+   "d": 0.2875,
+   "text": "上的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8125,
+   "d": 0.4375,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2125,
+   "d": 0.3375,
+   "text": "德國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.575,
+   "d": 0.4125,
+   "text": "刑法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.05,
+   "d": 0.425,
+   "text": "規定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.725,
+   "d": 0.3,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2875,
+   "d": 0.1,
+   "text": "5"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4375,
+   "d": 0.1375,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.575,
+   "d": 0.85,
+   "text": "360個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.425,
+   "d": 0.525,
+   "text": "日額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.225,
+   "d": 0.2875,
+   "text": "每個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5125,
+   "d": 0.375,
+   "text": "日額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9,
+   "d": 0.0625,
+   "text": "1"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.05,
+   "d": 0.15,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2125,
+   "d": 0.35,
+   "text": "3萬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.575,
+   "d": 0.4875,
+   "text": "歐元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.3875,
+   "d": 0.325,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.75,
+   "d": 0.3375,
+   "text": "理論"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1125,
+   "d": 0.1875,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.375,
+   "d": 0.3375,
+   "text": "最高"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.775,
+   "d": 0.1875,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.9875,
+   "d": 0.1875,
+   "text": "罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.175,
+   "d": 0.1375,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.325,
+   "d": 0.275,
+   "text": "一千"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.6375,
+   "d": 0.1625,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.8125,
+   "d": 0.1375,
+   "text": "萬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.9625,
+   "d": 0.475,
+   "text": "歐元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.375,
+   "d": 0.4625,
+   "text": "一般的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.875,
+   "d": 0.3125,
+   "text": "交通"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.2,
+   "d": 0.5125,
+   "text": "違規"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.0125,
+   "d": 0.1375,
+   "text": "則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.1875,
+   "d": 0.275,
+   "text": "還是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.4875,
+   "d": 0.1875,
+   "text": "照"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.7375,
+   "d": 0.4,
+   "text": "固定的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 18.15,
+   "d": 0.375,
+   "text": "罰款"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 18.5875,
+   "d": 0.25,
+   "text": "表"
+  }
+ ]
+}

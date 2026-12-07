@@ -1,0 +1,155 @@
+{
+ "say": "支持這種做法的人，第一個理由是公平。固定罰金看起來人人平等，但同一個數字，落在不同人身上，重量完全不同。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4,
+   "text": "支持"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.3375,
+   "text": "這種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9,
+   "d": 0.4625,
+   "text": "做法的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3625,
+   "d": 0.3,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0,
+   "d": 0.1875,
+   "text": "第一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.25,
+   "d": 0.125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3875,
+   "d": 0.3375,
+   "text": "理由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7375,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.95,
+   "d": 0.4375,
+   "text": "公平"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3375,
+   "d": 0.3125,
+   "text": "固定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.675,
+   "d": 0.3125,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.075,
+   "d": 0.525,
+   "text": "看起來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6,
+   "d": 0.2375,
+   "text": "人人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8875,
+   "d": 0.475,
+   "text": "平等"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.675,
+   "d": 0.1,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8125,
+   "d": 0.2625,
+   "text": "同一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.125,
+   "d": 0.125,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2625,
+   "d": 0.55,
+   "text": "數字"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1625,
+   "d": 0.3,
+   "text": "落在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5,
+   "d": 0.2875,
+   "text": "不同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8,
+   "d": 0.1125,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9375,
+   "d": 0.5125,
+   "text": "身上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7625,
+   "d": 0.3125,
+   "text": "重量"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0875,
+   "d": 0.3125,
+   "text": "完全"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.45,
+   "d": 0.45,
+   "text": "不同"
+  }
+ ]
+}

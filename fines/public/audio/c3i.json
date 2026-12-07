@@ -1,0 +1,119 @@
+{
+ "say": "所以多數國家不是不知道固定罰金不公平，而是覺得按收入算的成本和爭議太高。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.3375,
+   "text": "多數"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.875,
+   "d": 0.4,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.35,
+   "d": 0.2375,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6375,
+   "d": 0.4375,
+   "text": "不知道"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.15,
+   "d": 0.2625,
+   "text": "固定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4625,
+   "d": 0.3,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.825,
+   "d": 0.1,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9875,
+   "d": 0.45,
+   "text": "公平"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7875,
+   "d": 0.3125,
+   "text": "而是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1375,
+   "d": 0.275,
+   "text": "覺得"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4375,
+   "d": 0.1625,
+   "text": "按"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.625,
+   "d": 0.3375,
+   "text": "收入"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.975,
+   "d": 0.325,
+   "text": "算的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3125,
+   "d": 0.4125,
+   "text": "成本"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8125,
+   "d": 0.1875,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.05,
+   "d": 0.275,
+   "text": "爭議"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3875,
+   "d": 0.15,
+   "text": "太"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6125,
+   "d": 0.2375,
+   "text": "高"
+  }
+ ]
+}

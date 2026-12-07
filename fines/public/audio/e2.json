@@ -1,0 +1,113 @@
+{
+ "say": "固定罰金押的是：簡單、透明、好執行。日額罰金押的是：每個人感受到的懲罰，應該差不多重。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.325,
+   "text": "固定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4625,
+   "d": 0.275,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8125,
+   "d": 0.3,
+   "text": "押的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.125,
+   "d": 0.35,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.75,
+   "d": 0.4625,
+   "text": "簡單"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.525,
+   "d": 0.425,
+   "text": "透明"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.225,
+   "d": 0.175,
+   "text": "好"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.45,
+   "d": 0.4375,
+   "text": "執行"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.825,
+   "d": 0.3375,
+   "text": "日額"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1875,
+   "d": 0.2875,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5375,
+   "d": 0.275,
+   "text": "押的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.825,
+   "d": 0.35,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.425,
+   "d": 0.3125,
+   "text": "每個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7375,
+   "d": 0.125,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.9375,
+   "d": 0.5625,
+   "text": "感受到的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5125,
+   "d": 0.5875,
+   "text": "懲罰"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3875,
+   "d": 0.275,
+   "text": "應該"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.675,
+   "d": 0.7875,
+   "text": "差不多重"
+  }
+ ]
+}

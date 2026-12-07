@@ -1,0 +1,239 @@
+{
+ "say": "那真的有效嗎？經濟學家Martti Kaila用芬蘭超速20公里這條分界線做研究：剛好跨過線的駕駛，罰金平均多了大約200歐元，之後半年再犯的比例，少了大約15%。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1625,
+   "text": "那"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3,
+   "d": 0.2625,
+   "text": "真的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.575,
+   "d": 0.375,
+   "text": "有效"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.975,
+   "d": 0.2875,
+   "text": "嗎"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0875,
+   "d": 0.4,
+   "text": "經濟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5125,
+   "d": 0.3875,
+   "text": "學家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9125,
+   "d": 0.3,
+   "text": "Martti"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.275,
+   "d": 0.325,
+   "text": "Kaila"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.65,
+   "d": 0.1,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.825,
+   "d": 0.3375,
+   "text": "芬蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2125,
+   "d": 0.425,
+   "text": "超速"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6375,
+   "d": 0.7625,
+   "text": "20公里"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.45,
+   "d": 0.3125,
+   "text": "這條"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.775,
+   "d": 0.15,
+   "text": "分"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.0125,
+   "d": 0.3,
+   "text": "界線"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.375,
+   "d": 0.15,
+   "text": "做"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.55,
+   "d": 0.5125,
+   "text": "研究"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.325,
+   "d": 0.3625,
+   "text": "剛好"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7125,
+   "d": 0.2,
+   "text": "跨"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.95,
+   "d": 0.1,
+   "text": "過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0875,
+   "d": 0.275,
+   "text": "線的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4,
+   "d": 0.5625,
+   "text": "駕駛"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2,
+   "d": 0.3375,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.575,
+   "d": 0.325,
+   "text": "平均"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9625,
+   "d": 0.1625,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.15,
+   "d": 0.1,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2625,
+   "d": 0.3625,
+   "text": "大約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6375,
+   "d": 0.35,
+   "text": "200"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0,
+   "d": 0.5125,
+   "text": "歐元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.825,
+   "d": 0.1,
+   "text": "之"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0,
+   "d": 0.175,
+   "text": "後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.175,
+   "d": 0.1625,
+   "text": "半"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.35,
+   "d": 0.175,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.5875,
+   "d": 0.3875,
+   "text": "再犯的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.0375,
+   "d": 0.475,
+   "text": "比例"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.75,
+   "d": 0.225,
+   "text": "少"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.0,
+   "d": 0.075,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.0875,
+   "d": 0.3625,
+   "text": "大約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.475,
+   "d": 0.9625,
+   "text": "15%"
+  }
+ ]
+}

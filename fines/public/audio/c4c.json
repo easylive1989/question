@@ -1,0 +1,239 @@
+{
+ "say": "英國後來也沒有完全回到一律同價。今天英格蘭和威爾斯的超速罰金，是用每週收入的百分比來算：輕的50%，中的100%，重的150%，但一般道路最高1000英鎊，高速公路2500英鎊。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.325,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.475,
+   "d": 0.4125,
+   "text": "後來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9125,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0875,
+   "d": 0.2375,
+   "text": "沒有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.35,
+   "d": 0.325,
+   "text": "完全"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.725,
+   "d": 0.35,
+   "text": "回到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0875,
+   "d": 0.275,
+   "text": "一律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4,
+   "d": 0.175,
+   "text": "同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6375,
+   "d": 0.3125,
+   "text": "價"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8375,
+   "d": 0.3875,
+   "text": "今天"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.225,
+   "d": 0.5875,
+   "text": "英格蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9,
+   "d": 0.1875,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1,
+   "d": 0.3,
+   "text": "威爾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.425,
+   "d": 0.3125,
+   "text": "斯的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.75,
+   "d": 0.3875,
+   "text": "超速"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.15,
+   "d": 0.475,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.95,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1,
+   "d": 0.175,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.275,
+   "d": 0.1375,
+   "text": "每"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.475,
+   "d": 0.15,
+   "text": "週"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.65,
+   "d": 0.45,
+   "text": "收入的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1375,
+   "d": 0.625,
+   "text": "百分比來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7875,
+   "d": 0.325,
+   "text": "算"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.45,
+   "d": 0.3125,
+   "text": "輕的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.775,
+   "d": 1.05,
+   "text": "50%"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1125,
+   "d": 0.3125,
+   "text": "中的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.4375,
+   "d": 0.95,
+   "text": "100%"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.675,
+   "d": 0.3,
+   "text": "重的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.9875,
+   "d": 1.3125,
+   "text": "150%"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.55,
+   "d": 0.1375,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.6875,
+   "d": 0.2875,
+   "text": "一般"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.0,
+   "d": 0.325,
+   "text": "道路"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.375,
+   "d": 0.325,
+   "text": "最高"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.7125,
+   "d": 0.275,
+   "text": "1000"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.0,
+   "d": 0.4875,
+   "text": "英鎊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.7875,
+   "d": 0.3125,
+   "text": "高速"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.175,
+   "d": 0.3,
+   "text": "公路"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.4875,
+   "d": 0.6875,
+   "text": "2500"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 18.175,
+   "d": 0.4375,
+   "text": "英鎊"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "say": "她被逮捕兩次、關了六天，已經付了550美元，到二零一四年底還欠541美元。罰金對有錢人太輕、對窮人太重，其實是同一個問題的兩面。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.2125,
+   "text": "她"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4625,
+   "d": 0.2875,
+   "text": "逮捕"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.775,
+   "d": 0.1625,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9875,
+   "d": 0.35,
+   "text": "次"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6,
+   "d": 0.175,
+   "text": "關"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7875,
+   "d": 0.1125,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9125,
+   "d": 0.175,
+   "text": "六"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.15,
+   "d": 0.3,
+   "text": "天"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.775,
+   "d": 0.25,
+   "text": "已經"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.075,
+   "d": 0.15,
+   "text": "付"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2625,
+   "d": 0.1,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.375,
+   "d": 1.1375,
+   "text": "550美元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.85,
+   "d": 0.1125,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9875,
+   "d": 0.65,
+   "text": "二零一四"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6625,
+   "d": 0.45,
+   "text": "年底"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1625,
+   "d": 0.1625,
+   "text": "還"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3625,
+   "d": 0.15,
+   "text": "欠"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.525,
+   "d": 1.325,
+   "text": "541美元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.825,
+   "d": 0.325,
+   "text": "罰金"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.225,
+   "d": 0.125,
+   "text": "對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.3625,
+   "d": 0.475,
+   "text": "有錢人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8875,
+   "d": 0.1625,
+   "text": "太"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0875,
+   "d": 0.3,
+   "text": "輕"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7125,
+   "d": 0.0875,
+   "text": "對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.8125,
+   "d": 0.3125,
+   "text": "窮人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.175,
+   "d": 0.15,
+   "text": "太"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.3875,
+   "d": 0.275,
+   "text": "重"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.975,
+   "d": 0.3125,
+   "text": "其實"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.3375,
+   "d": 0.1625,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.5125,
+   "d": 0.3,
+   "text": "同一"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.8625,
+   "d": 0.1,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.975,
+   "d": 0.4875,
+   "text": "問題的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4625,
+   "d": 0.1625,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.65,
+   "d": 0.3,
+   "text": "面"
+  }
+ ]
+}

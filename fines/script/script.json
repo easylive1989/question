@@ -1,0 +1,1135 @@
+{
+ "title": "為什麼法律不按收入決定罰金？",
+ "voice": "zh-TW-HsiaoChenNeural",
+ "chapters": [
+  {
+   "id": "intro",
+   "num": "",
+   "title": "開場"
+  },
+  {
+   "id": "finland",
+   "num": "01",
+   "title": "芬蘭：罰單看收入",
+   "color": "blue",
+   "icon": "Receipt"
+  },
+  {
+   "id": "why",
+   "num": "02",
+   "title": "為什麼要這樣罰？",
+   "color": "green",
+   "icon": "Scales"
+  },
+  {
+   "id": "hard",
+   "num": "03",
+   "title": "為什麼多數地方不這樣做",
+   "color": "coral",
+   "icon": "Warning"
+  },
+  {
+   "id": "world",
+   "num": "04",
+   "title": "各國怎麼選擇",
+   "color": "purple",
+   "icon": "GlobeHemisphereWest"
+  },
+  {
+   "id": "taiwan",
+   "num": "05",
+   "title": "回到台灣",
+   "color": "blue",
+   "icon": "MapPin"
+  },
+  {
+   "id": "end",
+   "num": "",
+   "title": "結論"
+  }
+ ],
+ "segments": [
+  {
+   "id": "h1",
+   "ch": "intro",
+   "text": "2023 年，芬蘭一位富商，在限速 50 公里的路段開到 82 公里，收到一張超速罰單：12 萬 1 千歐元，大約台幣四百萬元。",
+   "scene": {
+    "type": "ticket",
+    "title": "芬蘭・超速罰單",
+    "who": "富商 Anders Wiklöf",
+    "rows": [
+     {
+      "k": "限速",
+      "v": "50 km/h"
+     },
+     {
+      "k": "實際",
+      "v": "82 km/h",
+      "hot": true
+     }
+    ],
+    "amount": 121000,
+    "currency": "€",
+    "at": "12 萬",
+    "stamp": "≈ 台幣 400 萬",
+    "stampAt": "大約",
+    "src": "Yle、Nya Åland（2023/6）"
+   }
+  },
+  {
+   "id": "h2",
+   "ch": "intro",
+   "text": "同樣超速 32 公里，換成一般上班族，罰金可能只要幾百歐元。差別只有一個：他賺得多。",
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "幾百歐元",
+     "sub": "一般上班族（估算）",
+     "color": "blue",
+     "icon": "User"
+    },
+    "right": {
+     "title": "12.1 萬歐元",
+     "sub": "高收入富商",
+     "color": "coral",
+     "icon": "Crown"
+    },
+    "rightAt": "差別",
+    "mid": "同樣超速"
+   }
+  },
+  {
+   "id": "h3",
+   "ch": "intro",
+   "text": "這聽起來很有道理。一張 3000 元的罰單，對月薪 3 萬的人，等於兩天多的工資；對月薪 300 萬的人，大約只是 10 分鐘的工資。",
+   "scene": {
+    "type": "bars",
+    "title": "一張 3,000 元罰單，等於多少工作時間？",
+    "max": 1400,
+    "at": "月薪 3 萬",
+    "items": [
+     {
+      "label": "月薪 3 萬",
+      "value": 1056,
+      "display": "≈ 2.2 天",
+      "color": "coral",
+      "at": "月薪 3 萬"
+     },
+     {
+      "label": "月薪 300 萬",
+      "value": 11,
+      "display": "≈ 10 分鐘",
+      "color": "blue",
+      "at": "月薪 300 萬"
+     }
+    ]
+   }
+  },
+  {
+   "id": "h4",
+   "ch": "intro",
+   "text": "同一個數字，對有些人是一個月的伙食費，對有些人只是零錢。那為什麼全世界大多數的法律，罰金還是一律同價？",
+   "scene": {
+    "type": "title",
+    "kicker": "今天的問題",
+    "icon": "Question",
+    "title": "同一張罰單，重量差很多",
+    "title2": "為什麼罰金還是一律同價？",
+    "highlight": "一律同價"
+   }
+  },
+  {
+   "id": "h5",
+   "ch": "intro",
+   "text": "這支影片會看四件事：芬蘭怎麼算、支持者的理由、為什麼大多數地方不這樣做，最後回到台灣。",
+   "scene": {
+    "type": "roadmap",
+    "items": [
+     {
+      "text": "芬蘭怎麼算",
+      "icon": "Calculator",
+      "at": "芬蘭"
+     },
+     {
+      "text": "支持者的理由",
+      "icon": "Scales",
+      "at": "支持者"
+     },
+     {
+      "text": "為什麼多數地方不做",
+      "icon": "Warning",
+      "at": "為什麼"
+     },
+     {
+      "text": "回到台灣",
+      "icon": "MapPin",
+      "at": "最後"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c1a",
+   "ch": "finland",
+   "chapterCard": true,
+   "text": "這種制度叫做「日額罰金」。芬蘭從 1921 年開始採用，瑞典在 1931 年跟進，後來德國、奧地利在 1975 年，瑞士在 2007 年，也都改成類似的做法。",
+   "scene": {
+    "type": "timeline",
+    "title": "日額罰金的擴散",
+    "icon": "Clock",
+    "events": [
+     {
+      "date": "1921",
+      "text": "芬蘭開始採用",
+      "at": "芬蘭從",
+      "hot": true
+     },
+     {
+      "date": "1931",
+      "text": "瑞典跟進",
+      "at": "瑞典"
+     },
+     {
+      "date": "1975",
+      "text": "德國、奧地利",
+      "at": "後來德國"
+     },
+     {
+      "date": "2007",
+      "text": "瑞士",
+      "at": "瑞士在"
+     }
+    ],
+    "src": "Wikipedia: Day-fine；各國刑法"
+   }
+  },
+  {
+   "id": "c1b",
+   "ch": "finland",
+   "text": "它的算法分成兩步。第一步，看你做錯的事有多嚴重，決定要罰幾「天」；第二步，看你多有錢，決定一「天」值多少錢。",
+   "scene": {
+    "type": "formula",
+    "title": "日額罰金 = 兩個問題相乘",
+    "terms": [
+     {
+      "text": "罰幾天",
+      "sub": "看違規多嚴重",
+      "icon": "Gavel",
+      "color": "blue",
+      "at": "第一步"
+     },
+     {
+      "op": "×",
+      "at": "第二步"
+     },
+     {
+      "text": "一天多少錢",
+      "sub": "看你的收入",
+      "icon": "Wallet",
+      "color": "green",
+      "at": "第二步"
+     },
+     {
+      "op": "=",
+      "at": "決定一"
+     },
+     {
+      "text": "罰金",
+      "icon": "Receipt",
+      "color": "coral",
+      "at": "決定一",
+      "hot": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c1c",
+   "ch": "finland",
+   "text": "在芬蘭，一天的金額，大約是每月的淨收入，先扣掉 255 歐元的基本生活費，再除以 60。有扶養家人可以再少一點，最低 6 歐元，而且沒有上限。",
+   "scene": {
+    "type": "formula",
+    "title": "芬蘭：一天值多少錢？",
+    "terms": [
+     {
+      "text": "( 月淨收入",
+      "sub": "稅後",
+      "icon": "Money",
+      "color": "blue",
+      "at": "每月"
+     },
+     {
+      "op": "−",
+      "at": "先扣掉"
+     },
+     {
+      "text": "255 歐元 )",
+      "sub": "基本生活費",
+      "icon": "House",
+      "color": "yellow",
+      "at": "255"
+     },
+     {
+      "op": "÷",
+      "at": "再除以"
+     },
+     {
+      "text": "60",
+      "sub": "約日收入的一半",
+      "icon": "CalendarBlank",
+      "color": "green",
+      "at": "再除以"
+     }
+    ],
+    "after": {
+     "text": "最低 6 歐元・沒有上限",
+     "at": "最低"
+    },
+    "src": "芬蘭司法部 oikeus.fi；刑法第 2a 章"
+   }
+  },
+  {
+   "id": "c1d",
+   "ch": "finland",
+   "text": "所以在芬蘭，罰單上的金額常常讓外國人嚇一跳。2002 年，Nokia 的高階主管 Vanjoki，騎機車在限速 50 的路段騎到 75，被罰了 11 萬 6 千歐元。",
+   "scene": {
+    "type": "ticket",
+    "title": "芬蘭・超速罰單",
+    "who": "Nokia 高階主管 Anssi Vanjoki",
+    "icon": "Motorcycle",
+    "rows": [
+     {
+      "k": "限速",
+      "v": "50 km/h"
+     },
+     {
+      "k": "實際",
+      "v": "75 km/h",
+      "hot": true
+     }
+    ],
+    "amount": 116000,
+    "currency": "€",
+    "at": "被罰了",
+    "stamp": "2002 年",
+    "stampAt": "被罰了",
+    "src": "The Irish Times（2002/1）"
+   }
+  },
+  {
+   "id": "c1e",
+   "ch": "finland",
+   "text": "開頭那位富商 Wiklöf 更是常客：2013 年被罰 9 萬 5 千歐元，2018 年 6 萬 3 千，2023 年 12 萬 1 千，十年下來，光超速就罰了將近 28 萬歐元。",
+   "scene": {
+    "type": "stats",
+    "items": [
+     {
+      "big": "€95,000",
+      "label": "2013 年",
+      "color": "blue",
+      "at": "9 萬"
+     },
+     {
+      "big": "€63,000",
+      "label": "2018 年",
+      "color": "purple",
+      "at": "6 萬"
+     },
+     {
+      "big": "€121,000",
+      "label": "2023 年",
+      "color": "coral",
+      "at": "12 萬"
+     }
+    ],
+    "src": "Yahoo News、Nya Åland（2023/6）"
+   }
+  },
+  {
+   "id": "c1f",
+   "ch": "finland",
+   "text": "但芬蘭也不是每張罰單都看收入。超速 20 公里以內，是固定金額的違規罰款；超過 20 公里，才進入日額罰金。所以有時候多開 1 公里，罰金就可能從一兩百歐元，跳到好幾萬。",
+   "scene": {
+    "type": "flow",
+    "title": "芬蘭超速：20 公里是分水嶺",
+    "steps": [
+     {
+      "text": "超速 20 以內",
+      "icon": "Receipt",
+      "at": "超速 20"
+     },
+     {
+      "text": "固定罰款",
+      "icon": "Tag",
+      "at": "是固定"
+     },
+     {
+      "text": "超過 20：看收入",
+      "icon": "TrendUp",
+      "at": "超過 20",
+      "hot": true
+     }
+    ],
+    "after": {
+     "text": "多 1 公里，罰金可能差上百倍",
+     "at": "多開"
+    },
+    "src": "Wikipedia: Day-fine；芬蘭道路交通法"
+   }
+  },
+  {
+   "id": "c1g",
+   "ch": "finland",
+   "text": "芬蘭的想法很直接：罰金要讓每個人都一樣「痛」，而不是一樣「貴」。",
+   "scene": {
+    "type": "takeaway",
+    "icon": "Lightbulb",
+    "color": "blue",
+    "text": "芬蘭的想法",
+    "big": "一樣痛，而不是一樣貴"
+   }
+  },
+  {
+   "id": "c2a",
+   "ch": "why",
+   "chapterCard": true,
+   "text": "支持這種做法的人，第一個理由是公平。固定罰金看起來人人平等，但同一個數字，落在不同人身上，重量完全不同。",
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "形式平等",
+     "sub": "每個人罰一樣的金額",
+     "color": "muted",
+     "icon": "Equals"
+    },
+    "right": {
+     "title": "實質平等",
+     "sub": "每個人感受一樣的痛",
+     "color": "green",
+     "icon": "Scales"
+    },
+    "rightAt": "但同一個",
+    "winner": "right",
+    "winAt": "重量"
+   }
+  },
+  {
+   "id": "c2b",
+   "ch": "why",
+   "text": "第二個理由是嚇阻。如果罰金對有錢人只是零錢，罰單就變成一種收費：付得起，就可以照樣違規。",
+   "scene": {
+    "type": "flow",
+    "title": "罰金太輕會發生什麼事？",
+    "steps": [
+     {
+      "text": "違規",
+      "icon": "Car",
+      "at": "第二個"
+     },
+     {
+      "text": "罰一筆小錢",
+      "icon": "Coins",
+      "at": "零錢"
+     },
+     {
+      "text": "當成收費，繼續違規",
+      "icon": "Repeat",
+      "at": "收費",
+      "hot": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c2c",
+   "ch": "why",
+   "text": "那真的有效嗎？經濟學家 Martti Kaila 用芬蘭「超速 20 公里」這條分界線做研究：剛好跨過線的駕駛，罰金平均多了大約 200 歐元，之後半年再犯的比例，少了大約 15%。",
+   "scene": {
+    "type": "paper",
+    "journal": "The Review of Economic Studies",
+    "year": "2026",
+    "title": "How Do People React to Income-Based Fines? Evidence from Speeding Tickets Discontinuities",
+    "authors": "Martti Kaila",
+    "hlAt": "分界線",
+    "sticker": "多罰 200 歐元 → 再犯 −15%",
+    "stickerColor": "green",
+    "stickerAt": "之後半年",
+    "src": "Kaila (2026), Review of Economic Studies"
+   }
+  },
+  {
+   "id": "c2d",
+   "ch": "why",
+   "text": "而且效果主要來自高收入的人，也就是原本最不怕罰的那群。研究也估算，如果改用固定金額達到同樣的嚇阻效果，收入最低的四分之一，罰金的漲幅要多出大約 300%。",
+   "scene": {
+    "type": "bignum",
+    "kicker": "改成固定罰金的代價",
+    "kickerIcon": "Warning",
+    "kickerColor": "coral",
+    "value": 300,
+    "unit": "%",
+    "label": "收入最低 25% 的人，要多承受的罰金漲幅",
+    "color": "coral",
+    "at": "研究也估算",
+    "src": "Kaila (2026), Review of Economic Studies"
+   }
+  },
+  {
+   "id": "c2e",
+   "ch": "why",
+   "text": "第三個理由，是避免罰金把窮人壓垮。美國司法部 2015 年調查密蘇里州弗格森市，發現一位女性只是 2007 年違規停車一次，罰款 151 美元；因為付不出來、又錯過出庭，罰單越滾越多。",
+   "scene": {
+    "type": "timeline",
+    "title": "弗格森：一張停車罰單",
+    "icon": "Warning",
+    "events": [
+     {
+      "date": "2007",
+      "text": "違規停車一次，罰 151 美元",
+      "at": "違規停車"
+     },
+     {
+      "date": "2007–10",
+      "text": "7 次未出庭，每次再開罰",
+      "at": "錯過出庭"
+     },
+     {
+      "date": "被捕 2 次",
+      "text": "在看守所待了 6 天",
+      "at": "越滾",
+      "hot": true
+     }
+    ],
+    "src": "U.S. DOJ, Investigation of the Ferguson Police Department（2015）"
+   }
+  },
+  {
+   "id": "c2f",
+   "ch": "why",
+   "text": "她被逮捕兩次、關了六天，已經付了 550 美元，到 2014 年底還欠 541 美元。罰金對有錢人太輕、對窮人太重，其實是同一個問題的兩面。",
+   "scene": {
+    "type": "takeaway",
+    "icon": "ArrowsLeftRight",
+    "color": "green",
+    "text": "已付 $550・仍欠 $541",
+    "big": "對富人太輕，對窮人太重",
+    "sub": "同一個問題的兩面",
+    "subAt": "其實",
+    "src": "U.S. DOJ（2015）"
+   }
+  },
+  {
+   "id": "c3a",
+   "ch": "hard",
+   "chapterCard": true,
+   "text": "既然有這些好處，為什麼大多數國家還是用固定罰金？主要卡在三個難題：查收入很麻煩、收入不等於財富，還有社會能不能接受。",
+   "scene": {
+    "type": "roadmap",
+    "title": "三個難題",
+    "color": "coral",
+    "items": [
+     {
+      "text": "查收入很麻煩",
+      "icon": "MagnifyingGlass",
+      "at": "查收入"
+     },
+     {
+      "text": "收入不等於財富",
+      "icon": "Bank",
+      "at": "收入不等於"
+     },
+     {
+      "text": "社會能不能接受",
+      "icon": "UsersThree",
+      "at": "社會"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c3b",
+   "ch": "hard",
+   "text": "第一，行政成本。要按收入開罰，就得知道對方賺多少。芬蘭的稅務資料很完整，執法機關可以拿來核對；但很多國家的警察開單時，根本查不到，也不應該隨便查到。",
+   "scene": {
+    "type": "flow",
+    "title": "按收入開罰，要多做哪些事？",
+    "steps": [
+     {
+      "text": "開單",
+      "icon": "Receipt",
+      "at": "第一"
+     },
+     {
+      "text": "查稅務資料",
+      "icon": "Database",
+      "at": "稅務資料",
+      "hot": true
+     },
+     {
+      "text": "算出金額",
+      "icon": "Calculator",
+      "at": "核對"
+     }
+    ],
+    "after": {
+     "text": "需要完整、可查，又不侵犯隱私的資料",
+     "at": "也不應該"
+    },
+    "src": "芬蘭司法部 oikeus.fi；Minilex"
+   }
+  },
+  {
+   "id": "c3c",
+   "ch": "hard",
+   "text": "這也是為什麼，就算在芬蘭，大量的小違規還是用固定罰款。路邊開單、照相寄單，要的是快、便宜、不用審。",
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "固定罰款",
+     "sub": "小違規・快、便宜、大量",
+     "color": "blue",
+     "icon": "Lightning"
+    },
+    "right": {
+     "title": "日額罰金",
+     "sub": "較重違規・要查收入",
+     "color": "purple",
+     "icon": "MagnifyingGlass"
+    },
+    "rightAt": "路邊",
+    "mid": "＋"
+   }
+  },
+  {
+   "id": "c3d",
+   "ch": "hard",
+   "text": "第二，收入不等於財富。日額罰金主要看所得，但很多富人的錢放在股票和房地產裡，帳面上的月收入不一定高；反過來，剛退休的人可能存款很多，每月收入卻很少。",
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "高薪上班族",
+     "sub": "月收入高・資產普通",
+     "color": "blue",
+     "icon": "Briefcase"
+    },
+    "right": {
+     "title": "資產大戶",
+     "sub": "月收入低・資產很多",
+     "color": "yellow",
+     "icon": "Buildings"
+    },
+    "rightAt": "反過來",
+    "mid": "≠"
+   }
+  },
+  {
+   "id": "c3e",
+   "ch": "hard",
+   "text": "瑞士就把財富也算進去。2010 年，聖加侖州一位開法拉利的累犯，在村莊裡開到限速的將近兩倍，法院估計他身家超過 2000 萬美元，判了大約 29 萬美元的罰金。",
+   "scene": {
+    "type": "ticket",
+    "title": "瑞士・聖加侖州",
+    "who": "法拉利駕駛（累犯）",
+    "icon": "Car",
+    "rows": [
+     {
+      "k": "限速",
+      "v": "≈ 50 km/h"
+     },
+     {
+      "k": "實際",
+      "v": "≈ 2 倍",
+      "hot": true
+     },
+     {
+      "k": "估計身家",
+      "v": "2,000 萬美元+"
+     }
+    ],
+    "amount": 290000,
+    "currency": "$",
+    "at": "29 萬",
+    "stamp": "財富也算進去",
+    "stampAt": "29 萬",
+    "src": "NBC News、CBS News（2010/1）"
+   }
+  },
+  {
+   "id": "c3f",
+   "ch": "hard",
+   "text": "第三，社會接受度。英國在 1992 年 10 月推出按收入計算的「單位罰金」，結果沒多久，報紙上就出現各種離譜的案例，例如亂丟垃圾被重罰；不到一年，政府就宣布廢除。",
+   "scene": {
+    "type": "timeline",
+    "title": "英國單位罰金：只活了 7 個月",
+    "icon": "Newspaper",
+    "events": [
+     {
+      "date": "1992/10",
+      "text": "單位罰金上路",
+      "at": "推出"
+     },
+     {
+      "date": "1993",
+      "text": "離譜案例登上報紙",
+      "at": "報紙"
+     },
+     {
+      "date": "1993/5",
+      "text": "政府宣布廢除",
+      "at": "不到一年",
+      "hot": true
+     }
+    ],
+    "src": "英國國會 Hansard（1993/5、1993/6）"
+   }
+  },
+  {
+   "id": "c3g",
+   "ch": "hard",
+   "text": "有些離譜案例，其實是被告沒填收入資料，被直接用最高級距計算，補資料後就降下來了。但新聞已經傳開，主管部長批評這套制度太機械、太複雜。",
+   "scene": {
+    "type": "quote",
+    "kicker": "英國國會辯論・1993",
+    "icon": "Bank",
+    "text": "這套制度太機械、太複雜，干預了法官的裁量",
+    "highlight": "太機械、太複雜",
+    "src": "Hansard HC Deb 29 June 1993"
+   }
+  },
+  {
+   "id": "c3h",
+   "ch": "hard",
+   "text": "美國也試過。1988 年，紐約史泰登島開始實驗日額罰金，之後亞利桑那、愛荷華、奧勒岡等地也試辦，但大多沒有延續下來。",
+   "scene": {
+    "type": "timeline",
+    "title": "美國的日額罰金實驗",
+    "icon": "Flask",
+    "events": [
+     {
+      "date": "1988",
+      "text": "紐約史泰登島實驗",
+      "at": "紐約"
+     },
+     {
+      "date": "1990s",
+      "text": "亞利桑那、愛荷華、奧勒岡試辦",
+      "at": "之後"
+     },
+     {
+      "date": "後來",
+      "text": "大多沒有延續",
+      "at": "大多",
+      "hot": true
+     }
+    ],
+    "src": "Vera Institute of Justice；BJA"
+   }
+  },
+  {
+   "id": "c3i",
+   "ch": "hard",
+   "text": "所以多數國家不是不知道固定罰金不公平，而是覺得「按收入算」的成本和爭議太高。",
+   "scene": {
+    "type": "takeaway",
+    "icon": "Scales",
+    "color": "coral",
+    "text": "不是沒想過，而是",
+    "big": "成本和爭議太高"
+   }
+  },
+  {
+   "id": "c4a",
+   "ch": "world",
+   "chapterCard": true,
+   "text": "把地圖攤開來看，日額罰金主要集中在歐洲：北歐、德國、奧地利、瑞士、法國、西班牙、葡萄牙，大約一半的歐洲國家，都有某種按日計算的罰金。",
+   "scene": {
+    "type": "europe",
+    "legend": "有日額罰金制度",
+    "groups": [
+     {
+      "color": "green",
+      "items": [
+       {
+        "id": "246",
+        "label": "芬蘭",
+        "ll": [
+         26,
+         63
+        ],
+        "at": "北歐"
+       },
+       {
+        "id": "752",
+        "label": "瑞典",
+        "ll": [
+         15.5,
+         62.5
+        ],
+        "at": "北歐"
+       },
+       {
+        "id": "208",
+        "label": "丹麥",
+        "ll": [
+         9.0,
+         56.0
+        ],
+        "at": "北歐"
+       },
+       {
+        "id": "233",
+        "label": "愛沙尼亞",
+        "ll": [
+         25.5,
+         58.7
+        ],
+        "at": "北歐"
+       },
+       {
+        "id": "276",
+        "label": "德國",
+        "ll": [
+         10.4,
+         51.2
+        ],
+        "at": "德國"
+       },
+       {
+        "id": "040",
+        "label": "奧地利",
+        "ll": [
+         15.8,
+         47.6
+        ],
+        "at": "奧地利"
+       },
+       {
+        "id": "756",
+        "label": "瑞士",
+        "ll": [
+         8.0,
+         46.3
+        ],
+        "at": "瑞士"
+       },
+       {
+        "id": "250",
+        "label": "法國",
+        "ll": [
+         1.0,
+         47.6
+        ],
+        "at": "法國"
+       },
+       {
+        "id": "724",
+        "label": "西班牙",
+        "ll": [
+         -2.5,
+         40.8
+        ],
+        "at": "西班牙"
+       },
+       {
+        "id": "620",
+        "label": "葡萄牙",
+        "ll": [
+         -9.5,
+         38.6
+        ],
+        "at": "葡萄牙"
+       }
+      ]
+     }
+    ],
+    "src": "Wikipedia: Day-fine；各國刑法"
+   }
+  },
+  {
+   "id": "c4b",
+   "ch": "world",
+   "text": "但要注意，在德國，這套主要用在刑法上的罰金。德國刑法規定，罰金是 5 到 360 個日額，每個日額 1 到 3 萬歐元，所以理論上最高可以罰到一千多萬歐元。一般的交通違規，則還是照固定的罰款表。",
+   "scene": {
+    "type": "stats",
+    "items": [
+     {
+      "big": "5–360",
+      "unit": "個日額",
+      "label": "看罪行輕重",
+      "color": "blue",
+      "at": "5 到"
+     },
+     {
+      "big": "1–30,000",
+      "unit": "€",
+      "label": "每個日額，看收入",
+      "color": "green",
+      "at": "每個日額"
+     },
+     {
+      "big": "1,080 萬",
+      "unit": "€",
+      "label": "理論上的最高罰金",
+      "color": "coral",
+      "at": "理論上"
+     }
+    ],
+    "src": "德國刑法 § 40 StGB"
+   }
+  },
+  {
+   "id": "c4c",
+   "ch": "world",
+   "text": "英國後來也沒有完全回到一律同價。今天英格蘭和威爾斯的超速罰金，是用每週收入的百分比來算：輕的 50%，中的 100%，重的 150%，但一般道路最高 1000 英鎊，高速公路 2500 英鎊。",
+   "scene": {
+    "type": "bars",
+    "title": "英格蘭與威爾斯：超速罰金＝週收入的幾 %",
+    "max": 150,
+    "at": "輕的",
+    "items": [
+     {
+      "label": "輕微",
+      "value": 50,
+      "display": "50%",
+      "color": "green",
+      "at": "輕的"
+     },
+     {
+      "label": "中度",
+      "value": 100,
+      "display": "100%",
+      "color": "yellow",
+      "at": "中的"
+     },
+     {
+      "label": "嚴重",
+      "value": 150,
+      "display": "150%",
+      "color": "coral",
+      "at": "重的"
+     }
+    ],
+    "src": "Sentencing Council, Speeding (Revised 2017)"
+   }
+  },
+  {
+   "id": "c4d",
+   "ch": "world",
+   "text": "美國則出現新的折衷：舊金山 2025 年上路的測速照相，罰款 50 到 500 美元，但低收入戶可以減免一半，最多減八成。",
+   "scene": {
+    "type": "stats",
+    "items": [
+     {
+      "big": "$50–500",
+      "label": "舊金山測速照相罰款",
+      "color": "blue",
+      "at": "罰款"
+     },
+     {
+      "big": "−50%",
+      "label": "收入在貧窮線 2 倍以下",
+      "color": "green",
+      "at": "一半"
+     },
+     {
+      "big": "−80%",
+      "label": "更低收入或領社會救助",
+      "color": "coral",
+      "at": "八成"
+     }
+    ],
+    "src": "California AB 645；Axios（2025/8）"
+   }
+  },
+  {
+   "id": "c4e",
+   "ch": "world",
+   "text": "所以真正的光譜大概是這樣：一端是固定罰金，中間是「法官要考慮資力」或低收入減免，另一端才是芬蘭這種公式化的日額罰金。",
+   "scene": {
+    "type": "flow",
+    "title": "罰金的光譜",
+    "plain": true,
+    "steps": [
+     {
+      "text": "固定罰金",
+      "icon": "Tag",
+      "at": "一端"
+     },
+     {
+      "text": "考慮資力、低收入減免",
+      "icon": "HandHeart",
+      "at": "中間"
+     },
+     {
+      "text": "公式化日額罰金",
+      "icon": "Calculator",
+      "at": "另一端",
+      "hot": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c5a",
+   "ch": "taiwan",
+   "chapterCard": true,
+   "text": "那台灣呢？其實台灣的法律，並不是完全不看財力。",
+   "scene": {
+    "type": "map",
+    "focus": "158",
+    "focusCard": [
+     "台灣的罰金",
+     "其實也看財力？"
+    ]
+   }
+  },
+  {
+   "id": "c5b",
+   "ch": "taiwan",
+   "text": "刑法第 58 條規定，法官科罰金的時候，應該審酌犯罪行為人的資力；行政罰法第 18 條也說，裁處罰鍰時，可以考量受處罰者的資力。",
+   "scene": {
+    "type": "quote",
+    "kicker": "刑法第 58 條",
+    "icon": "Scroll",
+    "text": "科罰金時……並應審酌犯罪行為人之資力",
+    "highlight": "資力",
+    "src": "刑法 §58；行政罰法 §18"
+   }
+  },
+  {
+   "id": "c5c",
+   "ch": "taiwan",
+   "text": "但這些考量，只能在法律定好的範圍內調整。像交通罰單，有統一的裁罰基準，同一種違規、同一種車，金額基本上是固定的，不會因為你是富豪就多罰。",
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "刑事罰金",
+     "sub": "法官在法定範圍內考量資力",
+     "color": "purple",
+     "icon": "Gavel"
+    },
+    "right": {
+     "title": "交通罰單",
+     "sub": "統一裁罰基準・金額固定",
+     "color": "blue",
+     "icon": "TrafficSign"
+    },
+    "rightAt": "像交通",
+    "mid": "vs"
+   }
+  },
+  {
+   "id": "c5d",
+   "ch": "taiwan",
+   "text": "如果台灣想學芬蘭，至少要先回答三個問題：開單的人能不能查到收入？要看收入，還是看財產？還有，大家能不能接受同一個違規，罰金差到一百倍？",
+   "scene": {
+    "type": "flow",
+    "title": "台灣要學芬蘭，先回答三題",
+    "plain": true,
+    "steps": [
+     {
+      "text": "查得到收入嗎？",
+      "icon": "Database",
+      "at": "開單"
+     },
+     {
+      "text": "看收入還是財產？",
+      "icon": "Bank",
+      "at": "要看"
+     },
+     {
+      "text": "能接受差一百倍？",
+      "icon": "UsersThree",
+      "at": "還有",
+      "hot": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c5e",
+   "ch": "taiwan",
+   "text": "就連芬蘭自己也還在調整。芬蘭政府今年提案，要把最低日額從 6 歐元提高到 10 歐元，預計 2027 年起適用，這是二十多年來第一次調整。",
+   "scene": {
+    "type": "bignum",
+    "kicker": "芬蘭政府提案（HE 262/2026）",
+    "kickerIcon": "FileText",
+    "kickerColor": "blue",
+    "prefix": "€6 →",
+    "value": 10,
+    "unit": "€",
+    "label": "最低日額，預計 2027 年起適用",
+    "color": "blue",
+    "at": "10 歐元",
+    "src": "芬蘭政府提案 HE 262/2026；Yle"
+   }
+  },
+  {
+   "id": "e1",
+   "ch": "end",
+   "text": "所以，為什麼大多數的法律，罰金不看收入？不是因為沒人想過，而是要公平地看收入，需要完整的資料、清楚的規則，還有社會對「同罪不同價」的接受度。",
+   "scene": {
+    "type": "roadmap",
+    "title": "按收入罰，需要三樣東西",
+    "color": "purple",
+    "items": [
+     {
+      "text": "完整的資料",
+      "icon": "Database",
+      "at": "完整的資料"
+     },
+     {
+      "text": "清楚的規則",
+      "icon": "ListChecks",
+      "at": "清楚的規則"
+     },
+     {
+      "text": "社會接受「同罪不同價」",
+      "icon": "UsersThree",
+      "at": "社會"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "ch": "end",
+   "text": "固定罰金押的是：簡單、透明、好執行。日額罰金押的是：每個人感受到的懲罰，應該差不多重。",
+   "scene": {
+    "type": "scaleBeam",
+    "left": {
+     "title": "一樣貴",
+     "color": "blue",
+     "caption": "固定罰金：簡單、透明、好執行；但對窮人重、對富人輕"
+    },
+    "right": {
+     "title": "一樣痛",
+     "color": "green",
+     "caption": "日額罰金：懲罰感受接近；但要查收入、爭議多"
+    },
+    "rightAt": "日額罰金"
+   }
+  },
+  {
+   "id": "e3",
+   "ch": "end",
+   "text": "你覺得呢？台灣的罰單，應該按收入計算，還是維持一樣的金額？留言告訴我。影片用到的研究和資料，我都整理在說明欄。",
+   "scene": {
+    "type": "endcard",
+    "question": "台灣的罰單應該按收入算嗎？",
+    "options": [
+     {
+      "text": "按收入計算",
+      "icon": "TrendUp",
+      "color": "green"
+     },
+     {
+      "text": "維持固定金額",
+      "icon": "Equals",
+      "color": "blue"
+     }
+    ]
+   }
+  }
+ ]
+}
