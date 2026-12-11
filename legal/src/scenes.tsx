@@ -217,7 +217,7 @@ export const Timeline: React.FC<SP> = ({sc, k}) => {
         const s = useAppear(at);
         const c = e.hot ? C.coral : C.blue;
         return (
-          <div key={i} style={{position: 'absolute', left: x - 220, top: 300, width: 440, textAlign: 'center', opacity: Math.min(1, s * 1.5)}}>
+          <div key={i} style={{position: 'absolute', left: x - Math.min(220, W / n / 2 - 12), top: 300, width: Math.min(440, W / n - 24), textAlign: 'center', opacity: Math.min(1, s * 1.5)}}>
             <Big size={72} color={c} style={{transform: `translateY(${(1 - s) * 40}px)`}}>{e.date}</Big>
             <div style={{width: 46, height: 46, borderRadius: 23, background: c, border: `8px solid ${C.white}`, boxShadow: `0 0 0 5px ${C.ink}`, margin: '46px auto 0', transform: `scale(${s})`}} />
             <Card style={{marginTop: 50, padding: '22px 26px', transform: `translateY(${(1 - s) * 60}px)`}} color={e.hot ? 'coral' : 'ink'}>
@@ -252,7 +252,7 @@ export const Paper: React.FC<SP> = ({sc, k, dur}) => {
           </div>
         </div>
       </AbsoluteFill>
-      <div style={{position: 'absolute', left: 70, top: 160}}><Pop at={0.3} from="left"><Chip color="ink" icon="FileText" light size={34}>論文・{sc.year}</Chip></Pop></div>
+      <div style={{position: 'absolute', left: 70, top: 160}}><Pop at={0.3} from="left"><Chip color="ink" icon="FileText" light size={34}>{sc.chip || '論文'}・{sc.year}</Chip></Pop></div>
       <div style={{position: 'absolute', right: 120, bottom: 190}}>
         <Pop at={k(sc.stickerAt, 3)} from="scale">
           <div style={{transform: 'rotate(5deg)', background: col(sc.stickerColor), color: sc.stickerColor === 'yellow' ? C.ink : C.white, fontFamily: FT, fontSize: 56, padding: '24px 40px', borderRadius: 24, border: `5px solid ${C.ink}`, boxShadow: `8px 8px 0 ${C.ink}`}}>{sc.sticker}</div>

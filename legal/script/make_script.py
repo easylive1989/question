@@ -23,13 +23,13 @@ seg("c1a","origin","先說名字。大陸法系的「大陸」，指的是歐洲
  {"type":"vs","left":{"title":"大陸法系","sub":"又叫歐陸法系・法國、德國","color":"green","icon":"Bank"},
   "right":{"title":"海洋法系","sub":"又叫英美法系・英國出發","color":"coral","icon":"Boat"},"rightAt":"海洋法系則是","mid":"名字"},card=True)
 seg("c1b","origin","大陸法系的源頭是古羅馬。西元六世紀，東羅馬皇帝查士丁尼，下令把幾百年來的羅馬法整理成一套大全，後來被稱為《民法大全》。",
- {"type":"paper","journal":"東羅馬帝國・君士坦丁堡","year":"529–534","title":"Corpus Juris Civilis《民法大全》","authors":"查士丁尼一世 下令編纂","hlAt":"整理成","sticker":"大陸法系的源頭","stickerColor":"green","stickerAt":"民法大全","src":"Britannica：Justinian's Code"})
+ {"type":"paper","journal":"東羅馬帝國・君士坦丁堡","year":"529–534","title":"Corpus Juris Civilis《民法大全》","authors":"查士丁尼一世 下令編纂","hlAt":"整理成","chip":"法典","sticker":"大陸法系的源頭","stickerColor":"green","stickerAt":"民法大全","src":"Britannica：Justinian's Code"})
 seg("c1c","origin","中世紀時，義大利的波隆那大學重新研究這套羅馬法。到了 1804 年，拿破崙頒布《法國民法典》；1900 年，《德國民法典》施行。這兩部法典，後來被世界各國大量模仿。",
  {"type":"timeline","title":"從羅馬法到現代法典","icon":"Scroll","events":[
-   {"date":"6 世紀","text":"查士丁尼《民法大全》","at":"這套羅馬法"},
-   {"date":"11 世紀末","text":"波隆那大學重新研究","at":"波隆那"},
+   {"date":"6 世紀","text":"《民法大全》","at":"這套羅馬法"},
+   {"date":"11 世紀末","text":"波隆那大學","at":"波隆那"},
    {"date":"1804","text":"《法國民法典》","at":"1804 年","hot":True},
-   {"date":"1900","text":"《德國民法典》施行","at":"1900 年","hot":True}],"src":"Britannica：Civil law；Napoleonic Code；BGB"})
+   {"date":"1900","text":"《德國民法典》","at":"1900 年","hot":True}],"src":"Britannica：Civil law；Napoleonic Code；BGB"})
 seg("c1d","origin","海洋法系的故事完全不同。1066 年，諾曼人征服英格蘭。一百年後，國王亨利二世派法官到全國各地巡迴審判，把案件從地方貴族手上，收回到國王的法院。",
  {"type":"timeline","title":"英國：國王的法院","icon":"Crown","events":[
    {"date":"1066","text":"諾曼人征服英格蘭","at":"1066 年"},
@@ -50,7 +50,7 @@ seg("c2a","source","兩者最根本的差別，是法律寫在哪裡。大陸法
  {"type":"flow","title":"大陸法系：先有條文","steps":[
    {"text":"立法機關","icon":"Bank","at":"立法機關"},{"text":"寫成法典","icon":"BookOpenText","at":"寫成條文"},
    {"text":"法官套用","icon":"Gavel","at":"法官的工作","hot":True}]},card=True)
-seg("c2b","source","例如在台灣，你因為別人的過失受傷、要求賠償，法官會先翻到民法第 184 條：「因故意或過失，不法侵害他人之權利者，負損害賠償責任。」",
+seg("c2b","source","例如在台灣，你因為別人的過失受傷、要求賠償，法官會先翻到民法第 184 條：因故意或過失，不法侵害他人之權利者，負損害賠償責任。",
  {"type":"quote","kicker":"民法第 184 條第 1 項","icon":"BookOpenText","text":"因故意或過失，不法侵害他人之權利者，負損害賠償責任。","highlight":"負損害賠償責任","src":"全國法規資料庫：民法"})
 seg("c2c","source","海洋法系就不一樣了。很多重要的規則，不是議會寫出來的，而是法官在一個又一個案子裡，判出來的。",
  {"type":"flow","title":"海洋法系：規則從案子裡長出來","steps":[
@@ -61,7 +61,7 @@ seg("c2d","source","最有名的例子是一瓶薑汁汽水。1928 年，蘇格�
    {"text":"朋友請喝汽水","icon":"Storefront","at":"朋友請"},{"text":"不透明的瓶子","icon":"BeerBottle","at":"倒到最後"},
    {"text":"倒出蝸牛","icon":"Bug","at":"竟然","hot":True}],"src":"Wikipedia：Donoghue v Stevenson"})
 seg("c2e","source","麻煩的是，汽水不是她買的，她跟廠商之間沒有契約。1932 年，英國上議院以 3 比 2 判她可以向製造商求償。法官提出「鄰人原則」：你要合理注意，不要傷害你可以預見會受影響的人。",
- {"type":"paper","journal":"英國上議院 House of Lords","year":"1932","title":"Donoghue v Stevenson","authors":"Lord Atkin：鄰人原則","hlAt":"鄰人原則","sticker":"3 : 2 勝訴","stickerColor":"coral","stickerAt":"3 比 2","src":"[1932] UKHL 100"})
+ {"type":"paper","journal":"英國上議院 House of Lords","year":"1932","title":"Donoghue v Stevenson","authors":"Lord Atkin：鄰人原則","hlAt":"鄰人原則","chip":"判決","sticker":"3 : 2 勝訴","stickerColor":"coral","stickerAt":"3 比 2","src":"[1932] UKHL 100"})
 seg("c2f","source","這個判決，從此成為英語世界過失責任的基礎。後來的法官遇到類似的案子，都要依照這個判決來判，這就叫「遵循先例」。",
  {"type":"takeaway","icon":"Stack","color":"coral","text":"後來的法官要照著判","big":"遵循先例","sub":"stare decisis","subAt":"這就叫"})
 seg("c2g","source","所以，大陸法系的律師上法庭，最常引用的是條文；海洋法系的律師，最常引用的，是過去的判決。",
