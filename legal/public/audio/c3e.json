@@ -1,0 +1,191 @@
+{
+ "say": "兩種設計背後的想法不同。大陸法系相信，事先寫清楚的條文，能讓人預先知道規則；海洋法系相信，一案一案累積的經驗，比較能應付條文想不到的情況。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3875,
+   "text": "兩種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.35,
+   "text": "設計"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8875,
+   "d": 0.4875,
+   "text": "背後的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3875,
+   "d": 0.4375,
+   "text": "想法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.8625,
+   "d": 0.4,
+   "text": "不同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.15,
+   "d": 0.35,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5,
+   "d": 0.3,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8625,
+   "d": 0.4875,
+   "text": "相信"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6375,
+   "d": 0.3625,
+   "text": "事先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0375,
+   "d": 0.15,
+   "text": "寫"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2125,
+   "d": 0.4875,
+   "text": "清楚的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7375,
+   "d": 0.475,
+   "text": "條文"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5625,
+   "d": 0.15,
+   "text": "能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.725,
+   "d": 0.1625,
+   "text": "讓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8875,
+   "d": 0.1,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.0125,
+   "d": 0.3125,
+   "text": "預先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3875,
+   "d": 0.2875,
+   "text": "知道"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7375,
+   "d": 0.5125,
+   "text": "規則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5875,
+   "d": 0.3,
+   "text": "海洋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.925,
+   "d": 0.275,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.275,
+   "d": 0.5,
+   "text": "相信"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.075,
+   "d": 0.2875,
+   "text": "一案"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.375,
+   "d": 0.2875,
+   "text": "一案"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6625,
+   "d": 0.4375,
+   "text": "累積的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.125,
+   "d": 0.4875,
+   "text": "經驗"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9125,
+   "d": 0.3125,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.2375,
+   "d": 0.1125,
+   "text": "能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.4,
+   "d": 0.2875,
+   "text": "應付"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.725,
+   "d": 0.3,
+   "text": "條文"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.075,
+   "d": 0.575,
+   "text": "想不到的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.65,
+   "d": 0.5625,
+   "text": "情況"
+  }
+ ]
+}

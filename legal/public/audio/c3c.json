@@ -1,0 +1,245 @@
+{
+ "say": "另一個明顯的差別是陪審團。在美國，許多刑事案件是由12位一般民眾組成陪審團，決定被告有沒有罪。它的源頭，可以追到亨利二世時代，由地方上12個人宣誓作證的制度。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.175,
+   "text": "另"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.2875,
+   "d": 0.275,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5625,
+   "d": 0.5,
+   "text": "明顯的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0875,
+   "d": 0.4,
+   "text": "差別"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5,
+   "d": 0.175,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7125,
+   "d": 0.725,
+   "text": "陪審團"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.35,
+   "d": 0.2,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5625,
+   "d": 0.525,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3125,
+   "d": 0.375,
+   "text": "許多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7125,
+   "d": 0.35,
+   "text": "刑事"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0875,
+   "d": 0.4,
+   "text": "案件"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.55,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7,
+   "d": 0.1875,
+   "text": "由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.9125,
+   "d": 0.5375,
+   "text": "12位"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4625,
+   "d": 0.325,
+   "text": "一般"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7875,
+   "d": 0.3625,
+   "text": "民眾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2375,
+   "d": 0.3125,
+   "text": "組成"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.575,
+   "d": 0.7375,
+   "text": "陪審團"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.65,
+   "d": 0.3125,
+   "text": "決定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9875,
+   "d": 0.325,
+   "text": "被告"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.325,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.4625,
+   "d": 0.175,
+   "text": "沒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.675,
+   "d": 0.45,
+   "text": "有罪"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0875,
+   "d": 0.3,
+   "text": "它的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.4,
+   "d": 0.5625,
+   "text": "源頭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.2625,
+   "d": 0.175,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.5125,
+   "d": 0.2875,
+   "text": "追到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.825,
+   "d": 0.3625,
+   "text": "亨利"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.2,
+   "d": 0.2125,
+   "text": "二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4375,
+   "d": 0.125,
+   "text": "世"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.5875,
+   "d": 0.1875,
+   "text": "時"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.775,
+   "d": 0.3375,
+   "text": "代"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.425,
+   "d": 0.1375,
+   "text": "由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.6125,
+   "d": 0.3125,
+   "text": "地方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.95,
+   "d": 0.1625,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.15,
+   "d": 0.525,
+   "text": "12個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.675,
+   "d": 0.1375,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.8375,
+   "d": 0.3875,
+   "text": "宣誓"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.2375,
+   "d": 0.4625,
+   "text": "作證的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.75,
+   "d": 0.475,
+   "text": "制度"
+  }
+ ]
+}

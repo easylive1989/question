@@ -1,0 +1,227 @@
+{
+ "say": "法官的來歷也不一樣。在大陸法系，法官多半是年輕時考試進入的職業法官；在英美，法官通常是從執業多年的律師中挑選，美國很多州甚至由選民投票選出法官。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.5125,
+   "text": "法官的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.625,
+   "d": 0.425,
+   "text": "來歷"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0625,
+   "d": 0.175,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3,
+   "d": 0.55,
+   "text": "不一樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7375,
+   "d": 0.175,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.925,
+   "d": 0.3125,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.25,
+   "d": 0.575,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.025,
+   "d": 0.35,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4125,
+   "d": 0.2875,
+   "text": "多半"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.725,
+   "d": 0.1625,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9,
+   "d": 0.3375,
+   "text": "年輕"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3,
+   "d": 0.1625,
+   "text": "時"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.525,
+   "d": 0.325,
+   "text": "考試"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8625,
+   "d": 0.5,
+   "text": "進入的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4125,
+   "d": 0.3125,
+   "text": "職業"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7375,
+   "d": 0.5,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5875,
+   "d": 0.15,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7375,
+   "d": 0.4875,
+   "text": "英美"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.475,
+   "d": 0.3625,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8625,
+   "d": 0.425,
+   "text": "通常"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.325,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5125,
+   "d": 0.2125,
+   "text": "從"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.775,
+   "d": 0.3125,
+   "text": "執業"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.1125,
+   "d": 0.15,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2875,
+   "d": 0.3,
+   "text": "年的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6,
+   "d": 0.3,
+   "text": "律師"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9375,
+   "d": 0.1625,
+   "text": "中"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.15,
+   "d": 0.5125,
+   "text": "挑選"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9,
+   "d": 0.325,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.275,
+   "d": 0.1125,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.45,
+   "d": 0.3125,
+   "text": "多州"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.7875,
+   "d": 0.375,
+   "text": "甚至"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.1875,
+   "d": 0.2,
+   "text": "由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.4,
+   "d": 0.35,
+   "text": "選民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.8,
+   "d": 0.3875,
+   "text": "投票"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.2,
+   "d": 0.3625,
+   "text": "選出"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.575,
+   "d": 0.45,
+   "text": "法官"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "say": "不過到了今天，兩大法系的界線已經沒那麼清楚。英國和美國的國會，同樣制定了大量成文法，像美國的稅法和證券法，條文多到好幾千頁。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.2875,
+   "text": "不過"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4125,
+   "d": 0.1625,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5875,
+   "d": 0.075,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7125,
+   "d": 0.5125,
+   "text": "今天"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5375,
+   "d": 0.175,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.75,
+   "d": 0.175,
+   "text": "大"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.925,
+   "d": 0.175,
+   "text": "法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1,
+   "d": 0.275,
+   "text": "系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4125,
+   "d": 0.4,
+   "text": "界線"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.85,
+   "d": 0.275,
+   "text": "已經"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1625,
+   "d": 0.1375,
+   "text": "沒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.35,
+   "d": 0.225,
+   "text": "那麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5875,
+   "d": 0.575,
+   "text": "清楚"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.05,
+   "d": 0.3375,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4375,
+   "d": 0.3375,
+   "text": "和美"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8125,
+   "d": 0.25,
+   "text": "國的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.125,
+   "d": 0.4875,
+   "text": "國會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.925,
+   "d": 0.2875,
+   "text": "同樣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.275,
+   "d": 0.25,
+   "text": "制定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.575,
+   "d": 0.125,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7375,
+   "d": 0.3,
+   "text": "大量"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.075,
+   "d": 0.15,
+   "text": "成"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2375,
+   "d": 0.525,
+   "text": "文法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0625,
+   "d": 0.1875,
+   "text": "像"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.25,
+   "d": 0.4375,
+   "text": "美國的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7,
+   "d": 0.45,
+   "text": "稅法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.1625,
+   "d": 0.1625,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.375,
+   "d": 0.675,
+   "text": "證券法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.3125,
+   "d": 0.2625,
+   "text": "條文"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.625,
+   "d": 0.125,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.75,
+   "d": 0.15,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.925,
+   "d": 0.275,
+   "text": "好幾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.275,
+   "d": 0.175,
+   "text": "千"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.525,
+   "d": 0.25,
+   "text": "頁"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "say": "巡迴法官把各地的判決帶回來、互相參考，慢慢累積出一套全國通用的規則。這就是英文common law的由來：共同的法律。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4375,
+   "text": "巡迴"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.55,
+   "d": 0.4,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9625,
+   "d": 0.2,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2125,
+   "d": 0.35,
+   "text": "各地的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.625,
+   "d": 0.3125,
+   "text": "判決"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.95,
+   "d": 0.375,
+   "text": "帶回"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3375,
+   "d": 0.2875,
+   "text": "來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9125,
+   "d": 0.3375,
+   "text": "互相"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.275,
+   "d": 0.525,
+   "text": "參考"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1,
+   "d": 0.3625,
+   "text": "慢慢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4625,
+   "d": 0.2875,
+   "text": "累積"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8,
+   "d": 0.2125,
+   "text": "出"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0375,
+   "d": 0.3,
+   "text": "一套"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.375,
+   "d": 0.35,
+   "text": "全國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.75,
+   "d": 0.425,
+   "text": "通用的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2375,
+   "d": 0.5125,
+   "text": "規則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6875,
+   "d": 0.325,
+   "text": "這就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0375,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.175,
+   "d": 0.325,
+   "text": "英文"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.575,
+   "d": 0.3,
+   "text": "common"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.925,
+   "d": 0.1375,
+   "text": "law"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0875,
+   "d": 0.1,
+   "text": "的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2,
+   "d": 0.5,
+   "text": "由來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9875,
+   "d": 0.4375,
+   "text": "共同的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4375,
+   "d": 0.5,
+   "text": "法律"
+  }
+ ]
+}

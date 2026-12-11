@@ -1,0 +1,185 @@
+{
+ "say": "兩者最根本的差別，是法律寫在哪裡。大陸法系的核心是法典：立法機關先把規則寫成條文，法官的工作，是把條文套用到眼前的案子。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4125,
+   "text": "兩者"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5375,
+   "d": 0.15,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7375,
+   "d": 0.375,
+   "text": "根本的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1375,
+   "d": 0.5625,
+   "text": "差別"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9375,
+   "d": 0.175,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.125,
+   "d": 0.3125,
+   "text": "法律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4875,
+   "d": 0.175,
+   "text": "寫"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.85,
+   "d": 0.4875,
+   "text": "哪裡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2375,
+   "d": 0.3375,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.575,
+   "d": 0.4875,
+   "text": "法系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0875,
+   "d": 0.3375,
+   "text": "核心"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6625,
+   "d": 0.5375,
+   "text": "法典"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5375,
+   "d": 0.35,
+   "text": "立法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.925,
+   "d": 0.2875,
+   "text": "機關"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2375,
+   "d": 0.1875,
+   "text": "先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.45,
+   "d": 0.2,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7125,
+   "d": 0.3,
+   "text": "規則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.025,
+   "d": 0.325,
+   "text": "寫成"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.425,
+   "d": 0.475,
+   "text": "條文"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2375,
+   "d": 0.4625,
+   "text": "法官的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7625,
+   "d": 0.475,
+   "text": "工作"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.5,
+   "d": 0.175,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.675,
+   "d": 0.1875,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.8875,
+   "d": 0.175,
+   "text": "條"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0625,
+   "d": 0.4875,
+   "text": "文套用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5875,
+   "d": 0.15,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.75,
+   "d": 0.425,
+   "text": "眼前的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.2125,
+   "d": 0.475,
+   "text": "案子"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "say": "這不只是編劇的習慣，而是全世界兩大法律傳統的差別：海洋法系，和大陸法系。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1875,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.325,
+   "d": 0.075,
+   "text": "不"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.45,
+   "d": 0.2875,
+   "text": "只是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8,
+   "d": 0.4125,
+   "text": "編劇的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.225,
+   "d": 0.5,
+   "text": "習慣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9875,
+   "d": 0.325,
+   "text": "而是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3375,
+   "d": 0.5625,
+   "text": "全世界"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9375,
+   "d": 0.1375,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1125,
+   "d": 0.175,
+   "text": "大"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2875,
+   "d": 0.275,
+   "text": "法律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6,
+   "d": 0.4875,
+   "text": "傳統的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.1,
+   "d": 0.5625,
+   "text": "差別"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9875,
+   "d": 0.3,
+   "text": "海洋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.3375,
+   "d": 0.5625,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1875,
+   "d": 0.1625,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.35,
+   "d": 0.325,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6875,
+   "d": 0.575,
+   "text": "法系"
+  }
+ ]
+}

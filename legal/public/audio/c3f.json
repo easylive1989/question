@@ -1,0 +1,191 @@
+{
+ "say": "當然，缺點也是相對的。條文跟不上社會變化時，大陸法系可能顯得僵硬；判例累積太多時，海洋法系的規則，可能連律師都很難全部掌握。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.475,
+   "text": "當然"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.875,
+   "d": 0.3625,
+   "text": "缺點"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.275,
+   "d": 0.2625,
+   "text": "也是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5875,
+   "d": 0.65,
+   "text": "相對的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1125,
+   "d": 0.35,
+   "text": "條文"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.525,
+   "d": 0.1375,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6875,
+   "d": 0.3,
+   "text": "不上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.025,
+   "d": 0.325,
+   "text": "社會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4,
+   "d": 0.35,
+   "text": "變化"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.7625,
+   "d": 0.4,
+   "text": "時"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.45,
+   "d": 0.325,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.775,
+   "d": 0.4,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.25,
+   "d": 0.25,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5375,
+   "d": 0.275,
+   "text": "顯得"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.85,
+   "d": 0.475,
+   "text": "僵硬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6375,
+   "d": 0.3375,
+   "text": "判例"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0,
+   "d": 0.275,
+   "text": "累積"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3375,
+   "d": 0.15,
+   "text": "太"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.525,
+   "d": 0.125,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.675,
+   "d": 0.3875,
+   "text": "時"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.3625,
+   "d": 0.3125,
+   "text": "海洋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7125,
+   "d": 0.4375,
+   "text": "法系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.225,
+   "d": 0.4875,
+   "text": "規則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.025,
+   "d": 0.25,
+   "text": "可能"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.275,
+   "d": 0.175,
+   "text": "連"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.45,
+   "d": 0.4375,
+   "text": "律師"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9125,
+   "d": 0.15,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1125,
+   "d": 0.1375,
+   "text": "很"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.25,
+   "d": 0.1875,
+   "text": "難"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.475,
+   "d": 0.3,
+   "text": "全部"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.825,
+   "d": 0.5,
+   "text": "掌握"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "say": "大陸法系的源頭是古羅馬。西元六世紀，東羅馬皇帝查士丁尼，下令把幾百年來的羅馬法整理成一套大全，後來被稱為《民法大全》。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3375,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4375,
+   "d": 0.5,
+   "text": "法系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.95,
+   "d": 0.425,
+   "text": "源頭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4,
+   "d": 0.1625,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6,
+   "d": 0.625,
+   "text": "古羅馬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1125,
+   "d": 0.425,
+   "text": "西元"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5375,
+   "d": 0.175,
+   "text": "六"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7375,
+   "d": 0.55,
+   "text": "世紀"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.575,
+   "d": 0.4875,
+   "text": "東羅馬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0875,
+   "d": 0.3375,
+   "text": "皇帝"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4625,
+   "d": 0.2375,
+   "text": "查"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7,
+   "d": 0.1375,
+   "text": "士"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8375,
+   "d": 0.15,
+   "text": "丁"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.05,
+   "d": 0.3,
+   "text": "尼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6375,
+   "d": 0.3125,
+   "text": "下令"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.9875,
+   "d": 0.1875,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2,
+   "d": 0.125,
+   "text": "幾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.3125,
+   "text": "百年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6625,
+   "d": 0.275,
+   "text": "來的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.9625,
+   "d": 0.35,
+   "text": "羅馬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3125,
+   "d": 0.175,
+   "text": "法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.525,
+   "d": 0.3,
+   "text": "整理"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8625,
+   "d": 0.1875,
+   "text": "成"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0625,
+   "d": 0.275,
+   "text": "一套"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.3375,
+   "d": 0.55,
+   "text": "大全"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.225,
+   "d": 0.325,
+   "text": "後來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.5625,
+   "d": 0.1125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7,
+   "d": 0.5375,
+   "text": "稱為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.4875,
+   "d": 0.3625,
+   "text": "民法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.85,
+   "d": 0.525,
+   "text": "大全"
+  }
+ ]
+}

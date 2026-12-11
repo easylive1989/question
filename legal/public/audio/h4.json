@@ -1,0 +1,173 @@
+{
+ "say": "這支影片會看四件事：兩大法系從哪裡來、法律寫在哪裡、法庭怎麼運作，最後回到台灣屬於哪一邊。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1875,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.325,
+   "d": 0.1375,
+   "text": "支"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.475,
+   "d": 0.3625,
+   "text": "影片"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8875,
+   "d": 0.1375,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0875,
+   "d": 0.1375,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.25,
+   "d": 0.1375,
+   "text": "四"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4375,
+   "d": 0.1625,
+   "text": "件"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.65,
+   "d": 0.3625,
+   "text": "事"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.35,
+   "d": 0.1625,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.55,
+   "d": 0.1625,
+   "text": "大"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.7125,
+   "d": 0.175,
+   "text": "法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8875,
+   "d": 0.125,
+   "text": "系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0625,
+   "d": 0.175,
+   "text": "從"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.275,
+   "d": 0.3,
+   "text": "哪裡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6,
+   "d": 0.3,
+   "text": "來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.225,
+   "d": 0.3,
+   "text": "法律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.575,
+   "d": 0.15,
+   "text": "寫"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.75,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9,
+   "d": 0.5,
+   "text": "哪裡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.6375,
+   "d": 0.3625,
+   "text": "法庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.075,
+   "d": 0.25,
+   "text": "怎麼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3375,
+   "d": 0.525,
+   "text": "運作"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.15,
+   "d": 0.3125,
+   "text": "最後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4875,
+   "d": 0.325,
+   "text": "回到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8125,
+   "d": 0.325,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1625,
+   "d": 0.2625,
+   "text": "屬於"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4875,
+   "d": 0.175,
+   "text": "哪"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.6625,
+   "d": 0.4,
+   "text": "一邊"
+  }
+ ]
+}

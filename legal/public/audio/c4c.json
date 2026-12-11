@@ -1,0 +1,155 @@
+{
+ "say": "還有一些地方，本來就是混合的。美國的路易斯安那州、加拿大的魁北克，民法沿用歐陸傳統；蘇格蘭和南非，則混合了羅馬法和英國的普通法。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "還有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.2625,
+   "text": "一些"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7875,
+   "d": 0.475,
+   "text": "地方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4625,
+   "d": 0.3625,
+   "text": "本來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.875,
+   "d": 0.2375,
+   "text": "就是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1875,
+   "d": 0.675,
+   "text": "混合的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.75,
+   "d": 0.5125,
+   "text": "美國的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.275,
+   "d": 1.1,
+   "text": "路易斯安那州"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.675,
+   "d": 0.5875,
+   "text": "加拿大的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.325,
+   "d": 0.7,
+   "text": "魁北克"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3,
+   "d": 0.3875,
+   "text": "民法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6875,
+   "d": 0.3,
+   "text": "沿用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0125,
+   "d": 0.3125,
+   "text": "歐陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3625,
+   "d": 0.525,
+   "text": "傳統"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.175,
+   "d": 0.575,
+   "text": "蘇格蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7875,
+   "d": 0.1875,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9875,
+   "d": 0.5125,
+   "text": "南非"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7875,
+   "d": 0.15,
+   "text": "則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.975,
+   "d": 0.325,
+   "text": "混合"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.325,
+   "d": 0.1,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.45,
+   "d": 0.3625,
+   "text": "羅馬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.8125,
+   "d": 0.2625,
+   "text": "法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1,
+   "d": 0.1625,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.275,
+   "d": 0.425,
+   "text": "英國的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.7625,
+   "d": 0.6625,
+   "text": "普通法"
+  }
+ ]
+}

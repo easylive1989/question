@@ -1,0 +1,131 @@
+{
+ "say": "大陸法系傳統上偏向職權主義：法官會主動調查證據、親自訊問證人，比較像是追查真相的調查者。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.3375,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4375,
+   "d": 0.35,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.85,
+   "d": 0.4,
+   "text": "傳統"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.275,
+   "d": 0.1875,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5125,
+   "d": 0.3375,
+   "text": "偏向"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.925,
+   "d": 0.3125,
+   "text": "職權"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3,
+   "d": 0.5125,
+   "text": "主義"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0875,
+   "d": 0.3625,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.475,
+   "d": 0.1125,
+   "text": "會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6375,
+   "d": 0.3125,
+   "text": "主動"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0,
+   "d": 0.3625,
+   "text": "調查"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.375,
+   "d": 0.5125,
+   "text": "證據"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2125,
+   "d": 0.325,
+   "text": "親自"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.575,
+   "d": 0.3375,
+   "text": "訊問"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.975,
+   "d": 0.4875,
+   "text": "證人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7875,
+   "d": 0.3,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1,
+   "d": 0.3125,
+   "text": "像是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.475,
+   "d": 0.425,
+   "text": "追查"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.9125,
+   "d": 0.45,
+   "text": "真相的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4,
+   "d": 0.4,
+   "text": "調查"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8375,
+   "d": 0.2875,
+   "text": "者"
+  }
+ ]
+}

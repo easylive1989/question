@@ -1,0 +1,227 @@
+{
+ "say": "海洋法系的故事完全不同。一零六六年，諾曼人征服英格蘭。一百年後，國王亨利二世派法官到全國各地巡迴審判，把案件從地方貴族手上，收回到國王的法院。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "海洋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.525,
+   "d": 0.475,
+   "text": "法系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.075,
+   "d": 0.275,
+   "text": "故事"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4125,
+   "d": 0.35,
+   "text": "完全"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.8125,
+   "d": 0.45,
+   "text": "不同"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.15,
+   "d": 0.7125,
+   "text": "一零六六"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9125,
+   "d": 0.3,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.4875,
+   "d": 0.1625,
+   "text": "諾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6625,
+   "d": 0.175,
+   "text": "曼"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8625,
+   "d": 0.15,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0875,
+   "d": 0.3125,
+   "text": "征服"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.425,
+   "d": 0.6,
+   "text": "英格蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.975,
+   "d": 0.325,
+   "text": "一百"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3125,
+   "d": 0.525,
+   "text": "年後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0375,
+   "d": 0.3125,
+   "text": "國王"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3875,
+   "d": 0.175,
+   "text": "亨"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.575,
+   "d": 0.1875,
+   "text": "利"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.775,
+   "d": 0.225,
+   "text": "二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.025,
+   "d": 0.1625,
+   "text": "世"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.225,
+   "d": 0.175,
+   "text": "派"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.4125,
+   "d": 0.3375,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7875,
+   "d": 0.15,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9625,
+   "d": 0.35,
+   "text": "全國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.375,
+   "d": 0.275,
+   "text": "各地"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.675,
+   "d": 0.375,
+   "text": "巡迴"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.075,
+   "d": 0.5375,
+   "text": "審判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.8125,
+   "d": 0.225,
+   "text": "把"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.05,
+   "d": 0.275,
+   "text": "案件"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.375,
+   "d": 0.175,
+   "text": "從"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.575,
+   "d": 0.325,
+   "text": "地方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.9625,
+   "d": 0.3375,
+   "text": "貴族"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.3,
+   "d": 0.2,
+   "text": "手"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.5125,
+   "d": 0.325,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.125,
+   "d": 0.35,
+   "text": "收回"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.5,
+   "d": 0.1625,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.7125,
+   "d": 0.4125,
+   "text": "國王的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.1375,
+   "d": 0.5125,
+   "text": "法院"
+  }
+ ]
+}

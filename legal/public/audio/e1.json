@@ -1,0 +1,173 @@
+{
+ "say": "回到開頭的問題。美國律師翻判決，台灣法官翻條文，背後是兩種不同的信任：一個相信事先寫好的規則，一個相信一案一案累積的經驗。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.375,
+   "text": "回到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.4625,
+   "text": "開頭的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0,
+   "d": 0.55,
+   "text": "問題"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.475,
+   "d": 0.35,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.875,
+   "d": 0.3375,
+   "text": "律師"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.225,
+   "d": 0.1625,
+   "text": "翻"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.4125,
+   "d": 0.175,
+   "text": "判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.65,
+   "d": 0.3375,
+   "text": "決"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.275,
+   "d": 0.3125,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6125,
+   "d": 0.3375,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9625,
+   "d": 0.65,
+   "text": "翻條文"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.95,
+   "d": 0.325,
+   "text": "背後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4625,
+   "d": 0.325,
+   "text": "兩種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.85,
+   "d": 0.375,
+   "text": "不同的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2375,
+   "d": 0.525,
+   "text": "信任"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0875,
+   "d": 0.2125,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.3125,
+   "d": 0.325,
+   "text": "相信"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.725,
+   "d": 0.325,
+   "text": "事先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0875,
+   "d": 0.1625,
+   "text": "寫"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2875,
+   "d": 0.2375,
+   "text": "好的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5875,
+   "d": 0.5125,
+   "text": "規則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.375,
+   "d": 0.225,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6125,
+   "d": 0.3375,
+   "text": "相信"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.975,
+   "d": 0.325,
+   "text": "一案"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.3125,
+   "d": 0.3,
+   "text": "一案"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.6125,
+   "d": 0.45,
+   "text": "累積的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1,
+   "d": 0.4625,
+   "text": "經驗"
+  }
+ ]
+}

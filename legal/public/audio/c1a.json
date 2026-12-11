@@ -1,0 +1,263 @@
+{
+ "say": "先說名字。大陸法系的大陸，指的是歐洲大陸，以法國、德國為代表；海洋法系則是從英國這個島國出發，跟著大英帝國的船隊傳到世界各地。所以它們也常被叫做歐陸法系和英美法系。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.225,
+   "text": "先"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3625,
+   "d": 0.2,
+   "text": "說"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5625,
+   "d": 0.5125,
+   "text": "名字"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9875,
+   "d": 0.325,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3125,
+   "d": 0.475,
+   "text": "法系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8125,
+   "d": 0.5,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.575,
+   "d": 0.2375,
+   "text": "指的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.825,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.975,
+   "d": 0.3625,
+   "text": "歐洲"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3625,
+   "d": 0.5125,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.125,
+   "d": 0.1125,
+   "text": "以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.275,
+   "d": 0.55,
+   "text": "法國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1125,
+   "d": 0.2875,
+   "text": "德國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4,
+   "d": 0.125,
+   "text": "為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.575,
+   "d": 0.4875,
+   "text": "代表"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.375,
+   "d": 0.3,
+   "text": "海洋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.725,
+   "d": 0.475,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.2625,
+   "d": 0.2,
+   "text": "則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.475,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.65,
+   "d": 0.2,
+   "text": "從"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8875,
+   "d": 0.275,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2,
+   "d": 0.2125,
+   "text": "這個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.4125,
+   "d": 0.3125,
+   "text": "島國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7375,
+   "d": 0.525,
+   "text": "出發"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.5,
+   "d": 0.1125,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6625,
+   "d": 0.1125,
+   "text": "著"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.775,
+   "d": 0.3125,
+   "text": "大英"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.15,
+   "d": 0.425,
+   "text": "帝國的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.6,
+   "d": 0.3625,
+   "text": "船隊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9875,
+   "d": 0.3625,
+   "text": "傳到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.3625,
+   "d": 0.325,
+   "text": "世界"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.75,
+   "d": 0.425,
+   "text": "各地"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.1125,
+   "d": 0.3875,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.55,
+   "d": 0.3,
+   "text": "它們"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.875,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.025,
+   "d": 0.175,
+   "text": "常"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.2375,
+   "d": 0.125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.4125,
+   "d": 0.3125,
+   "text": "叫做"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.75,
+   "d": 0.3375,
+   "text": "歐陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.0875,
+   "d": 0.4625,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.625,
+   "d": 0.2,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.8375,
+   "d": 0.3125,
+   "text": "英美"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.175,
+   "d": 0.575,
+   "text": "法系"
+  }
+ ]
+}

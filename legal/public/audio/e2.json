@@ -1,0 +1,173 @@
+{
+ "say": "兩者沒有哪一個絕對比較好，而且都在向對方學習。如果是你，比較想在哪一種法庭上被審判？留言告訴我們。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.4,
+   "text": "兩者"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5125,
+   "d": 0.2625,
+   "text": "沒有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.825,
+   "d": 0.15,
+   "text": "哪"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.975,
+   "d": 0.2,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2125,
+   "d": 0.325,
+   "text": "絕對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5625,
+   "d": 0.3125,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9,
+   "d": 0.3125,
+   "text": "好"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.4625,
+   "d": 0.375,
+   "text": "而且"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.85,
+   "d": 0.1125,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1375,
+   "d": 0.1625,
+   "text": "向"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.3625,
+   "d": 0.3,
+   "text": "對方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6875,
+   "d": 0.575,
+   "text": "學習"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.1875,
+   "d": 0.3375,
+   "text": "如果"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.55,
+   "d": 0.1875,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.775,
+   "d": 0.2875,
+   "text": "你"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.275,
+   "d": 0.3125,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6,
+   "d": 0.1625,
+   "text": "想"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8125,
+   "d": 0.125,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.9625,
+   "d": 0.1625,
+   "text": "哪"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.125,
+   "d": 0.225,
+   "text": "一種"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.4125,
+   "d": 0.325,
+   "text": "法庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7875,
+   "d": 0.175,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.975,
+   "d": 0.125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1375,
+   "d": 0.525,
+   "text": "審判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.6,
+   "d": 0.3625,
+   "text": "留言"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0125,
+   "d": 0.3,
+   "text": "告訴"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.3625,
+   "d": 0.4,
+   "text": "我們"
+  }
+ ]
+}

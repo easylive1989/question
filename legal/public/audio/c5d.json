@@ -1,0 +1,251 @@
+{
+ "say": "二零二三年，國民法官制度上路。重大刑案由3位法官和6位國民法官一起審判。它不是美國式的陪審團：民眾和法官一起決定有沒有罪，也一起決定刑度，比較接近德國和日本的參審制。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.6875,
+   "text": "二零二三"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8125,
+   "d": 0.3125,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3625,
+   "d": 0.35,
+   "text": "國民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.75,
+   "d": 0.3625,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.175,
+   "d": 0.325,
+   "text": "制度"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5125,
+   "d": 0.525,
+   "text": "上路"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.875,
+   "d": 0.3875,
+   "text": "重大"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2625,
+   "d": 0.3875,
+   "text": "刑案"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.6875,
+   "d": 0.1625,
+   "text": "由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.875,
+   "d": 0.3625,
+   "text": "3位"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.25,
+   "d": 0.4125,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.725,
+   "d": 0.175,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.95,
+   "d": 0.2875,
+   "text": "6位"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.275,
+   "d": 0.3375,
+   "text": "國民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6375,
+   "d": 0.375,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.0125,
+   "d": 0.3,
+   "text": "一起"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.5375,
+   "text": "審判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8625,
+   "d": 0.1875,
+   "text": "它"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0625,
+   "d": 0.2875,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.375,
+   "d": 0.325,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7125,
+   "d": 0.3,
+   "text": "式的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0625,
+   "d": 0.7125,
+   "text": "陪審團"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.1125,
+   "d": 0.375,
+   "text": "民眾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.55,
+   "d": 0.175,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.7375,
+   "d": 0.3625,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1,
+   "d": 0.3125,
+   "text": "一起"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.4625,
+   "d": 0.275,
+   "text": "決定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.8375,
+   "d": 0.125,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.975,
+   "d": 0.175,
+   "text": "沒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.1875,
+   "d": 0.4625,
+   "text": "有罪"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.95,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.125,
+   "d": 0.2,
+   "text": "一起"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.3875,
+   "d": 0.275,
+   "text": "決定"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.7125,
+   "d": 0.5125,
+   "text": "刑度"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.4375,
+   "d": 0.3125,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.8,
+   "d": 0.2625,
+   "text": "接近"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.1375,
+   "d": 0.4375,
+   "text": "德國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.6,
+   "d": 0.1875,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.8125,
+   "d": 0.3875,
+   "text": "日本的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.2125,
+   "d": 0.3875,
+   "text": "參審"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.675,
+   "d": 0.25,
+   "text": "制"
+  }
+ ]
+}

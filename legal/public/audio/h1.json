@@ -1,0 +1,179 @@
+{
+ "say": "看美國的法庭劇，律師常常說：根據某某人訴某某人案；可是在台灣的法庭上，大家念的是民法第幾條、刑法第幾條。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.225,
+   "text": "看"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.325,
+   "d": 0.4375,
+   "text": "美國的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.775,
+   "d": 0.3125,
+   "text": "法庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1875,
+   "d": 0.275,
+   "text": "劇"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7875,
+   "d": 0.275,
+   "text": "律師"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.075,
+   "d": 0.4,
+   "text": "常常"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5125,
+   "d": 0.3625,
+   "text": "說"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.175,
+   "d": 0.2875,
+   "text": "根據"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5,
+   "d": 0.3625,
+   "text": "某某"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8625,
+   "d": 0.1125,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0125,
+   "d": 0.2,
+   "text": "訴"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2125,
+   "d": 0.35,
+   "text": "某某"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.5625,
+   "d": 0.3875,
+   "text": "人案"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.2875,
+   "d": 0.2625,
+   "text": "可是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.575,
+   "d": 0.1625,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7375,
+   "d": 0.475,
+   "text": "台灣的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.225,
+   "d": 0.3625,
+   "text": "法庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.625,
+   "d": 0.3375,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.2,
+   "d": 0.35,
+   "text": "大家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.55,
+   "d": 0.25,
+   "text": "念的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8125,
+   "d": 0.1625,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0,
+   "d": 0.375,
+   "text": "民法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.375,
+   "d": 0.0875,
+   "text": "第"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5375,
+   "d": 0.0875,
+   "text": "幾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.725,
+   "d": 0.325,
+   "text": "條"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2875,
+   "d": 0.4375,
+   "text": "刑法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.725,
+   "d": 0.0875,
+   "text": "第"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8875,
+   "d": 0.0875,
+   "text": "幾"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.075,
+   "d": 0.3125,
+   "text": "條"
+  }
+ ]
+}

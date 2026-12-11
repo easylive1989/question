@@ -1,0 +1,257 @@
+{
+ "say": "麻煩的是，汽水不是她買的，她跟廠商之間沒有契約。一九三二年，英國上議院以3比2判她可以向製造商求償。法官提出鄰人原則：你要合理注意，不要傷害你可以預見會受影響的人。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.5125,
+   "text": "麻煩的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.6375,
+   "d": 0.3625,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.275,
+   "d": 0.3375,
+   "text": "汽水"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6375,
+   "d": 0.25,
+   "text": "不是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9,
+   "d": 0.2,
+   "text": "她"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1125,
+   "d": 0.4875,
+   "text": "買的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8875,
+   "d": 0.15,
+   "text": "她"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.075,
+   "d": 0.0875,
+   "text": "跟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2125,
+   "d": 0.3625,
+   "text": "廠商"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6375,
+   "d": 0.3375,
+   "text": "之間"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9875,
+   "d": 0.2625,
+   "text": "沒有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2875,
+   "d": 0.525,
+   "text": "契約"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7125,
+   "d": 0.65,
+   "text": "一九三二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.4,
+   "d": 0.3,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.025,
+   "d": 0.3,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.35,
+   "d": 0.6125,
+   "text": "上議院"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0625,
+   "d": 0.1375,
+   "text": "以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.25,
+   "d": 0.2125,
+   "text": "3"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.5,
+   "d": 0.125,
+   "text": "比"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.625,
+   "d": 0.1875,
+   "text": "2"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.85,
+   "d": 0.1375,
+   "text": "判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.0375,
+   "d": 0.2,
+   "text": "她"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2875,
+   "d": 0.1625,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5125,
+   "d": 0.175,
+   "text": "向"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.75,
+   "d": 0.5,
+   "text": "製造商"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2875,
+   "d": 0.525,
+   "text": "求償"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.775,
+   "d": 0.35,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1625,
+   "d": 0.35,
+   "text": "提出"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.55,
+   "d": 0.3,
+   "text": "鄰人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.9,
+   "d": 0.55,
+   "text": "原則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.7625,
+   "d": 0.0875,
+   "text": "你"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.9125,
+   "d": 0.125,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.0625,
+   "d": 0.3,
+   "text": "合理"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.4375,
+   "d": 0.4875,
+   "text": "注意"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.2,
+   "d": 0.2875,
+   "text": "不要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.5,
+   "d": 0.4,
+   "text": "傷害"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.9375,
+   "d": 0.125,
+   "text": "你"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.125,
+   "d": 0.2125,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.3625,
+   "d": 0.5,
+   "text": "預見會"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.8875,
+   "d": 0.175,
+   "text": "受"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.0875,
+   "d": 0.45,
+   "text": "影響的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 17.5375,
+   "d": 0.275,
+   "text": "人"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "say": "第二個差別在法庭上。海洋法系傳統上採對抗制：雙方律師像兩支球隊，各自找證據、詰問證人；法官比較像裁判，負責維持規則。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.2875,
+   "text": "第二"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4625,
+   "d": 0.1,
+   "text": "個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.575,
+   "d": 0.4125,
+   "text": "差別"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0125,
+   "d": 0.1625,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1875,
+   "d": 0.35,
+   "text": "法庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5875,
+   "d": 0.3,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.775,
+   "d": 0.35,
+   "text": "海洋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.1625,
+   "d": 0.325,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.55,
+   "d": 0.3875,
+   "text": "傳統"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.9625,
+   "d": 0.2,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2125,
+   "d": 0.1625,
+   "text": "採"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.425,
+   "d": 0.3,
+   "text": "對抗"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8,
+   "d": 0.2875,
+   "text": "制"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.375,
+   "d": 0.3625,
+   "text": "雙方"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7875,
+   "d": 0.325,
+   "text": "律師"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1625,
+   "d": 0.2,
+   "text": "像"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.3875,
+   "d": 0.15,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5875,
+   "d": 0.1,
+   "text": "支"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7125,
+   "d": 0.55,
+   "text": "球隊"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6,
+   "d": 0.275,
+   "text": "各自"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8875,
+   "d": 0.1875,
+   "text": "找"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.125,
+   "d": 0.4875,
+   "text": "證據"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9,
+   "d": 0.3,
+   "text": "詰問"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2625,
+   "d": 0.4875,
+   "text": "證人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.025,
+   "d": 0.375,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.4125,
+   "d": 0.325,
+   "text": "比較"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.75,
+   "d": 0.15,
+   "text": "像"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9375,
+   "d": 0.4875,
+   "text": "裁判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.7,
+   "d": 0.3375,
+   "text": "負責"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0375,
+   "d": 0.3,
+   "text": "維持"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.4125,
+   "d": 0.525,
+   "text": "規則"
+  }
+ ]
+}

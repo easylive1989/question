@@ -1,0 +1,197 @@
+{
+ "say": "反過來，大陸法系的法院判決，也越來越重要。德國聯邦憲法法院的判決，對所有法院都有拘束力；在台灣，憲法法庭也可以直接宣告法律違憲、失去效力。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.7,
+   "text": "反過來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.0375,
+   "d": 0.325,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.3625,
+   "d": 0.5,
+   "text": "法系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.875,
+   "d": 0.325,
+   "text": "法院"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.2375,
+   "d": 0.5375,
+   "text": "判決"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.0375,
+   "d": 0.1375,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2125,
+   "d": 0.425,
+   "text": "越來越"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.675,
+   "d": 0.475,
+   "text": "重要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0625,
+   "d": 0.3125,
+   "text": "德國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.425,
+   "d": 0.3625,
+   "text": "聯邦"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8,
+   "d": 0.4,
+   "text": "憲法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2,
+   "d": 0.425,
+   "text": "法院的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.675,
+   "d": 0.5625,
+   "text": "判決"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5625,
+   "d": 0.0875,
+   "text": "對"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6875,
+   "d": 0.3,
+   "text": "所有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0125,
+   "d": 0.425,
+   "text": "法院"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.525,
+   "d": 0.15,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7125,
+   "d": 0.1,
+   "text": "有"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.875,
+   "d": 0.3125,
+   "text": "拘束"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.2375,
+   "d": 0.2875,
+   "text": "力"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8375,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.975,
+   "d": 0.4875,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.7875,
+   "d": 0.3875,
+   "text": "憲法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.175,
+   "d": 0.4,
+   "text": "法庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.675,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.875,
+   "d": 0.1625,
+   "text": "可以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1,
+   "d": 0.3,
+   "text": "直接"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.4125,
+   "d": 0.375,
+   "text": "宣告"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.8125,
+   "d": 0.2875,
+   "text": "法律"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.1375,
+   "d": 0.525,
+   "text": "違憲"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.9125,
+   "d": 0.3375,
+   "text": "失去"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.3,
+   "d": 0.5125,
+   "text": "效力"
+  }
+ ]
+}

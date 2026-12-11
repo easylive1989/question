@@ -1,0 +1,95 @@
+{
+ "say": "所以，台灣是一個以大陸法系為底子，一路吸收英美經驗的混合體。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.6,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9875,
+   "d": 0.3125,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.325,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.45,
+   "d": 0.2625,
+   "text": "一個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.725,
+   "d": 0.0625,
+   "text": "以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.8625,
+   "d": 0.325,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1875,
+   "d": 0.3375,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.5625,
+   "d": 0.1375,
+   "text": "為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.75,
+   "d": 0.4625,
+   "text": "底子"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5375,
+   "d": 0.2875,
+   "text": "一路"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8375,
+   "d": 0.375,
+   "text": "吸收"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2375,
+   "d": 0.325,
+   "text": "英美"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.625,
+   "d": 0.3875,
+   "text": "經驗的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0375,
+   "d": 0.35,
+   "text": "混合"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.4375,
+   "d": 0.3,
+   "text": "體"
+  }
+ ]
+}

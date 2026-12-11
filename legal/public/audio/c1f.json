@@ -1,0 +1,179 @@
+{
+ "say": "後來隨著英國殖民，美國、加拿大、澳洲、印度都繼承了海洋法系；而歐洲大陸國家和它們的殖民地，加上主動學習歐洲的日本，則走向大陸法系。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.425,
+   "text": "後來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.5375,
+   "d": 0.3375,
+   "text": "隨著"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.875,
+   "d": 0.325,
+   "text": "英國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.25,
+   "d": 0.45,
+   "text": "殖民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9875,
+   "d": 0.5375,
+   "text": "美國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8125,
+   "d": 0.65,
+   "text": "加拿大"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.7375,
+   "d": 0.475,
+   "text": "澳洲"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.5375,
+   "d": 0.3125,
+   "text": "印度"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9,
+   "d": 0.0875,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0375,
+   "d": 0.3,
+   "text": "繼承"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.35,
+   "d": 0.125,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5,
+   "d": 0.3125,
+   "text": "海洋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8625,
+   "d": 0.5625,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7,
+   "d": 0.125,
+   "text": "而"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.875,
+   "d": 0.3,
+   "text": "歐洲"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1875,
+   "d": 0.325,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5375,
+   "d": 0.45,
+   "text": "國家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0,
+   "d": 0.175,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1875,
+   "d": 0.45,
+   "text": "它們的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.6875,
+   "d": 0.625,
+   "text": "殖民地"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.575,
+   "d": 0.3,
+   "text": "加上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9375,
+   "d": 0.3,
+   "text": "主動"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2625,
+   "d": 0.3625,
+   "text": "學習"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6625,
+   "d": 0.4875,
+   "text": "歐洲的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.15,
+   "d": 0.4625,
+   "text": "日本"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.9125,
+   "d": 0.1625,
+   "text": "則"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0875,
+   "d": 0.35,
+   "text": "走向"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.4625,
+   "d": 0.3,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.7625,
+   "d": 0.55,
+   "text": "法系"
+  }
+ ]
+}

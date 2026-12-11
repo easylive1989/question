@@ -1,0 +1,179 @@
+{
+ "say": "最有名的例子是一瓶薑汁汽水。一九二八年，蘇格蘭一家咖啡館裡，Donoghue女士喝著朋友請的汽水，倒到最後，竟然倒出一隻腐爛的蝸牛。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1875,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.4875,
+   "text": "有名的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.8,
+   "d": 0.375,
+   "text": "例子"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.1875,
+   "d": 0.1375,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.325,
+   "d": 0.3375,
+   "text": "一瓶"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7375,
+   "d": 0.3125,
+   "text": "薑汁"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0625,
+   "d": 0.525,
+   "text": "汽水"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.5125,
+   "d": 0.6875,
+   "text": "一九二八"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.2,
+   "d": 0.3125,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8,
+   "d": 0.5375,
+   "text": "蘇格蘭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.35,
+   "d": 0.3125,
+   "text": "一家"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7,
+   "d": 0.5,
+   "text": "咖啡館"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2375,
+   "d": 0.3125,
+   "text": "裡"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8625,
+   "d": 0.3875,
+   "text": "Donoghue"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.275,
+   "d": 0.2875,
+   "text": "女士"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6375,
+   "d": 0.1625,
+   "text": "喝"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.8375,
+   "d": 0.125,
+   "text": "著"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.0125,
+   "d": 0.275,
+   "text": "朋友"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.325,
+   "d": 0.275,
+   "text": "請的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.6125,
+   "d": 0.55,
+   "text": "汽水"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.425,
+   "d": 0.15,
+   "text": "倒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.575,
+   "d": 0.15,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.75,
+   "d": 0.5375,
+   "text": "最後"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.5875,
+   "d": 0.2875,
+   "text": "竟然"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.9,
+   "d": 0.15,
+   "text": "倒"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0875,
+   "d": 0.1625,
+   "text": "出"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.275,
+   "d": 0.2875,
+   "text": "一隻"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.6,
+   "d": 0.425,
+   "text": "腐爛的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.0875,
+   "d": 0.5,
+   "text": "蝸牛"
+  }
+ ]
+}

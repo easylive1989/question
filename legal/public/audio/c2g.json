@@ -1,0 +1,125 @@
+{
+ "say": "所以，大陸法系的律師上法庭，最常引用的是條文；海洋法系的律師，最常引用的，是過去的判決。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.5875,
+   "text": "所以"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.9375,
+   "d": 0.325,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.2625,
+   "d": 0.4875,
+   "text": "法系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7625,
+   "d": 0.325,
+   "text": "律師"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1125,
+   "d": 0.175,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.35,
+   "d": 0.5,
+   "text": "法庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.2125,
+   "d": 0.125,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.35,
+   "d": 0.1875,
+   "text": "常"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.575,
+   "d": 0.425,
+   "text": "引用的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.0125,
+   "d": 0.125,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.175,
+   "d": 0.5,
+   "text": "條文"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.0375,
+   "d": 0.3,
+   "text": "海洋"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.375,
+   "d": 0.475,
+   "text": "法系的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.85,
+   "d": 0.5625,
+   "text": "律師"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.725,
+   "d": 0.1375,
+   "text": "最"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.8875,
+   "d": 0.1875,
+   "text": "常"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1125,
+   "d": 0.625,
+   "text": "引用的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.95,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1625,
+   "d": 0.375,
+   "text": "過去的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.575,
+   "d": 0.575,
+   "text": "判決"
+  }
+ ]
+}

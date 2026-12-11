@@ -1,0 +1,245 @@
+{
+ "say": "中世紀時，義大利的波隆那大學重新研究這套羅馬法。到了一八零四年，拿破崙頒布《法國民法典》；一九零零年，《德國民法典》施行。這兩部法典，後來被世界各國大量模仿。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.2125,
+   "text": "中"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3375,
+   "d": 0.35,
+   "text": "世紀"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.725,
+   "d": 0.3875,
+   "text": "時"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.4,
+   "d": 0.55,
+   "text": "義大利的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.025,
+   "d": 0.1125,
+   "text": "波"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1875,
+   "d": 0.1125,
+   "text": "隆"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3375,
+   "d": 0.1625,
+   "text": "那"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.525,
+   "d": 0.325,
+   "text": "大學"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.8625,
+   "d": 0.375,
+   "text": "重新"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.325,
+   "d": 0.3,
+   "text": "研究"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.675,
+   "d": 0.1,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.8,
+   "d": 0.175,
+   "text": "套"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.025,
+   "d": 0.3125,
+   "text": "羅馬"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.3375,
+   "d": 0.325,
+   "text": "法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.55,
+   "d": 0.2,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.7625,
+   "d": 0.075,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8625,
+   "d": 0.675,
+   "text": "一八零四"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5625,
+   "d": 0.35,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1875,
+   "d": 0.5125,
+   "text": "拿破崙"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7375,
+   "d": 0.5,
+   "text": "頒布"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.4625,
+   "d": 0.375,
+   "text": "法國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.8375,
+   "d": 0.15,
+   "text": "民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.025,
+   "d": 0.2125,
+   "text": "法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.275,
+   "d": 0.25,
+   "text": "典"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.85,
+   "d": 0.875,
+   "text": "一九零零年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.0625,
+   "d": 0.2875,
+   "text": "德國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.35,
+   "d": 0.15,
+   "text": "民"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.525,
+   "d": 0.225,
+   "text": "法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.7875,
+   "d": 0.2375,
+   "text": "典"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.2625,
+   "d": 0.5375,
+   "text": "施行"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.775,
+   "d": 0.2,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.975,
+   "d": 0.15,
+   "text": "兩"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.1625,
+   "d": 0.1125,
+   "text": "部"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.3,
+   "d": 0.525,
+   "text": "法典"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.1125,
+   "d": 0.35,
+   "text": "後來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.475,
+   "d": 0.1125,
+   "text": "被"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 15.625,
+   "d": 0.3375,
+   "text": "世界"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.025,
+   "d": 0.275,
+   "text": "各國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.325,
+   "d": 0.325,
+   "text": "大量"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 16.6625,
+   "d": 0.4625,
+   "text": "模仿"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "say": "這個判決，從此成為英語世界過失責任的基礎。後來的法官遇到類似的案子，都要依照這個判決來判，這就叫遵循先例。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.2625,
+   "text": "這個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4,
+   "d": 0.5625,
+   "text": "判決"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.225,
+   "d": 0.3625,
+   "text": "從此"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.6,
+   "d": 0.4,
+   "text": "成為"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.0125,
+   "d": 0.2875,
+   "text": "英語"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.3375,
+   "d": 0.3375,
+   "text": "世界"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.725,
+   "d": 0.3375,
+   "text": "過失"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.075,
+   "d": 0.5,
+   "text": "責任的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.6125,
+   "d": 0.4875,
+   "text": "基礎"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.9625,
+   "d": 0.55,
+   "text": "後來的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.525,
+   "d": 0.3875,
+   "text": "法官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.925,
+   "d": 0.35,
+   "text": "遇到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.2875,
+   "d": 0.3875,
+   "text": "類似的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.7,
+   "d": 0.525,
+   "text": "案子"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.525,
+   "d": 0.1,
+   "text": "都"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6375,
+   "d": 0.1375,
+   "text": "要"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.7875,
+   "d": 0.3,
+   "text": "依照"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.1375,
+   "d": 0.2,
+   "text": "這個"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.375,
+   "d": 0.35,
+   "text": "判決"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.7375,
+   "d": 0.15,
+   "text": "來"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.9375,
+   "d": 0.2625,
+   "text": "判"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.5375,
+   "d": 0.225,
+   "text": "這就"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.8,
+   "d": 0.1375,
+   "text": "叫"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.9875,
+   "d": 0.3125,
+   "text": "遵循"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.35,
+   "d": 0.525,
+   "text": "先例"
+  }
+ ]
+}

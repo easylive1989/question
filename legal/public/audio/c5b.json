@@ -1,0 +1,209 @@
+{
+ "say": "但這二十多年，台灣也吸收了不少英美的做法。二零零三年，刑事訴訟改採改良式當事人進行主義，法庭上開始由檢察官和辯護人交互詰問證人。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1625,
+   "text": "但"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.3125,
+   "d": 0.0875,
+   "text": "這"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.4125,
+   "d": 0.3125,
+   "text": "二十"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.7375,
+   "d": 0.1875,
+   "text": "多"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.95,
+   "d": 0.3125,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.5625,
+   "d": 0.3125,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.9,
+   "d": 0.125,
+   "text": "也"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.05,
+   "d": 0.4,
+   "text": "吸收"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.475,
+   "d": 0.0875,
+   "text": "了"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.6375,
+   "d": 0.2625,
+   "text": "不少"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.9125,
+   "d": 0.425,
+   "text": "英美的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 3.35,
+   "d": 0.5375,
+   "text": "做法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.775,
+   "d": 0.7125,
+   "text": "二零零三"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.5,
+   "d": 0.3125,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.1,
+   "d": 0.3875,
+   "text": "刑事"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5125,
+   "d": 0.3625,
+   "text": "訴訟"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.9375,
+   "d": 0.15,
+   "text": "改"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.1,
+   "d": 0.1625,
+   "text": "採"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3125,
+   "d": 0.325,
+   "text": "改良"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.6625,
+   "d": 0.175,
+   "text": "式"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.85,
+   "d": 0.6,
+   "text": "當事人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.55,
+   "d": 0.275,
+   "text": "進行"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.925,
+   "d": 0.525,
+   "text": "主義"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.7125,
+   "d": 0.3375,
+   "text": "法庭"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.1,
+   "d": 0.175,
+   "text": "上"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.35,
+   "d": 0.3,
+   "text": "開始"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.6625,
+   "d": 0.2,
+   "text": "由"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.925,
+   "d": 0.6125,
+   "text": "檢察官"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.5875,
+   "d": 0.175,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.775,
+   "d": 0.4,
+   "text": "辯護"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1875,
+   "d": 0.1375,
+   "text": "人"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.3875,
+   "d": 0.35,
+   "text": "交互"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.7875,
+   "d": 0.2875,
+   "text": "詰問"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.1375,
+   "d": 0.4375,
+   "text": "證人"
+  }
+ ]
+}

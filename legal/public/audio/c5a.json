@@ -1,0 +1,197 @@
+{
+ "say": "那台灣呢？台灣屬於大陸法系。現在的民法，是一九二九到一九三零年陸續公布的，大量參考德國和日本的民法，一九四五年起在台灣施行，一直用到今天。",
+ "boundaries": [
+  {
+   "type": "WordBoundary",
+   "t": 0.1,
+   "d": 0.1625,
+   "text": "那"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.2875,
+   "d": 0.3375,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 0.65,
+   "d": 0.2625,
+   "text": "呢"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 1.7625,
+   "d": 0.35,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.1375,
+   "d": 0.3,
+   "text": "屬於"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.475,
+   "d": 0.3625,
+   "text": "大陸"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 2.85,
+   "d": 0.575,
+   "text": "法系"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.35,
+   "d": 0.525,
+   "text": "現在的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 4.8875,
+   "d": 0.5375,
+   "text": "民法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.65,
+   "d": 0.15,
+   "text": "是"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 5.8,
+   "d": 0.65,
+   "text": "一九二九"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.5,
+   "d": 0.125,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 6.6375,
+   "d": 0.65,
+   "text": "一九三零"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.3625,
+   "d": 0.1875,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.5875,
+   "d": 0.25,
+   "text": "陸續"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 7.9125,
+   "d": 0.5875,
+   "text": "公布的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 8.775,
+   "d": 0.3375,
+   "text": "大量"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.1375,
+   "d": 0.375,
+   "text": "參考"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 9.575,
+   "d": 0.4125,
+   "text": "德國"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.0,
+   "d": 0.2,
+   "text": "和"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.2125,
+   "d": 0.425,
+   "text": "日本的"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 10.65,
+   "d": 0.55,
+   "text": "民法"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 11.4875,
+   "d": 0.6125,
+   "text": "一九四五"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.1375,
+   "d": 0.15,
+   "text": "年"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.3375,
+   "d": 0.15,
+   "text": "起"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.5375,
+   "d": 0.1375,
+   "text": "在"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 12.675,
+   "d": 0.325,
+   "text": "台灣"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.0125,
+   "d": 0.5,
+   "text": "施行"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 13.8625,
+   "d": 0.175,
+   "text": "一直"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.125,
+   "d": 0.125,
+   "text": "用"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.2875,
+   "d": 0.1375,
+   "text": "到"
+  },
+  {
+   "type": "WordBoundary",
+   "t": 14.4625,
+   "d": 0.4625,
+   "text": "今天"
+  }
+ ]
+}
