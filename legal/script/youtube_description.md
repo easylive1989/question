@@ -1,32 +1,27 @@
-# 為什麼法律不按收入決定罰金？窮人罰少、富人罰多，為什麼很少國家這樣做
+# 海洋法系 vs 大陸法系：為什麼美國律師翻判決，台灣法官翻條文？
 
-在芬蘭，同樣超速 32 公里，一般上班族可能罰幾百歐元，富商卻收到 12 萬 1 千歐元的罰單。按收入決定罰金聽起來很公平，為什麼全世界大多數的法律還是一律同價？這集從芬蘭的「日額罰金」講起，看支持者的理由、各國卡住的三個難題，最後回到台灣的刑法第 58 條和交通罰單。
+看美國法庭劇，律師開口就是「根據某某人訴某某人案」；台灣的法庭上，大家念的卻是「民法第幾條」。這不是編劇習慣，而是全世界兩大法律傳統的差別。這集從古羅馬的《民法大全》和英國亨利二世的巡迴法官講起，用一隻汽水瓶裡的蝸牛說明什麼是「遵循先例」，比較兩種法庭怎麼運作，最後看台灣這幾十年怎麼從大陸法系的底子，一路吸收英美的做法。
 
 ## 章節
 
-00:00 開場：12 萬歐元的超速罰單
-00:58 第 1 章　芬蘭：罰單看收入
-02:39 第 2 章　為什麼要這樣罰？
-04:12 第 3 章　為什麼多數地方不這樣做
-06:25 第 4 章　各國怎麼選擇
-07:46 第 5 章　回到台灣
-08:54 結論
+00:00 開場：美國翻判決，台灣翻條文
+00:44 第 1 章　兩大法系從哪裡來
+02:21 第 2 章　法律寫在哪裡
+03:58 第 3 章　法庭怎麼運作
+05:30 第 4 章　其實越來越像
+06:17 第 5 章　台灣屬於哪一邊
+07:32 結論
 
 ## 資料來源
-- 芬蘭司法部 oikeus.fi：Fines and other penalties（日額罰金計算：月淨收入扣 255 歐元後除以 60，最低 6 歐元）
-- Minilex：Päiväsakko（收入認定、財產與扶養調整）
-- 芬蘭政府提案 HE 262/2026（最低日額由 6 歐元調為 10 歐元，預計 2027 年施行）；Daily Northern / Yle（2026/9）
-- Wikipedia：Day-fine（各國制度、芬蘭 20 km/h 分界、美國試辦地點）
-- Yahoo News、Nya Åland（2023/6）：Anders Wiklöf 12.1 萬歐元罰單與 2013、2018 年紀錄
-- The Irish Times（2002/1）：Anssi Vanjoki 11.6 萬歐元罰單
-- NBC News、CBS News（2010/1）：瑞士聖加侖州法拉利駕駛約 29 萬美元罰金
-- Kaila, M. (2026). How Do People React to Income-Based Fines? Evidence from Speeding Tickets Discontinuities. The Review of Economic Studies.
-- U.S. Department of Justice (2015). Investigation of the Ferguson Police Department.
-- 英國國會 Hansard：HC Deb 29 June 1993（Fixing of Fines）；Written Answers, May 1993（Unit Fines）
-- Vera Institute of Justice：The Staten Island Day-Fines Experiment（1990）
-- Sentencing Council (England & Wales)：Speeding (Revised 2017)
-- California AB 645（Friedman）委員會分析；Axios（2025/8）：舊金山測速照相罰款與低收入減免
-- 德國刑法 § 40 StGB（Verhängung in Tagessätzen）
-- 中華民國刑法第 58 條；行政罰法第 18 條；違反道路交通管理事件統一裁罰基準
+- Britannica：Civil law；Justinian's Code（Corpus Juris Civilis，529–534）；Napoleonic Code（1804）；German Civil Code（BGB，1900 年施行）
+- Wikipedia：Assize of Clarendon（1166 年，亨利二世、巡迴法官與陪審制度的起源）
+- Wikipedia：Donoghue v Stevenson；[1932] UKHL 100（1928 年佩斯利 Wellmeadow 咖啡館，1932/5/26 上議院 3 比 2 判決，Lord Atkin「鄰人原則」）
+- JuriGlobe（渥太華大學）：World Legal Systems、Mixed legal systems
+- 全國法規資料庫：民法第 184 條
+- 王泰升〈台灣的繼受歐陸民法〉，《法令月刊》68 卷 4 期（民法 1929–1931 年陸續施行，主要繼受德、日、瑞士；1945 年起在台灣施行）
+- 司法院：大法庭制度（法院組織法 2019/7/4 施行；判例選編與決議制度廢除，未停止適用的判例不再具通案拘束力）
+- 刑事訴訟法 2003 年修正（改良式當事人進行主義、交互詰問）
+- 公視新聞（2020/7/22）：國民法官法三讀，2023 年施行；3 位法官＋6 位國民法官，有罪需三分之二以上同意
+- 德國聯邦憲法法院法 §31（判決拘束所有憲法機關、法院與行政機關）；憲法訴訟法
 
-註：開場「一般上班族幾百歐元」、「3,000 元罰單等於幾天工資」為示意估算。
+註：本片為入門簡介，「對抗制／職權主義」是傳統上的典型描述，各國實際制度都有混合。美國各州陪審團人數與法官產生方式不一。
